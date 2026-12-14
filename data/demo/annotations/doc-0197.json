@@ -1,0 +1,314 @@
+{
+  "document_id": "doc-0197",
+  "document_path": "documents/doc-0197.pdf",
+  "annotation_path": "annotations/doc-0197.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0004",
+    "source_id": "doc-0004",
+    "relationship": "exact"
+  },
+  "size_bytes": 3349,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Document Bill to\nSynthetic YellowGreen Supply 04 No. IQ-00004 Example Miller Trading 04\n300 Sample Avenue Issued 2025-11-05 537 Example Road\nDemo City Due 2025-11-05 Sample Town\nUnited Kingdom Order PO-2803 United Kingdom\nDEMO-V-0004 DEMO-C-0004\nShip to\n689 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n4 IQ-03-001 Cable tray 284.23 0.00 113.69 10 1250.61\n10 IQ-03-002 Packing rolls 431.56 215.78 409.98 10 4509.80\n8 IQ-03-003 Label cartridges 292.02 0.00 233.62 10 2569.78\n11 IQ-03-004 Cable tray 142.55 0.00 156.81 10 1724.86\n8 IQ-03-005 Desk organizer 522.68 0.00 418.14 10 4599.58\nSubtotal (excl. tax) 13322.39\nInvoice discount 0.00\nShipping 26.92\nVAT 10% on 13322.39 1332.24\nTotal tax 1332.24\nGrand total 14681.55\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00004",
+      "invoice_date": "2025-11-05",
+      "due_date": "2025-11-05",
+      "purchase_order": "PO-2803"
+    },
+    "vendor": {
+      "name": "Synthetic YellowGreen Supply 04",
+      "address": {
+        "street": "300 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0004"
+    },
+    "customer": {
+      "name": "Example Miller Trading 04",
+      "address": {
+        "street": "537 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0004"
+    },
+    "billing_address": {
+      "street": "537 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "689 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-001",
+        "quantity": "4",
+        "unit_price": "284.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "113.69",
+        "total": "1250.61"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-002",
+        "quantity": "10",
+        "unit_price": "431.56",
+        "discount": {
+          "amount": "215.78",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "409.98",
+        "total": "4509.80"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-003",
+        "quantity": "8",
+        "unit_price": "292.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "233.62",
+        "total": "2569.78"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-004",
+        "quantity": "11",
+        "unit_price": "142.55",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "156.81",
+        "total": "1724.86"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-005",
+        "quantity": "8",
+        "unit_price": "522.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "418.14",
+        "total": "4599.58"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "13322.39",
+        "amount": "1332.24"
+      }
+    ],
+    "subtotal": "13322.39",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "26.92",
+    "total_tax": "1332.24",
+    "grand_total": "14681.55",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00004",
+      "invoice_date": "2025-11-05",
+      "due_date": "2025-11-05",
+      "purchase_order": "PO-2803"
+    },
+    "vendor": {
+      "name": "Synthetic YellowGreen Supply 04",
+      "address": {
+        "street": "300 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0004"
+    },
+    "customer": {
+      "name": "Example Miller Trading 04",
+      "address": {
+        "street": "537 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0004"
+    },
+    "billing_address": {
+      "street": "537 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "689 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-001",
+        "quantity": "4",
+        "unit_price": "284.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "113.69",
+        "total": "1250.61"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-002",
+        "quantity": "10",
+        "unit_price": "431.56",
+        "discount": {
+          "amount": "215.78",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "409.98",
+        "total": "4509.80"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-003",
+        "quantity": "8",
+        "unit_price": "292.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "233.62",
+        "total": "2569.78"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-004",
+        "quantity": "11",
+        "unit_price": "142.55",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "156.81",
+        "total": "1724.86"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-005",
+        "quantity": "8",
+        "unit_price": "522.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "418.14",
+        "total": "4599.58"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "13322.39",
+        "amount": "1332.24"
+      }
+    ],
+    "subtotal": "13322.39",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "26.92",
+    "total_tax": "1332.24",
+    "grand_total": "14681.55",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "exact_duplicate",
+      "outcome": "warning",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "document_id": "doc-0196",
+  "document_path": "documents/doc-0196.png",
+  "annotation_path": "annotations/doc-0196.json",
+  "format": "png",
+  "category": "indian_gst",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0001",
+    "source_id": "doc-0001",
+    "relationship": "near"
+  },
+  "size_bytes": 119632,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Bill to Document\nSynthetic DarkOliveGreen Supply 01 Example Johnson Trading 01 No. IQ-00001\n454 Sample Avenue 363 Example Road Issued 2024-04-21\nDemo City Sample Town Due 2024-06-20\nIndia India Order PO-2800\nDEMO-V-0001 DEMO-C-0001\nShip to\n756 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-00-001 Cable tray 6 422.90 126.87 5.0 114.79 2410.53\nIQ-00-002 Cable tray 7 447.82 0.00 5.0 149.27 3134.74\nIQ-00-003 Archive box 6 20.58 0.00 5.0 5.88 123.48\nIQ-00-004 Desk organizer 15 173.68 0.00 5.0 124.06 2605.20\nIQ-00-005 Archive box 10 176.47 88.24 5.0 79.83 1676.46\nSubtotal (excl. tax) 9476.58\nInvoice discount 379.06\nShipping 33.21\nCGST 2.5% on 9476.58 236.93\nSGST 2.5% on 9476.58 236.90\nTotal tax 473.83\nGrand total 9611.56\nPayment\nNet 60 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00001",
+      "invoice_date": "2024-04-21",
+      "due_date": "2024-06-20",
+      "purchase_order": "PO-2800"
+    },
+    "vendor": {
+      "name": "Synthetic DarkOliveGreen Supply 01",
+      "address": {
+        "street": "454 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0001"
+    },
+    "customer": {
+      "name": "Example Johnson Trading 01",
+      "address": {
+        "street": "363 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0001"
+    },
+    "billing_address": {
+      "street": "363 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "756 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-001",
+        "quantity": "6",
+        "unit_price": "422.90",
+        "discount": {
+          "amount": "126.87",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "114.79",
+        "total": "2410.53"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-002",
+        "quantity": "7",
+        "unit_price": "447.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "149.27",
+        "total": "3134.74"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-003",
+        "quantity": "6",
+        "unit_price": "20.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "5.88",
+        "total": "123.48"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-004",
+        "quantity": "15",
+        "unit_price": "173.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "124.06",
+        "total": "2605.20"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-005",
+        "quantity": "10",
+        "unit_price": "176.47",
+        "discount": {
+          "amount": "88.24",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "79.83",
+        "total": "1676.46"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "2.5",
+        "taxable_base": "9476.58",
+        "amount": "236.93"
+      },
+      {
+        "name": "SGST",
+        "rate": "2.5",
+        "taxable_base": "9476.58",
+        "amount": "236.90"
+      }
+    ],
+    "subtotal": "9476.58",
+    "discount": {
+      "amount": "379.06",
+      "rate": null
+    },
+    "shipping": "33.21",
+    "total_tax": "473.83",
+    "grand_total": "9604.56",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00001",
+      "invoice_date": "2024-04-21",
+      "due_date": "2024-06-20",
+      "purchase_order": "PO-2800"
+    },
+    "vendor": {
+      "name": "Synthetic DarkOliveGreen Supply 01",
+      "address": {
+        "street": "454 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0001"
+    },
+    "customer": {
+      "name": "Example Johnson Trading 01",
+      "address": {
+        "street": "363 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0001"
+    },
+    "billing_address": {
+      "street": "363 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "756 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-001",
+        "quantity": "6",
+        "unit_price": "422.90",
+        "discount": {
+          "amount": "126.87",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "114.79",
+        "total": "2410.53"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-002",
+        "quantity": "7",
+        "unit_price": "447.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "149.27",
+        "total": "3134.74"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-003",
+        "quantity": "6",
+        "unit_price": "20.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "5.88",
+        "total": "123.48"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-004",
+        "quantity": "15",
+        "unit_price": "173.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "124.06",
+        "total": "2605.20"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-005",
+        "quantity": "10",
+        "unit_price": "176.47",
+        "discount": {
+          "amount": "88.24",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "79.83",
+        "total": "1676.46"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "2.5",
+        "taxable_base": "9476.58",
+        "amount": "236.93"
+      },
+      {
+        "name": "SGST",
+        "rate": "2.5",
+        "taxable_base": "9476.58",
+        "amount": "236.90"
+      }
+    ],
+    "subtotal": "9476.58",
+    "discount": {
+      "amount": "379.06",
+      "rate": null
+    },
+    "shipping": "33.21",
+    "total_tax": "473.83",
+    "grand_total": "9611.56",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "grand_total",
+      "intended": "9604.56",
+      "displayed": "9611.56"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "grand_total",
+      "message": null
+    },
+    {
+      "code": "near_duplicate",
+      "outcome": "warning",
+      "field": null,
+      "message": null
+    }
+  ]
+}

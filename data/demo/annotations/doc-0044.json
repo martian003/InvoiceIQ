@@ -1,0 +1,264 @@
+{
+  "document_id": "doc-0044",
+  "document_path": "documents/doc-0044.pdf",
+  "annotation_path": "annotations/doc-0044.json",
+  "format": "digital_pdf",
+  "category": "discounted",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0044",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3051,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Document Bill to\nSynthetic WhiteSmoke Supply 44 Example Baker Trading 44\n464 Sample Avenue Issued 2025-11-23 635 Example Road\nDemo City Due 2025-12-08 Sample Town\nIndia Order PO-2843 India\nDEMO-V-0044 DEMO-C-0044\nShip to\n301 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n3 IQ-03-001 Cable tray 121.01 0.00 43.56 12 406.59\n13 IQ-03-002 Label cartridges 110.98 72.14 164.47 12 1535.07\n1 IQ-03-003 Packing rolls 271.76 0.00 32.61 12 304.37\nSubtotal (excl. tax) 2005.39\nInvoice discount 80.22\nShipping 0.00\nIGST 12% on 2005.39 240.64\nTotal tax 240.64\nGrand total 2165.81\nPayment\nNet 15 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00044",
+      "invoice_date": "2025-11-23",
+      "due_date": "2025-12-08",
+      "purchase_order": "PO-2843"
+    },
+    "vendor": {
+      "name": "Synthetic WhiteSmoke Supply 44",
+      "address": {
+        "street": "464 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0044"
+    },
+    "customer": {
+      "name": "Example Baker Trading 44",
+      "address": {
+        "street": "635 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0044"
+    },
+    "billing_address": {
+      "street": "635 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "301 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-001",
+        "quantity": "3",
+        "unit_price": "121.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "43.56",
+        "total": "406.59"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-002",
+        "quantity": "13",
+        "unit_price": "110.98",
+        "discount": {
+          "amount": "72.14",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "164.47",
+        "total": "1535.07"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-003",
+        "quantity": "1",
+        "unit_price": "271.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "32.61",
+        "total": "304.37"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "12",
+        "taxable_base": "2005.39",
+        "amount": "240.64"
+      }
+    ],
+    "subtotal": "2005.39",
+    "discount": {
+      "amount": "80.22",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "240.64",
+    "grand_total": "2165.81",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": null,
+      "invoice_date": "2025-11-23",
+      "due_date": "2025-12-08",
+      "purchase_order": "PO-2843"
+    },
+    "vendor": {
+      "name": "Synthetic WhiteSmoke Supply 44",
+      "address": {
+        "street": "464 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0044"
+    },
+    "customer": {
+      "name": "Example Baker Trading 44",
+      "address": {
+        "street": "635 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0044"
+    },
+    "billing_address": {
+      "street": "635 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "301 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-001",
+        "quantity": "3",
+        "unit_price": "121.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "43.56",
+        "total": "406.59"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-002",
+        "quantity": "13",
+        "unit_price": "110.98",
+        "discount": {
+          "amount": "72.14",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "164.47",
+        "total": "1535.07"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-003",
+        "quantity": "1",
+        "unit_price": "271.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "32.61",
+        "total": "304.37"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "12",
+        "taxable_base": "2005.39",
+        "amount": "240.64"
+      }
+    ],
+    "subtotal": "2005.39",
+    "discount": {
+      "amount": "80.22",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "240.64",
+    "grand_total": "2165.81",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.number"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.number",
+      "message": null
+    }
+  ]
+}

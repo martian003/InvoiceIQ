@@ -1,0 +1,430 @@
+{
+  "document_id": "doc-0025",
+  "document_path": "documents/doc-0025.pdf",
+  "annotation_path": "annotations/doc-0025.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0025",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 90882,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nSupplier Bill to Document\nSynthetic Cyan Supply 25 Example Wyatt Trading 25 No. IQ-00025\n316 Sample Avenue 664 Example Road Issued 2024-12-19\nDemo City Sample Town Due 2025-02-17\nUnited Kingdom United Kingdom Order PO-2824\nShip to\n995 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-04-001 Desk organizer 11 521.88 287.03 0 0.00 5453.65\nIQ-04-002 Archive box 3 117.23 0.00 0 0.00 351.69\nIQ-04-003 Label cartridges 10 573.21 0.00 0 0.00 5732.10\nIQ-04-004 Desk organizer 10 450.19 0.00 0 0.00 4501.90\nIQ-04-005 Desk organizer 8 384.67 153.87 0 0.00 2923.49\nIQ-04-006 Packing rolls 4 304.71 0.00 0 0.00 1218.84\nIQ-04-007 Archive box 8 169.83 0.00 0 0.00 1358.64\nIQ-04-008 Label cartridges 15 529.82 0.00 0 0.00 7947.30\nIQ-04-009 Cable tray 15 191.00 143.25 0 0.00 2721.75\nIQ-04-010 Label cartridges 3 50.90 0.00 0 0.00 152.70\nSubtotal (excl. tax) 32362.06\nInvoice discount 1294.48\nShipping 18.37\nTotal tax 0.00\nGrand total 31085.95\nPayment\nNet 60 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00025",
+      "invoice_date": "2024-12-19",
+      "due_date": "2025-02-17",
+      "purchase_order": "PO-2824"
+    },
+    "vendor": {
+      "name": "Synthetic Cyan Supply 25",
+      "address": {
+        "street": "316 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Wyatt Trading 25",
+      "address": {
+        "street": "664 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "664 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "995 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-001",
+        "quantity": "11",
+        "unit_price": "521.88",
+        "discount": {
+          "amount": "287.03",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5453.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-04-002",
+        "quantity": "3",
+        "unit_price": "117.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "351.69"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-04-003",
+        "quantity": "10",
+        "unit_price": "573.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5732.10"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-004",
+        "quantity": "10",
+        "unit_price": "450.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4501.90"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-005",
+        "quantity": "8",
+        "unit_price": "384.67",
+        "discount": {
+          "amount": "153.87",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2923.49"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-04-006",
+        "quantity": "4",
+        "unit_price": "304.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1218.84"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-04-007",
+        "quantity": "8",
+        "unit_price": "169.83",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1358.64"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-04-008",
+        "quantity": "15",
+        "unit_price": "529.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "7947.30"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-04-009",
+        "quantity": "15",
+        "unit_price": "191.00",
+        "discount": {
+          "amount": "143.25",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2721.75"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-04-010",
+        "quantity": "3",
+        "unit_price": "50.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "152.70"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "32362.06",
+    "discount": {
+      "amount": "1294.48",
+      "rate": null
+    },
+    "shipping": "18.37",
+    "total_tax": "0.00",
+    "grand_total": "31085.95",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00025",
+      "invoice_date": "2024-12-19",
+      "due_date": "2025-02-17",
+      "purchase_order": "PO-2824"
+    },
+    "vendor": {
+      "name": "Synthetic Cyan Supply 25",
+      "address": {
+        "street": "316 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Wyatt Trading 25",
+      "address": {
+        "street": "664 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "664 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "995 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-001",
+        "quantity": "11",
+        "unit_price": "521.88",
+        "discount": {
+          "amount": "287.03",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5453.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-04-002",
+        "quantity": "3",
+        "unit_price": "117.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "351.69"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-04-003",
+        "quantity": "10",
+        "unit_price": "573.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5732.10"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-004",
+        "quantity": "10",
+        "unit_price": "450.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4501.90"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-005",
+        "quantity": "8",
+        "unit_price": "384.67",
+        "discount": {
+          "amount": "153.87",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2923.49"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-04-006",
+        "quantity": "4",
+        "unit_price": "304.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1218.84"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-04-007",
+        "quantity": "8",
+        "unit_price": "169.83",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1358.64"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-04-008",
+        "quantity": "15",
+        "unit_price": "529.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "7947.30"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-04-009",
+        "quantity": "15",
+        "unit_price": "191.00",
+        "discount": {
+          "amount": "143.25",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2721.75"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-04-010",
+        "quantity": "3",
+        "unit_price": "50.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "152.70"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "32362.06",
+    "discount": {
+      "amount": "1294.48",
+      "rate": null
+    },
+    "shipping": "18.37",
+    "total_tax": "0.00",
+    "grand_total": "31085.95",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

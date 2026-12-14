@@ -1,0 +1,274 @@
+{
+  "document_id": "doc-0134",
+  "document_path": "documents/doc-0134.pdf",
+  "annotation_path": "annotations/doc-0134.json",
+  "format": "scanned_pdf",
+  "category": "discounted",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0134",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 60697,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nDocument Supplier Bill to\nNo. IQ-00134 Synthetic DarkGreen Supply 134 Example Jones Trading 134\nIssued 2024-06-01 923 Sample Avenue 637 Example Road\nDue 2024-07-31 Demo City Sample Town\nOrder PO-2933 United States United States\nShip to\n65 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-13-001 Packing rolls 574.72 11 0 0.00 0.00 6321.92\nIQ-13-002 Cable tray 345.32 9 0 0.00 0.00 3107.88\nIQ-13-003 Desk organizer 286.17 2 0 0.00 0.00 572.34\nIQ-13-004 Label cartridges 229.09 8 0 91.64 0.00 1741.08\nSubtotal (excl. tax) 11743.22 Payment\nNet 60 / Bank transfer\nInvoice discount 469.73\nShipping 0.00\nTotal tax 0.00\nGrand total 11273.49\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00134",
+      "invoice_date": "2024-06-01",
+      "due_date": "2024-07-31",
+      "purchase_order": "PO-2933"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGreen Supply 134",
+      "address": {
+        "street": "923 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Jones Trading 134",
+      "address": {
+        "street": "637 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "637 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "65 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-001",
+        "quantity": "11",
+        "unit_price": "574.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6321.92"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-002",
+        "quantity": "9",
+        "unit_price": "345.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3107.88"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-13-003",
+        "quantity": "2",
+        "unit_price": "286.17",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "572.34"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-004",
+        "quantity": "8",
+        "unit_price": "229.09",
+        "discount": {
+          "amount": "91.64",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1741.08"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "11743.22",
+    "discount": {
+      "amount": "469.73",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "11273.49",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00134",
+      "invoice_date": "2024-06-01",
+      "due_date": "2024-07-31",
+      "purchase_order": "PO-2933"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGreen Supply 134",
+      "address": {
+        "street": "923 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Jones Trading 134",
+      "address": {
+        "street": "637 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "637 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "65 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-001",
+        "quantity": "11",
+        "unit_price": "574.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6321.92"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-002",
+        "quantity": "9",
+        "unit_price": "345.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3107.88"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-13-003",
+        "quantity": "2",
+        "unit_price": "286.17",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "572.34"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-004",
+        "quantity": "8",
+        "unit_price": "229.09",
+        "discount": {
+          "amount": "91.64",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1741.08"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "11743.22",
+    "discount": {
+      "amount": "469.73",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "11273.49",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

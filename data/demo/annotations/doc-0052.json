@@ -1,0 +1,248 @@
+{
+  "document_id": "doc-0052",
+  "document_path": "documents/doc-0052.pdf",
+  "annotation_path": "annotations/doc-0052.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0052",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 65787,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nSupplier Document Bill to\nSynthetic OliveDrab Supply 52 No. IQ-00052 Example James Trading 52\n861 Sample Avenue Issued 2025-05-29 137 Example Road\nDemo City Due 2025-05-29 Sample Town\nUnited States Order PO-2851 United States\nShip to\n540 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n15 IQ-11-001 Cable tray 545.82 0.00 0.00 0 8187.30\n11 IQ-11-002 Desk organizer 387.71 213.24 0.00 0 4051.57\n13 IQ-11-003 Label cartridges 87.06 0.00 0.00 0 1131.78\nSubtotal (excl. tax) 13370.65\nInvoice discount 0.00\nShipping 7.26\nTotal tax 0.00\nGrand total 13377.91\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00052",
+      "invoice_date": "2025-05-29",
+      "due_date": "2025-05-29",
+      "purchase_order": "PO-2851"
+    },
+    "vendor": {
+      "name": "Synthetic OliveDrab Supply 52",
+      "address": {
+        "street": "861 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example James Trading 52",
+      "address": {
+        "street": "137 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "137 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "540 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-001",
+        "quantity": "15",
+        "unit_price": "545.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "8187.30"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-002",
+        "quantity": "11",
+        "unit_price": "387.71",
+        "discount": {
+          "amount": "213.24",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4051.57"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-003",
+        "quantity": "13",
+        "unit_price": "87.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1131.78"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "13370.65",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "7.26",
+    "total_tax": "0.00",
+    "grand_total": "13377.91",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00052",
+      "invoice_date": "2025-05-29",
+      "due_date": "2025-05-29",
+      "purchase_order": "PO-2851"
+    },
+    "vendor": {
+      "name": "Synthetic OliveDrab Supply 52",
+      "address": {
+        "street": "861 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example James Trading 52",
+      "address": {
+        "street": "137 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "137 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "540 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-001",
+        "quantity": "15",
+        "unit_price": "545.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "8187.30"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-002",
+        "quantity": "11",
+        "unit_price": "387.71",
+        "discount": {
+          "amount": "213.24",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4051.57"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-003",
+        "quantity": "13",
+        "unit_price": "87.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1131.78"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "13370.65",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "7.26",
+    "total_tax": "0.00",
+    "grand_total": "13377.91",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

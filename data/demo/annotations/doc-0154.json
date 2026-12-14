@@ -1,0 +1,302 @@
+{
+  "document_id": "doc-0154",
+  "document_path": "documents/doc-0154.pdf",
+  "annotation_path": "annotations/doc-0154.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0154",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2958,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nBill to Supplier Document\nExample Walsh Trading 154 Synthetic DarkSeaGreen Supply 154 No. IQ-00154\n168 Example Road 119 Sample Avenue\nSample Town Demo City Due 2025-03-24\nIndia India Order PO-2953\nDEMO-C-0154 DEMO-V-0154\nShip to\n446 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nArchive box IQ-13-001 1 467.24 12 56.07 0.00 523.31\nArchive box IQ-13-002 10 344.95 12 413.94 0.00 3863.44\nLabel cartridges IQ-13-003 9 7.21 12 7.79 0.00 72.68\nPacking rolls IQ-13-004 11 137.12 12 171.95 75.42 1604.85\nSubtotal (excl. tax) 5414.53 Payment\nNet 30 / Direct debit\nInvoice discount 0.00\nShipping 27.68\nCGST 6% on 5414.53 324.89\nSGST 6% on 5414.53 324.86\nTotal tax 649.75\nGrand total 6091.96\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00154",
+      "invoice_date": "2025-02-22",
+      "due_date": "2025-03-24",
+      "purchase_order": "PO-2953"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSeaGreen Supply 154",
+      "address": {
+        "street": "119 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0154"
+    },
+    "customer": {
+      "name": "Example Walsh Trading 154",
+      "address": {
+        "street": "168 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0154"
+    },
+    "billing_address": {
+      "street": "168 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "446 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-001",
+        "quantity": "1",
+        "unit_price": "467.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "56.07",
+        "total": "523.31"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-002",
+        "quantity": "10",
+        "unit_price": "344.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "413.94",
+        "total": "3863.44"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-003",
+        "quantity": "9",
+        "unit_price": "7.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "7.79",
+        "total": "72.68"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-004",
+        "quantity": "11",
+        "unit_price": "137.12",
+        "discount": {
+          "amount": "75.42",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "171.95",
+        "total": "1604.85"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "5414.53",
+        "amount": "324.89"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "5414.53",
+        "amount": "324.86"
+      }
+    ],
+    "subtotal": "5414.53",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "27.68",
+    "total_tax": "649.75",
+    "grand_total": "6091.96",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00154",
+      "invoice_date": null,
+      "due_date": "2025-03-24",
+      "purchase_order": "PO-2953"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSeaGreen Supply 154",
+      "address": {
+        "street": "119 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0154"
+    },
+    "customer": {
+      "name": "Example Walsh Trading 154",
+      "address": {
+        "street": "168 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0154"
+    },
+    "billing_address": {
+      "street": "168 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "446 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-001",
+        "quantity": "1",
+        "unit_price": "467.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "56.07",
+        "total": "523.31"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-002",
+        "quantity": "10",
+        "unit_price": "344.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "413.94",
+        "total": "3863.44"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-003",
+        "quantity": "9",
+        "unit_price": "7.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "7.79",
+        "total": "72.68"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-004",
+        "quantity": "11",
+        "unit_price": "137.12",
+        "discount": {
+          "amount": "75.42",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "171.95",
+        "total": "1604.85"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "5414.53",
+        "amount": "324.89"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "5414.53",
+        "amount": "324.86"
+      }
+    ],
+    "subtotal": "5414.53",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "27.68",
+    "total_tax": "649.75",
+    "grand_total": "6091.96",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.invoice_date"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.invoice_date",
+      "message": null
+    }
+  ]
+}

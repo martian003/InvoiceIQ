@@ -1,0 +1,410 @@
+{
+  "document_id": "doc-0150",
+  "document_path": "documents/doc-0150.pdf",
+  "annotation_path": "annotations/doc-0150.json",
+  "format": "digital_pdf",
+  "category": "retail_receipt",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0150",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3250,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nDocument Bill to\nNo. IQ-00150 Example Whitehead Trading 150\nIssued 2024-03-05 249 Example Road\nDue 2024-03-05 Sample Town\nOrder PO-2949 United Kingdom\nDEMO-C-0150\nShip to\n53 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-inclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-09-001 Desk organizer 436.79 1 10 0.00 39.71 436.79\nIQ-09-002 Cable tray 531.07 14 10 0.00 675.91 7434.98\nIQ-09-003 Cable tray 111.18 11 10 0.00 111.18 1222.98\nIQ-09-004 Desk organizer 294.93 3 10 44.24 76.41 840.55\nIQ-09-005 Cable tray 373.66 3 10 0.00 101.91 1120.98\nIQ-09-006 Desk organizer 574.10 11 10 0.00 574.10 6315.10\nIQ-09-007 Label cartridges 482.22 12 10 0.00 526.06 5786.64\nIQ-09-008 Desk organizer 28.98 6 10 8.69 15.02 165.19\nIQ-09-009 Desk organizer 322.08 13 10 0.00 380.64 4187.04\nSubtotal (excl. tax) 25009.31 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 25009.31 2500.94\nTotal tax 2500.94\nGrand total 27510.25\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00150",
+      "invoice_date": "2024-03-05",
+      "due_date": "2024-03-05",
+      "purchase_order": "PO-2949"
+    },
+    "vendor": {
+      "name": "Synthetic LightCoral Supply 150",
+      "address": {
+        "street": "388 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0150"
+    },
+    "customer": {
+      "name": "Example Whitehead Trading 150",
+      "address": {
+        "street": "249 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0150"
+    },
+    "billing_address": {
+      "street": "249 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "53 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-001",
+        "quantity": "1",
+        "unit_price": "436.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "39.71",
+        "total": "436.79"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-002",
+        "quantity": "14",
+        "unit_price": "531.07",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "675.91",
+        "total": "7434.98"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-003",
+        "quantity": "11",
+        "unit_price": "111.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "111.18",
+        "total": "1222.98"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-004",
+        "quantity": "3",
+        "unit_price": "294.93",
+        "discount": {
+          "amount": "44.24",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "76.41",
+        "total": "840.55"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-005",
+        "quantity": "3",
+        "unit_price": "373.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "101.91",
+        "total": "1120.98"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-006",
+        "quantity": "11",
+        "unit_price": "574.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "574.10",
+        "total": "6315.10"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-007",
+        "quantity": "12",
+        "unit_price": "482.22",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "526.06",
+        "total": "5786.64"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-008",
+        "quantity": "6",
+        "unit_price": "28.98",
+        "discount": {
+          "amount": "8.69",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "15.02",
+        "total": "165.19"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-009",
+        "quantity": "13",
+        "unit_price": "322.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "380.64",
+        "total": "4187.04"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "25009.31",
+        "amount": "2500.94"
+      }
+    ],
+    "subtotal": "25009.31",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2500.94",
+    "grand_total": "27510.25",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00150",
+      "invoice_date": "2024-03-05",
+      "due_date": "2024-03-05",
+      "purchase_order": "PO-2949"
+    },
+    "vendor": null,
+    "customer": {
+      "name": "Example Whitehead Trading 150",
+      "address": {
+        "street": "249 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0150"
+    },
+    "billing_address": {
+      "street": "249 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "53 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-001",
+        "quantity": "1",
+        "unit_price": "436.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "39.71",
+        "total": "436.79"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-002",
+        "quantity": "14",
+        "unit_price": "531.07",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "675.91",
+        "total": "7434.98"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-003",
+        "quantity": "11",
+        "unit_price": "111.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "111.18",
+        "total": "1222.98"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-004",
+        "quantity": "3",
+        "unit_price": "294.93",
+        "discount": {
+          "amount": "44.24",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "76.41",
+        "total": "840.55"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-005",
+        "quantity": "3",
+        "unit_price": "373.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "101.91",
+        "total": "1120.98"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-006",
+        "quantity": "11",
+        "unit_price": "574.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "574.10",
+        "total": "6315.10"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-007",
+        "quantity": "12",
+        "unit_price": "482.22",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "526.06",
+        "total": "5786.64"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-008",
+        "quantity": "6",
+        "unit_price": "28.98",
+        "discount": {
+          "amount": "8.69",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "15.02",
+        "total": "165.19"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-009",
+        "quantity": "13",
+        "unit_price": "322.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "380.64",
+        "total": "4187.04"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "25009.31",
+        "amount": "2500.94"
+      }
+    ],
+    "subtotal": "25009.31",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2500.94",
+    "grand_total": "27510.25",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "vendor"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "vendor",
+      "message": null
+    }
+  ]
+}

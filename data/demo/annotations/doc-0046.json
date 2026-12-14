@@ -1,0 +1,441 @@
+{
+  "document_id": "doc-0046",
+  "document_path": "documents/doc-0046.pdf",
+  "annotation_path": "annotations/doc-0046.json",
+  "format": "scanned_pdf",
+  "category": "indian_gst",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0046",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 90421,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nDocument Supplier Bill to\nNo. IQ-00046 Synthetic PaleGoldenRod Supply 46 Example Cox Trading 46\nIssued 2025-07-13 843 Sample Avenue 668 Example Road\nDue 2025-08-12 Demo City Sample Town\nOrder PO-2845 India India\nDEMO-V-0046 DEMO-C-0046\nShip to\n189 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-05-001 Cable tray 517.88 9 18 0.00 838.97 5499.89\nIQ-05-002 Label cartridges 15.82 9 18 0.00 25.63 168.01\nIQ-05-003 Archive box 310.60 14 18 0.00 782.71 5131.11\nIQ-05-004 Packing rolls 256.04 11 18 140.82 481.61 3157.23\nIQ-05-005 Archive box 492.26 5 18 0.00 443.03 2904.33\nIQ-05-006 Archive box 519.26 6 18 0.00 560.80 3676.36\nIQ-05-007 Archive box 160.52 6 18 0.00 173.36 1136.48\nIQ-05-008 Packing rolls 383.85 13 18 249.50 853.30 5593.85\nIQ-05-009 Packing rolls 31.55 3 18 0.00 17.04 111.69\nSubtotal (excl. tax) 23202.50 Payment\nNet 30 / Direct debit\nInvoice discount 0.00\nShipping 35.01\nCGST 9% on 23202.50 2088.25\nSGST 9% on 23202.50 2088.20\nTotal tax 4176.45\nGrand total 27420.96\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00046",
+      "invoice_date": "2025-07-13",
+      "due_date": "2025-08-12",
+      "purchase_order": "PO-2845"
+    },
+    "vendor": {
+      "name": "Synthetic PaleGoldenRod Supply 46",
+      "address": {
+        "street": "843 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0046"
+    },
+    "customer": {
+      "name": "Example Cox Trading 46",
+      "address": {
+        "street": "668 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0046"
+    },
+    "billing_address": {
+      "street": "668 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "189 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-001",
+        "quantity": "9",
+        "unit_price": "517.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "838.97",
+        "total": "5499.89"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-002",
+        "quantity": "9",
+        "unit_price": "15.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "25.63",
+        "total": "168.01"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-003",
+        "quantity": "14",
+        "unit_price": "310.60",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "782.71",
+        "total": "5131.11"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-05-004",
+        "quantity": "11",
+        "unit_price": "256.04",
+        "discount": {
+          "amount": "140.82",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "481.61",
+        "total": "3157.23"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-005",
+        "quantity": "5",
+        "unit_price": "492.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "443.03",
+        "total": "2904.33"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-006",
+        "quantity": "6",
+        "unit_price": "519.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "560.80",
+        "total": "3676.36"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-007",
+        "quantity": "6",
+        "unit_price": "160.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "173.36",
+        "total": "1136.48"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-05-008",
+        "quantity": "13",
+        "unit_price": "383.85",
+        "discount": {
+          "amount": "249.50",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "853.30",
+        "total": "5593.85"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-05-009",
+        "quantity": "3",
+        "unit_price": "31.55",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "17.04",
+        "total": "111.69"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "23202.50",
+        "amount": "2088.25"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "23202.50",
+        "amount": "2088.20"
+      }
+    ],
+    "subtotal": "23202.50",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "35.01",
+    "total_tax": "4176.45",
+    "grand_total": "27413.96",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00046",
+      "invoice_date": "2025-07-13",
+      "due_date": "2025-08-12",
+      "purchase_order": "PO-2845"
+    },
+    "vendor": {
+      "name": "Synthetic PaleGoldenRod Supply 46",
+      "address": {
+        "street": "843 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0046"
+    },
+    "customer": {
+      "name": "Example Cox Trading 46",
+      "address": {
+        "street": "668 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0046"
+    },
+    "billing_address": {
+      "street": "668 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "189 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-001",
+        "quantity": "9",
+        "unit_price": "517.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "838.97",
+        "total": "5499.89"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-002",
+        "quantity": "9",
+        "unit_price": "15.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "25.63",
+        "total": "168.01"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-003",
+        "quantity": "14",
+        "unit_price": "310.60",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "782.71",
+        "total": "5131.11"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-05-004",
+        "quantity": "11",
+        "unit_price": "256.04",
+        "discount": {
+          "amount": "140.82",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "481.61",
+        "total": "3157.23"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-005",
+        "quantity": "5",
+        "unit_price": "492.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "443.03",
+        "total": "2904.33"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-006",
+        "quantity": "6",
+        "unit_price": "519.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "560.80",
+        "total": "3676.36"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-007",
+        "quantity": "6",
+        "unit_price": "160.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "173.36",
+        "total": "1136.48"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-05-008",
+        "quantity": "13",
+        "unit_price": "383.85",
+        "discount": {
+          "amount": "249.50",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "853.30",
+        "total": "5593.85"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-05-009",
+        "quantity": "3",
+        "unit_price": "31.55",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "17.04",
+        "total": "111.69"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "23202.50",
+        "amount": "2088.25"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "23202.50",
+        "amount": "2088.20"
+      }
+    ],
+    "subtotal": "23202.50",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "35.01",
+    "total_tax": "4176.45",
+    "grand_total": "27420.96",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "grand_total",
+      "intended": "27413.96",
+      "displayed": "27420.96"
+    }
+  ],
+  "image_degradations": [
+    {
+      "name": "skew",
+      "value": 3
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "grand_total",
+      "message": null
+    }
+  ]
+}

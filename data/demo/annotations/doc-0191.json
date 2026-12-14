@@ -1,0 +1,274 @@
+{
+  "document_id": "doc-0191",
+  "document_path": "documents/doc-0191.pdf",
+  "annotation_path": "annotations/doc-0191.json",
+  "format": "digital_pdf",
+  "category": "international_commercial",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0191",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2980,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nBill to Document Supplier\nExample Smith Trading 191 No. IQ-00191 Synthetic PowderBlue Supply 191\n495 Example Road Issued 2024-07-07 513 Sample Avenue\nSample Town Due 2024-08-21 Demo City\nUnited States Order PO-2990 United States\nShip to\n150 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nArchive box 4 452.97 IQ-10-001 0.00 0.00 0 1811.88\nLabel cartridges 6 54.58 IQ-10-002 0.00 0.00 0 327.48\nCable tray 3 331.70 IQ-10-003 49.76 0.00 0 945.34\nPacking rolls 8 469.12 IQ-10-004 0.00 0.00 0 3752.96\nSubtotal (excl. tax) 6837.66\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 6837.66\nPayment\nNet 45 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00191",
+      "invoice_date": "2024-07-07",
+      "due_date": "2024-08-21",
+      "purchase_order": "PO-2990"
+    },
+    "vendor": {
+      "name": "Synthetic PowderBlue Supply 191",
+      "address": {
+        "street": "513 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Smith Trading 191",
+      "address": {
+        "street": "495 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "495 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "150 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-001",
+        "quantity": "4",
+        "unit_price": "452.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1811.88"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-002",
+        "quantity": "6",
+        "unit_price": "54.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "327.48"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-003",
+        "quantity": "3",
+        "unit_price": "331.70",
+        "discount": {
+          "amount": "49.76",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "945.34"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-004",
+        "quantity": "8",
+        "unit_price": "469.12",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3752.96"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "6837.66",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "6837.66",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00191",
+      "invoice_date": "2024-07-07",
+      "due_date": "2024-08-21",
+      "purchase_order": "PO-2990"
+    },
+    "vendor": {
+      "name": "Synthetic PowderBlue Supply 191",
+      "address": {
+        "street": "513 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Smith Trading 191",
+      "address": {
+        "street": "495 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "495 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "150 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-001",
+        "quantity": "4",
+        "unit_price": "452.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1811.88"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-002",
+        "quantity": "6",
+        "unit_price": "54.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "327.48"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-003",
+        "quantity": "3",
+        "unit_price": "331.70",
+        "discount": {
+          "amount": "49.76",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "945.34"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-004",
+        "quantity": "8",
+        "unit_price": "469.12",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3752.96"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "6837.66",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "6837.66",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

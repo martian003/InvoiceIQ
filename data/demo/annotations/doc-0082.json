@@ -1,0 +1,552 @@
+{
+  "document_id": "doc-0082",
+  "document_path": "documents/doc-0082.pdf",
+  "annotation_path": "annotations/doc-0082.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0082",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3142,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nBill to Supplier Document\nExample Hayes Trading 82 Synthetic Tomato Supply 82 No. IQ-00082\n274 Example Road 110 Sample Avenue Issued 2024-04-18\nSample Town Demo City Due 2024-04-18\nIndia India Order PO-2881\nDEMO-C-0082 DEMO-V-0082\nShip to\n237 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nLabel cartridges IQ-01-001 15 572.42 0.00 10131.83\nPacking rolls IQ-01-002 9 26.59 0.00 282.39\nCable tray IQ-01-003 12 534.84 0.00 7573.33\nArchive box IQ-01-004 10 420.73 210.37 4716.38\nDesk organizer IQ-01-005 2 506.44 0.00 1195.20\nPacking rolls IQ-01-006 11 438.11 0.00 5686.67\nCable tray IQ-01-007 3 426.51 0.00 1509.85\nLabel cartridges IQ-01-008 1 371.61 18.58 416.58\nLabel cartridges IQ-01-009 13 219.81 0.00 3371.89\nSubtotal (excl. tax) 29562.80 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 21.91\nGrand total 34906.03\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00082",
+      "invoice_date": "2024-04-18",
+      "due_date": "2024-04-18",
+      "purchase_order": "PO-2881"
+    },
+    "vendor": {
+      "name": "Synthetic Tomato Supply 82",
+      "address": {
+        "street": "110 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0082"
+    },
+    "customer": {
+      "name": "Example Hayes Trading 82",
+      "address": {
+        "street": "274 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0082"
+    },
+    "billing_address": {
+      "street": "274 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "237 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-001",
+        "quantity": "15",
+        "unit_price": "572.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1545.53",
+        "total": "10131.83"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-01-002",
+        "quantity": "9",
+        "unit_price": "26.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "43.08",
+        "total": "282.39"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-01-003",
+        "quantity": "12",
+        "unit_price": "534.84",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1155.25",
+        "total": "7573.33"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-01-004",
+        "quantity": "10",
+        "unit_price": "420.73",
+        "discount": {
+          "amount": "210.37",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "719.45",
+        "total": "4716.38"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-01-005",
+        "quantity": "2",
+        "unit_price": "506.44",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "182.32",
+        "total": "1195.20"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-01-006",
+        "quantity": "11",
+        "unit_price": "438.11",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "867.46",
+        "total": "5686.67"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-01-007",
+        "quantity": "3",
+        "unit_price": "426.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "230.32",
+        "total": "1509.85"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-008",
+        "quantity": "1",
+        "unit_price": "371.61",
+        "discount": {
+          "amount": "18.58",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "63.55",
+        "total": "416.58"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-009",
+        "quantity": "13",
+        "unit_price": "219.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "514.36",
+        "total": "3371.89"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "29562.80",
+        "amount": "2660.68"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "29562.80",
+        "amount": "2660.64"
+      }
+    ],
+    "subtotal": "29562.80",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "21.91",
+    "total_tax": "5321.32",
+    "grand_total": "34906.03",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00082",
+      "invoice_date": "2024-04-18",
+      "due_date": "2024-04-18",
+      "purchase_order": "PO-2881"
+    },
+    "vendor": {
+      "name": "Synthetic Tomato Supply 82",
+      "address": {
+        "street": "110 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0082"
+    },
+    "customer": {
+      "name": "Example Hayes Trading 82",
+      "address": {
+        "street": "274 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0082"
+    },
+    "billing_address": {
+      "street": "274 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "237 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-001",
+        "quantity": "15",
+        "unit_price": "572.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "10131.83"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-01-002",
+        "quantity": "9",
+        "unit_price": "26.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "282.39"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-01-003",
+        "quantity": "12",
+        "unit_price": "534.84",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "7573.33"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-01-004",
+        "quantity": "10",
+        "unit_price": "420.73",
+        "discount": {
+          "amount": "210.37",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "4716.38"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-01-005",
+        "quantity": "2",
+        "unit_price": "506.44",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1195.20"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-01-006",
+        "quantity": "11",
+        "unit_price": "438.11",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "5686.67"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-01-007",
+        "quantity": "3",
+        "unit_price": "426.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1509.85"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-008",
+        "quantity": "1",
+        "unit_price": "371.61",
+        "discount": {
+          "amount": "18.58",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "416.58"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-009",
+        "quantity": "13",
+        "unit_price": "219.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "3371.89"
+      }
+    ],
+    "taxes": null,
+    "subtotal": "29562.80",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "21.91",
+    "total_tax": null,
+    "grand_total": "34906.03",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "taxes",
+    "total_tax",
+    "line_items.0.tax_amount",
+    "line_items.0.tax_rate",
+    "line_items.1.tax_amount",
+    "line_items.1.tax_rate",
+    "line_items.2.tax_amount",
+    "line_items.2.tax_rate",
+    "line_items.3.tax_amount",
+    "line_items.3.tax_rate",
+    "line_items.4.tax_amount",
+    "line_items.4.tax_rate",
+    "line_items.5.tax_amount",
+    "line_items.5.tax_rate",
+    "line_items.6.tax_amount",
+    "line_items.6.tax_rate",
+    "line_items.7.tax_amount",
+    "line_items.7.tax_rate",
+    "line_items.8.tax_amount",
+    "line_items.8.tax_rate"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "taxes",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "total_tax",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.3.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.3.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.4.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.4.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.5.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.5.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.6.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.6.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.7.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.7.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.8.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.8.tax_rate",
+      "message": null
+    }
+  ]
+}

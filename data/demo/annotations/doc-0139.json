@@ -1,0 +1,444 @@
+{
+  "document_id": "doc-0139",
+  "document_path": "documents/doc-0139.pdf",
+  "annotation_path": "annotations/doc-0139.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0139",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3186,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic Purple Supply 139 Example Bass Trading 139 No. IQ-00139\n43 Sample Avenue 377 Example Road Issued 2024-07-27\nDemo City Sample Town Due 2024-09-25\nUnited Kingdom United Kingdom Order PO-2938\nDEMO-V-0139 DEMO-C-0139\nShip to\n843 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nLabel cartridges 10 IQ-18-001 439.72 0.00 10 439.72 4836.92\nCable tray 11 IQ-18-002 492.62 0.00 10 541.88 5960.70\nLabel cartridges 5 IQ-18-003 577.56 144.39 10 274.34 3017.75\nCable tray 13 IQ-18-004 10.86 0.00 10 14.12 155.30\nLabel cartridges 2 IQ-18-005 19.06 0.00 10 3.81 41.93\nArchive box 3 IQ-18-006 37.27 0.00 10 11.18 122.99\nDesk organizer 4 IQ-18-007 177.46 35.49 10 67.44 741.79\nPacking rolls 5 IQ-18-008 450.36 0.00 10 225.18 2476.98\nArchive box 3 IQ-18-009 552.59 0.00 10 165.78 1823.55\nPacking rolls 12 IQ-18-010 516.53 0.00 10 619.84 6818.20\nPayment Subtotal (excl. tax) 23632.82\nNet 60 / Bank transfer\nInvoice discount 945.31\nShipping 19.53\nVAT 10% on 23632.82 2363.29\nTotal tax 2363.29\nGrand total 25070.33\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00139",
+      "invoice_date": "2024-07-27",
+      "due_date": "2024-09-25",
+      "purchase_order": "PO-2938"
+    },
+    "vendor": {
+      "name": "Synthetic Purple Supply 139",
+      "address": {
+        "street": "43 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0139"
+    },
+    "customer": {
+      "name": "Example Bass Trading 139",
+      "address": {
+        "street": "377 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0139"
+    },
+    "billing_address": {
+      "street": "377 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "843 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-001",
+        "quantity": "10",
+        "unit_price": "439.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "439.72",
+        "total": "4836.92"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-002",
+        "quantity": "11",
+        "unit_price": "492.62",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "541.88",
+        "total": "5960.70"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-003",
+        "quantity": "5",
+        "unit_price": "577.56",
+        "discount": {
+          "amount": "144.39",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "274.34",
+        "total": "3017.75"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-004",
+        "quantity": "13",
+        "unit_price": "10.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "14.12",
+        "total": "155.30"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-005",
+        "quantity": "2",
+        "unit_price": "19.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "3.81",
+        "total": "41.93"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-006",
+        "quantity": "3",
+        "unit_price": "37.27",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "11.18",
+        "total": "122.99"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-007",
+        "quantity": "4",
+        "unit_price": "177.46",
+        "discount": {
+          "amount": "35.49",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "67.44",
+        "total": "741.79"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-008",
+        "quantity": "5",
+        "unit_price": "450.36",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "225.18",
+        "total": "2476.98"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-009",
+        "quantity": "3",
+        "unit_price": "552.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "165.78",
+        "total": "1823.55"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-010",
+        "quantity": "12",
+        "unit_price": "516.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "619.84",
+        "total": "6818.20"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "23632.82",
+        "amount": "2363.29"
+      }
+    ],
+    "subtotal": "23632.82",
+    "discount": {
+      "amount": "945.31",
+      "rate": null
+    },
+    "shipping": "19.53",
+    "total_tax": "2363.29",
+    "grand_total": "25070.33",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00139",
+      "invoice_date": "2024-07-27",
+      "due_date": "2024-09-25",
+      "purchase_order": "PO-2938"
+    },
+    "vendor": {
+      "name": "Synthetic Purple Supply 139",
+      "address": {
+        "street": "43 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0139"
+    },
+    "customer": {
+      "name": "Example Bass Trading 139",
+      "address": {
+        "street": "377 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0139"
+    },
+    "billing_address": {
+      "street": "377 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "843 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-001",
+        "quantity": "10",
+        "unit_price": "439.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "439.72",
+        "total": "4836.92"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-002",
+        "quantity": "11",
+        "unit_price": "492.62",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "541.88",
+        "total": "5960.70"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-003",
+        "quantity": "5",
+        "unit_price": "577.56",
+        "discount": {
+          "amount": "144.39",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "274.34",
+        "total": "3017.75"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-004",
+        "quantity": "13",
+        "unit_price": "10.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "14.12",
+        "total": "155.30"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-005",
+        "quantity": "2",
+        "unit_price": "19.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "3.81",
+        "total": "41.93"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-006",
+        "quantity": "3",
+        "unit_price": "37.27",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "11.18",
+        "total": "122.99"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-007",
+        "quantity": "4",
+        "unit_price": "177.46",
+        "discount": {
+          "amount": "35.49",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "67.44",
+        "total": "741.79"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-008",
+        "quantity": "5",
+        "unit_price": "450.36",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "225.18",
+        "total": "2476.98"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-009",
+        "quantity": "3",
+        "unit_price": "552.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "165.78",
+        "total": "1823.55"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-010",
+        "quantity": "12",
+        "unit_price": "516.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "619.84",
+        "total": "6818.20"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "23632.82",
+        "amount": "2363.29"
+      }
+    ],
+    "subtotal": "23632.82",
+    "discount": {
+      "amount": "945.31",
+      "rate": null
+    },
+    "shipping": "19.53",
+    "total_tax": "2363.29",
+    "grand_total": "25070.33",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

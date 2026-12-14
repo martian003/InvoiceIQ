@@ -1,0 +1,456 @@
+{
+  "document_id": "doc-0151",
+  "document_path": "documents/doc-0151.jpg",
+  "annotation_path": "annotations/doc-0151.json",
+  "format": "jpeg",
+  "category": "tax_exempt",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0151",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 109771,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nBill to Document Supplier\nExample Davis Trading 151 No. IQ-00151 Synthetic CadetBlue Supply 151\n898 Example Road Issued 2025-02-19 846 Sample Avenue\nSample Town Due 2025-03-21 Demo City\nIndia Order PO-2950 India\nShip to\n363 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nPacking rolls 4 341.90 IQ-10-001 0.00 0.00 0 1367.60\nLabel cartridges 7 310.30 IQ-10-002 0.00 0.00 0 2172.10\nArchive box 15 32.93 IQ-10-003 24.70 0.00 0 469.25\nArchive box 11 214.88 IQ-10-004 0.00 0.00 0 2363.68\nPacking rolls 12 344.18 IQ-10-005 0.00 0.00 0 4130.16\nPacking rolls 14 488.71 IQ-10-006 0.00 0.00 0 6841.94\nCable tray 10 359.24 IQ-10-007 179.62 0.00 0 3412.78\nLabel cartridges 3 249.34 IQ-10-008 0.00 0.00 0 748.02\nArchive box 6 387.64 IQ-10-009 0.00 0.00 0 2325.84\nLabel cartridges 9 167.37 IQ-10-010 0.00 0.00 0 1506.33\nCable tray 15 148.57 IQ-10-011 111.43 0.00 0 2117.12\nSubtotal (excl. tax) 27454.82\nInvoice discount 1098.19\nShipping 20.94\nTotal tax 0.00\nGrand total 26377.57\nPayment\nNet 30 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00151",
+      "invoice_date": "2025-02-19",
+      "due_date": "2025-03-21",
+      "purchase_order": "PO-2950"
+    },
+    "vendor": {
+      "name": "Synthetic CadetBlue Supply 151",
+      "address": {
+        "street": "846 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Davis Trading 151",
+      "address": {
+        "street": "898 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "898 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "363 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-001",
+        "quantity": "4",
+        "unit_price": "341.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1367.60"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-002",
+        "quantity": "7",
+        "unit_price": "310.30",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2172.10"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-003",
+        "quantity": "15",
+        "unit_price": "32.93",
+        "discount": {
+          "amount": "24.70",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "469.25"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-004",
+        "quantity": "11",
+        "unit_price": "214.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2363.68"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-005",
+        "quantity": "12",
+        "unit_price": "344.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4130.16"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-006",
+        "quantity": "14",
+        "unit_price": "488.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6841.94"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-007",
+        "quantity": "10",
+        "unit_price": "359.24",
+        "discount": {
+          "amount": "179.62",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3412.78"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-008",
+        "quantity": "3",
+        "unit_price": "249.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "748.02"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-009",
+        "quantity": "6",
+        "unit_price": "387.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2325.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-010",
+        "quantity": "9",
+        "unit_price": "167.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1506.33"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-011",
+        "quantity": "15",
+        "unit_price": "148.57",
+        "discount": {
+          "amount": "111.43",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2117.12"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "27454.82",
+    "discount": {
+      "amount": "1098.19",
+      "rate": null
+    },
+    "shipping": "20.94",
+    "total_tax": "0.00",
+    "grand_total": "26377.57",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00151",
+      "invoice_date": "2025-02-19",
+      "due_date": "2025-03-21",
+      "purchase_order": "PO-2950"
+    },
+    "vendor": {
+      "name": "Synthetic CadetBlue Supply 151",
+      "address": {
+        "street": "846 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Davis Trading 151",
+      "address": {
+        "street": "898 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "898 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "363 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-001",
+        "quantity": "4",
+        "unit_price": "341.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1367.60"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-002",
+        "quantity": "7",
+        "unit_price": "310.30",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2172.10"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-003",
+        "quantity": "15",
+        "unit_price": "32.93",
+        "discount": {
+          "amount": "24.70",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "469.25"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-004",
+        "quantity": "11",
+        "unit_price": "214.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2363.68"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-005",
+        "quantity": "12",
+        "unit_price": "344.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4130.16"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-006",
+        "quantity": "14",
+        "unit_price": "488.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6841.94"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-007",
+        "quantity": "10",
+        "unit_price": "359.24",
+        "discount": {
+          "amount": "179.62",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3412.78"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-008",
+        "quantity": "3",
+        "unit_price": "249.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "748.02"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-009",
+        "quantity": "6",
+        "unit_price": "387.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2325.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-010",
+        "quantity": "9",
+        "unit_price": "167.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1506.33"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-011",
+        "quantity": "15",
+        "unit_price": "148.57",
+        "discount": {
+          "amount": "111.43",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2117.12"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "27454.82",
+    "discount": {
+      "amount": "1098.19",
+      "rate": null
+    },
+    "shipping": "20.94",
+    "total_tax": "0.00",
+    "grand_total": "26377.57",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

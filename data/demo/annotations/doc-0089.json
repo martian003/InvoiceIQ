@@ -1,0 +1,262 @@
+{
+  "document_id": "doc-0089",
+  "document_path": "documents/doc-0089.png",
+  "annotation_path": "annotations/doc-0089.json",
+  "format": "png",
+  "category": "discounted",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0089",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 104364,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic Cornsilk Supply 89 Example Palmer Trading 89 No. IQ-00089\n896 Sample Avenue 377 Example Road Issued 2025-09-26\nDemo City Sample Town Due 2025-09-26\nUnited Kingdom United Kingdom Order PO-2888\nDEMO-V-0089 DEMO-C-0089\nShip to\n984 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-08-001 Label cartridges 9 111.85 50.33 20 191.26 1147.58\nIQ-08-002 Desk organizer 5 94.44 0.00 20 94.44 566.64\nIQ-08-003 Label cartridges 6 554.30 0.00 20 665.16 3990.96\nSubtotal (excl. tax) 4754.32\nInvoice discount 190.17\nShipping 0.00\nVAT 20% on 4754.32 950.86\nTotal tax 950.86\nGrand total 5515.01\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00089",
+      "invoice_date": "2025-09-26",
+      "due_date": "2025-09-26",
+      "purchase_order": "PO-2888"
+    },
+    "vendor": {
+      "name": "Synthetic Cornsilk Supply 89",
+      "address": {
+        "street": "896 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0089"
+    },
+    "customer": {
+      "name": "Example Palmer Trading 89",
+      "address": {
+        "street": "377 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0089"
+    },
+    "billing_address": {
+      "street": "377 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "984 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-001",
+        "quantity": "9",
+        "unit_price": "111.85",
+        "discount": {
+          "amount": "50.33",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "191.26",
+        "total": "1147.58"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-002",
+        "quantity": "5",
+        "unit_price": "94.44",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "94.44",
+        "total": "566.64"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-003",
+        "quantity": "6",
+        "unit_price": "554.30",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "665.16",
+        "total": "3990.96"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "4754.32",
+        "amount": "950.86"
+      }
+    ],
+    "subtotal": "4754.32",
+    "discount": {
+      "amount": "190.17",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "950.86",
+    "grand_total": "5515.01",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00089",
+      "invoice_date": "2025-09-26",
+      "due_date": "2025-09-26",
+      "purchase_order": "PO-2888"
+    },
+    "vendor": {
+      "name": "Synthetic Cornsilk Supply 89",
+      "address": {
+        "street": "896 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0089"
+    },
+    "customer": {
+      "name": "Example Palmer Trading 89",
+      "address": {
+        "street": "377 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0089"
+    },
+    "billing_address": {
+      "street": "377 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "984 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-001",
+        "quantity": "9",
+        "unit_price": "111.85",
+        "discount": {
+          "amount": "50.33",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "191.26",
+        "total": "1147.58"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-002",
+        "quantity": "5",
+        "unit_price": "94.44",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "94.44",
+        "total": "566.64"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-003",
+        "quantity": "6",
+        "unit_price": "554.30",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "665.16",
+        "total": "3990.96"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "4754.32",
+        "amount": "950.86"
+      }
+    ],
+    "subtotal": "4754.32",
+    "discount": {
+      "amount": "190.17",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "950.86",
+    "grand_total": "5515.01",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

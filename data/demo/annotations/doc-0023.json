@@ -1,0 +1,262 @@
+{
+  "document_id": "doc-0023",
+  "document_path": "documents/doc-0023.pdf",
+  "annotation_path": "annotations/doc-0023.json",
+  "format": "digital_pdf",
+  "category": "wholesale",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0023",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2939,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nBill to Document Supplier\nExample Williams Trading 23 No. IQ-00023 Synthetic CornflowerBlue Supply 23\n346 Example Road Issued 2025-10-27 882 Sample Avenue\nSample Town Due 2025-10-27 Demo City\nIndia Order PO-2822 India\nDEMO-C-0023 DEMO-V-0023\nShip to\n882 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nDesk organizer 64 573.27 IQ-02-001 0.00 6604.07 18 43293.35\nPacking rolls 21 310.18 IQ-02-002 0.00 1172.48 18 7686.26\nLabel cartridges 55 410.95 IQ-02-003 1130.11 3864.99 18 25337.13\nSubtotal (excl. tax) 64675.20\nInvoice discount 0.00\nShipping 0.00\nIGST 18% on 64675.20 11641.54\nTotal tax 11641.54\nGrand total 76316.74\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00023",
+      "invoice_date": "2025-10-27",
+      "due_date": "2025-10-27",
+      "purchase_order": "PO-2822"
+    },
+    "vendor": {
+      "name": "Synthetic CornflowerBlue Supply 23",
+      "address": {
+        "street": "882 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0023"
+    },
+    "customer": {
+      "name": "Example Williams Trading 23",
+      "address": {
+        "street": "346 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0023"
+    },
+    "billing_address": {
+      "street": "346 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "882 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-001",
+        "quantity": "64",
+        "unit_price": "573.27",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "6604.07",
+        "total": "43293.35"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-002",
+        "quantity": "21",
+        "unit_price": "310.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1172.48",
+        "total": "7686.26"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-003",
+        "quantity": "55",
+        "unit_price": "410.95",
+        "discount": {
+          "amount": "1130.11",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "3864.99",
+        "total": "25337.13"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "18",
+        "taxable_base": "64675.20",
+        "amount": "11641.54"
+      }
+    ],
+    "subtotal": "64675.20",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "11641.54",
+    "grand_total": "76316.74",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00023",
+      "invoice_date": "2025-10-27",
+      "due_date": "2025-10-27",
+      "purchase_order": "PO-2822"
+    },
+    "vendor": {
+      "name": "Synthetic CornflowerBlue Supply 23",
+      "address": {
+        "street": "882 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0023"
+    },
+    "customer": {
+      "name": "Example Williams Trading 23",
+      "address": {
+        "street": "346 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0023"
+    },
+    "billing_address": {
+      "street": "346 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "882 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-001",
+        "quantity": "64",
+        "unit_price": "573.27",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "6604.07",
+        "total": "43293.35"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-002",
+        "quantity": "21",
+        "unit_price": "310.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1172.48",
+        "total": "7686.26"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-003",
+        "quantity": "55",
+        "unit_price": "410.95",
+        "discount": {
+          "amount": "1130.11",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "3864.99",
+        "total": "25337.13"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "18",
+        "taxable_base": "64675.20",
+        "amount": "11641.54"
+      }
+    ],
+    "subtotal": "64675.20",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "11641.54",
+    "grand_total": "76316.74",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

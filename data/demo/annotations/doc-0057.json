@@ -1,0 +1,418 @@
+{
+  "document_id": "doc-0057",
+  "document_path": "documents/doc-0057.pdf",
+  "annotation_path": "annotations/doc-0057.json",
+  "format": "scanned_pdf",
+  "category": "service",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0057",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 92561,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Bill to Document\nSynthetic MediumSpringGreen Supply 57 Example Rodriguez Trading 57 No. IQ-00057\n477 Sample Avenue 162 Example Road Issued 2025-04-30\nDemo City Sample Town Due 2025-06-29\nUnited Kingdom United Kingdom Order PO-2856\nDEMO-V-0057 DEMO-C-0057\nShip to\n630 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-inclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-16-001 Support hours 5 50.68 12.67 10 21.88 240.73\nIQ-16-002 Catalog updates 9 297.64 0.00 10 243.52 2678.76\nIQ-16-003 Data preparation 14 410.94 0.00 10 523.01 5753.16\nIQ-16-004 Support hours 3 65.86 0.00 10 17.96 197.58\nIQ-16-005 Catalog updates 6 523.44 157.03 10 271.24 2983.61\nIQ-16-006 Equipment inspection 9 242.10 0.00 10 198.08 2178.90\nIQ-16-007 Support hours 4 397.33 0.00 10 144.48 1589.32\nIQ-16-008 Data preparation 9 28.88 0.00 10 23.63 259.92\nIQ-16-009 Catalog updates 1 92.30 4.62 10 7.97 87.68\nSubtotal (excl. tax) 14517.89\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 14517.89 1451.77\nTotal tax 1451.77\nGrand total 15969.66\nPayment\nNet 60 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00057",
+      "invoice_date": "2025-04-30",
+      "due_date": "2025-06-29",
+      "purchase_order": "PO-2856"
+    },
+    "vendor": {
+      "name": "Synthetic MediumSpringGreen Supply 57",
+      "address": {
+        "street": "477 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0057"
+    },
+    "customer": {
+      "name": "Example Rodriguez Trading 57",
+      "address": {
+        "street": "162 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0057"
+    },
+    "billing_address": {
+      "street": "162 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "630 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Support hours",
+        "sku": "IQ-16-001",
+        "quantity": "5",
+        "unit_price": "50.68",
+        "discount": {
+          "amount": "12.67",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "21.88",
+        "total": "240.73"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-16-002",
+        "quantity": "9",
+        "unit_price": "297.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "243.52",
+        "total": "2678.76"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-16-003",
+        "quantity": "14",
+        "unit_price": "410.94",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "523.01",
+        "total": "5753.16"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-16-004",
+        "quantity": "3",
+        "unit_price": "65.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "17.96",
+        "total": "197.58"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-16-005",
+        "quantity": "6",
+        "unit_price": "523.44",
+        "discount": {
+          "amount": "157.03",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "271.24",
+        "total": "2983.61"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-16-006",
+        "quantity": "9",
+        "unit_price": "242.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "198.08",
+        "total": "2178.90"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-16-007",
+        "quantity": "4",
+        "unit_price": "397.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "144.48",
+        "total": "1589.32"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-16-008",
+        "quantity": "9",
+        "unit_price": "28.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "23.63",
+        "total": "259.92"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-16-009",
+        "quantity": "1",
+        "unit_price": "92.30",
+        "discount": {
+          "amount": "4.62",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "7.97",
+        "total": "87.68"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "14517.89",
+        "amount": "1451.77"
+      }
+    ],
+    "subtotal": "14517.89",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1451.77",
+    "grand_total": "15969.66",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00057",
+      "invoice_date": "2025-04-30",
+      "due_date": "2025-06-29",
+      "purchase_order": "PO-2856"
+    },
+    "vendor": {
+      "name": "Synthetic MediumSpringGreen Supply 57",
+      "address": {
+        "street": "477 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0057"
+    },
+    "customer": {
+      "name": "Example Rodriguez Trading 57",
+      "address": {
+        "street": "162 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0057"
+    },
+    "billing_address": {
+      "street": "162 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "630 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Support hours",
+        "sku": "IQ-16-001",
+        "quantity": "5",
+        "unit_price": "50.68",
+        "discount": {
+          "amount": "12.67",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "21.88",
+        "total": "240.73"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-16-002",
+        "quantity": "9",
+        "unit_price": "297.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "243.52",
+        "total": "2678.76"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-16-003",
+        "quantity": "14",
+        "unit_price": "410.94",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "523.01",
+        "total": "5753.16"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-16-004",
+        "quantity": "3",
+        "unit_price": "65.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "17.96",
+        "total": "197.58"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-16-005",
+        "quantity": "6",
+        "unit_price": "523.44",
+        "discount": {
+          "amount": "157.03",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "271.24",
+        "total": "2983.61"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-16-006",
+        "quantity": "9",
+        "unit_price": "242.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "198.08",
+        "total": "2178.90"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-16-007",
+        "quantity": "4",
+        "unit_price": "397.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "144.48",
+        "total": "1589.32"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-16-008",
+        "quantity": "9",
+        "unit_price": "28.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "23.63",
+        "total": "259.92"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-16-009",
+        "quantity": "1",
+        "unit_price": "92.30",
+        "discount": {
+          "amount": "4.62",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "7.97",
+        "total": "87.68"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "14517.89",
+        "amount": "1451.77"
+      }
+    ],
+    "subtotal": "14517.89",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1451.77",
+    "grand_total": "15969.66",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

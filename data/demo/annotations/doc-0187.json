@@ -1,0 +1,222 @@
+{
+  "document_id": "doc-0187",
+  "document_path": "documents/doc-0187.pdf",
+  "annotation_path": "annotations/doc-0187.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0187",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 62488,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nSupplier Bill to Document\nSynthetic PowderBlue Supply 187 Example Reed Trading 187 No. IQ-00187\n361 Sample Avenue 720 Example Road Issued 2024-10-21\nDemo City Sample Town Due 2024-10-21\nUnited States United States Order PO-2986\nShip to\n833 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nArchive box 2 IQ-06-001 487.19 0.00 0 0.00 974.38\nDesk organizer 4 IQ-06-002 409.48 0.00 0 0.00 1637.92\nPayment Subtotal (excl. tax) 2612.30\nDue on receipt / Card\nInvoice discount 104.49\nShipping 5.55\nTotal tax 0.00\nGrand total 2513.36\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00187",
+      "invoice_date": "2024-10-21",
+      "due_date": "2024-10-21",
+      "purchase_order": "PO-2986"
+    },
+    "vendor": {
+      "name": "Synthetic PowderBlue Supply 187",
+      "address": {
+        "street": "361 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Reed Trading 187",
+      "address": {
+        "street": "720 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "720 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "833 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-001",
+        "quantity": "2",
+        "unit_price": "487.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "974.38"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-002",
+        "quantity": "4",
+        "unit_price": "409.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1637.92"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "2612.30",
+    "discount": {
+      "amount": "104.49",
+      "rate": null
+    },
+    "shipping": "5.55",
+    "total_tax": "0.00",
+    "grand_total": "2513.36",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00187",
+      "invoice_date": "2024-10-21",
+      "due_date": "2024-10-21",
+      "purchase_order": "PO-2986"
+    },
+    "vendor": {
+      "name": "Synthetic PowderBlue Supply 187",
+      "address": {
+        "street": "361 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Reed Trading 187",
+      "address": {
+        "street": "720 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "720 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "833 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-001",
+        "quantity": "2",
+        "unit_price": "487.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "974.38"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-002",
+        "quantity": "4",
+        "unit_price": "409.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1637.92"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "2612.30",
+    "discount": {
+      "amount": "104.49",
+      "rate": null
+    },
+    "shipping": "5.55",
+    "total_tax": "0.00",
+    "grand_total": "2513.36",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

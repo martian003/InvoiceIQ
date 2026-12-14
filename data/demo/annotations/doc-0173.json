@@ -1,0 +1,196 @@
+{
+  "document_id": "doc-0173",
+  "document_path": "documents/doc-0173.jpg",
+  "annotation_path": "annotations/doc-0173.json",
+  "format": "jpeg",
+  "category": "international_commercial",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0173",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 58461,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nSupplier Bill to Document\nSynthetic LightBlue Supply 173 Example Adams Trading 173 No. IQ-00173\n658 Sample Avenue 454 Example Road Issued 2024-04-25\nDemo City Sample Town Due 2024-05-10\nUnited States United States Order PO-2972\nShip to\n342 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nDesk organizer IQ-12-001 14 439.42 307.59 0 0.00 5844.29\nSubtotal (excl. tax) 5844.29\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 5844.29\nPayment\nNet 15 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00173",
+      "invoice_date": "2024-04-25",
+      "due_date": "2024-05-10",
+      "purchase_order": "PO-2972"
+    },
+    "vendor": {
+      "name": "Synthetic LightBlue Supply 173",
+      "address": {
+        "street": "658 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Adams Trading 173",
+      "address": {
+        "street": "454 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "454 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "342 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-12-001",
+        "quantity": "14",
+        "unit_price": "439.42",
+        "discount": {
+          "amount": "307.59",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5844.29"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "5844.29",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "5844.29",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00173",
+      "invoice_date": "2024-04-25",
+      "due_date": "2024-05-10",
+      "purchase_order": "PO-2972"
+    },
+    "vendor": {
+      "name": "Synthetic LightBlue Supply 173",
+      "address": {
+        "street": "658 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Adams Trading 173",
+      "address": {
+        "street": "454 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "454 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "342 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-12-001",
+        "quantity": "14",
+        "unit_price": "439.42",
+        "discount": {
+          "amount": "307.59",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5844.29"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "5844.29",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "5844.29",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

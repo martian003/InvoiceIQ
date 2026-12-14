@@ -1,0 +1,276 @@
+{
+  "document_id": "doc-0094",
+  "document_path": "documents/doc-0094.pdf",
+  "annotation_path": "annotations/doc-0094.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0094",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2855,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nDocument Supplier Bill to\nNo. IQ-00094 Synthetic Gold Supply 94 Example Davis Trading 94\n11 Sample Avenue 228 Example Road\nDue 2025-12-21 Demo City Sample Town\nOrder PO-2893 India India\nDEMO-V-0094 DEMO-C-0094\nShip to\n498 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-13-001 Packing rolls 262.24 1 18 0.00 47.20 309.44\nIQ-13-002 Desk organizer 460.88 12 18 0.00 995.50 6526.06\nIQ-13-003 Archive box 432.07 7 18 0.00 544.41 3568.90\nSubtotal (excl. tax) 8817.29 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 4.19\nCGST 9% on 8817.29 793.56\nSGST 9% on 8817.29 793.55\nTotal tax 1587.11\nGrand total 10408.59\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00094",
+      "invoice_date": "2025-12-21",
+      "due_date": "2025-12-21",
+      "purchase_order": "PO-2893"
+    },
+    "vendor": {
+      "name": "Synthetic Gold Supply 94",
+      "address": {
+        "street": "11 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0094"
+    },
+    "customer": {
+      "name": "Example Davis Trading 94",
+      "address": {
+        "street": "228 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0094"
+    },
+    "billing_address": {
+      "street": "228 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "498 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-001",
+        "quantity": "1",
+        "unit_price": "262.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "47.20",
+        "total": "309.44"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-13-002",
+        "quantity": "12",
+        "unit_price": "460.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "995.50",
+        "total": "6526.06"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-003",
+        "quantity": "7",
+        "unit_price": "432.07",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "544.41",
+        "total": "3568.90"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "8817.29",
+        "amount": "793.56"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "8817.29",
+        "amount": "793.55"
+      }
+    ],
+    "subtotal": "8817.29",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "4.19",
+    "total_tax": "1587.11",
+    "grand_total": "10408.59",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00094",
+      "invoice_date": null,
+      "due_date": "2025-12-21",
+      "purchase_order": "PO-2893"
+    },
+    "vendor": {
+      "name": "Synthetic Gold Supply 94",
+      "address": {
+        "street": "11 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0094"
+    },
+    "customer": {
+      "name": "Example Davis Trading 94",
+      "address": {
+        "street": "228 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0094"
+    },
+    "billing_address": {
+      "street": "228 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "498 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-001",
+        "quantity": "1",
+        "unit_price": "262.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "47.20",
+        "total": "309.44"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-13-002",
+        "quantity": "12",
+        "unit_price": "460.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "995.50",
+        "total": "6526.06"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-003",
+        "quantity": "7",
+        "unit_price": "432.07",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "544.41",
+        "total": "3568.90"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "8817.29",
+        "amount": "793.56"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "8817.29",
+        "amount": "793.55"
+      }
+    ],
+    "subtotal": "8817.29",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "4.19",
+    "total_tax": "1587.11",
+    "grand_total": "10408.59",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.invoice_date"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.invoice_date",
+      "message": null
+    }
+  ]
+}

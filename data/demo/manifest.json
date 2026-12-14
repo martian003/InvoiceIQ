@@ -1,0 +1,3851 @@
+{
+  "generator": "invoiceiq-demo",
+  "schema_version": 2,
+  "config": {
+    "count": 200,
+    "seed": 42,
+    "scanned": 0.25,
+    "images": 0.2,
+    "challenging": 0.35
+  },
+  "unseen_templates": [
+    "folio",
+    "outline"
+  ],
+  "documents": [
+    {
+      "document_id": "doc-0001",
+      "document_path": "documents/doc-0001.png",
+      "annotation_path": "annotations/doc-0001.json",
+      "format": "png",
+      "category": "indian_gst",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0001",
+        "source_id": null,
+        "relationship": "source"
+      },
+      "size_bytes": 119817
+    },
+    {
+      "document_id": "doc-0002",
+      "document_path": "documents/doc-0002.pdf",
+      "annotation_path": "annotations/doc-0002.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0002",
+        "source_id": null,
+        "relationship": "source"
+      },
+      "size_bytes": 3088
+    },
+    {
+      "document_id": "doc-0003",
+      "document_path": "documents/doc-0003.jpg",
+      "annotation_path": "annotations/doc-0003.json",
+      "format": "jpeg",
+      "category": "service",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0003",
+        "source_id": null,
+        "relationship": "source"
+      },
+      "size_bytes": 81768
+    },
+    {
+      "document_id": "doc-0004",
+      "document_path": "documents/doc-0004.pdf",
+      "annotation_path": "annotations/doc-0004.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0004",
+        "source_id": null,
+        "relationship": "source"
+      },
+      "size_bytes": 3349
+    },
+    {
+      "document_id": "doc-0005",
+      "document_path": "documents/doc-0005.pdf",
+      "annotation_path": "annotations/doc-0005.json",
+      "format": "scanned_pdf",
+      "category": "wholesale",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0005",
+        "source_id": null,
+        "relationship": "source"
+      },
+      "size_bytes": 73734
+    },
+    {
+      "document_id": "doc-0006",
+      "document_path": "documents/doc-0006.pdf",
+      "annotation_path": "annotations/doc-0006.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0006",
+        "source_id": null,
+        "relationship": "source"
+      },
+      "size_bytes": 3381
+    },
+    {
+      "document_id": "doc-0007",
+      "document_path": "documents/doc-0007.pdf",
+      "annotation_path": "annotations/doc-0007.json",
+      "format": "digital_pdf",
+      "category": "tax_exempt",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0007",
+        "source_id": null,
+        "relationship": "source"
+      },
+      "size_bytes": 3919
+    },
+    {
+      "document_id": "doc-0008",
+      "document_path": "documents/doc-0008.pdf",
+      "annotation_path": "annotations/doc-0008.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0008",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2690
+    },
+    {
+      "document_id": "doc-0009",
+      "document_path": "documents/doc-0009.pdf",
+      "annotation_path": "annotations/doc-0009.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "ledger",
+      "page_count": 3,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0009",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 7601
+    },
+    {
+      "document_id": "doc-0010",
+      "document_path": "documents/doc-0010.pdf",
+      "annotation_path": "annotations/doc-0010.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0010",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2771
+    },
+    {
+      "document_id": "doc-0011",
+      "document_path": "documents/doc-0011.pdf",
+      "annotation_path": "annotations/doc-0011.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0011",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3026
+    },
+    {
+      "document_id": "doc-0012",
+      "document_path": "documents/doc-0012.pdf",
+      "annotation_path": "annotations/doc-0012.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0012",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 4019
+    },
+    {
+      "document_id": "doc-0013",
+      "document_path": "documents/doc-0013.pdf",
+      "annotation_path": "annotations/doc-0013.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0013",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2915
+    },
+    {
+      "document_id": "doc-0014",
+      "document_path": "documents/doc-0014.pdf",
+      "annotation_path": "annotations/doc-0014.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0014",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3057
+    },
+    {
+      "document_id": "doc-0015",
+      "document_path": "documents/doc-0015.png",
+      "annotation_path": "annotations/doc-0015.json",
+      "format": "png",
+      "category": "retail_receipt",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0015",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 131839
+    },
+    {
+      "document_id": "doc-0016",
+      "document_path": "documents/doc-0016.pdf",
+      "annotation_path": "annotations/doc-0016.json",
+      "format": "digital_pdf",
+      "category": "tax_exempt",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0016",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3196
+    },
+    {
+      "document_id": "doc-0017",
+      "document_path": "documents/doc-0017.png",
+      "annotation_path": "annotations/doc-0017.json",
+      "format": "png",
+      "category": "discounted",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0017",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 112837
+    },
+    {
+      "document_id": "doc-0018",
+      "document_path": "documents/doc-0018.pdf",
+      "annotation_path": "annotations/doc-0018.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "dispatch",
+      "page_count": 3,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0018",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 7288
+    },
+    {
+      "document_id": "doc-0019",
+      "document_path": "documents/doc-0019.pdf",
+      "annotation_path": "annotations/doc-0019.json",
+      "format": "scanned_pdf",
+      "category": "indian_gst",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0019",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 68448
+    },
+    {
+      "document_id": "doc-0020",
+      "document_path": "documents/doc-0020.pdf",
+      "annotation_path": "annotations/doc-0020.json",
+      "format": "scanned_pdf",
+      "category": "international_commercial",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0020",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 61298
+    },
+    {
+      "document_id": "doc-0021",
+      "document_path": "documents/doc-0021.pdf",
+      "annotation_path": "annotations/doc-0021.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0021",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3175
+    },
+    {
+      "document_id": "doc-0022",
+      "document_path": "documents/doc-0022.jpg",
+      "annotation_path": "annotations/doc-0022.json",
+      "format": "jpeg",
+      "category": "product_purchase",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0022",
+        "source_id": null,
+        "relationship": "source"
+      },
+      "size_bytes": 85777
+    },
+    {
+      "document_id": "doc-0023",
+      "document_path": "documents/doc-0023.pdf",
+      "annotation_path": "annotations/doc-0023.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0023",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2939
+    },
+    {
+      "document_id": "doc-0024",
+      "document_path": "documents/doc-0024.pdf",
+      "annotation_path": "annotations/doc-0024.json",
+      "format": "scanned_pdf",
+      "category": "retail_receipt",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0024",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 83544
+    },
+    {
+      "document_id": "doc-0025",
+      "document_path": "documents/doc-0025.pdf",
+      "annotation_path": "annotations/doc-0025.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0025",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 90882
+    },
+    {
+      "document_id": "doc-0026",
+      "document_path": "documents/doc-0026.pdf",
+      "annotation_path": "annotations/doc-0026.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0026",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3280
+    },
+    {
+      "document_id": "doc-0027",
+      "document_path": "documents/doc-0027.pdf",
+      "annotation_path": "annotations/doc-0027.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "studio",
+      "page_count": 3,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0027",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 7018
+    },
+    {
+      "document_id": "doc-0028",
+      "document_path": "documents/doc-0028.pdf",
+      "annotation_path": "annotations/doc-0028.json",
+      "format": "scanned_pdf",
+      "category": "indian_gst",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0028",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 64766
+    },
+    {
+      "document_id": "doc-0029",
+      "document_path": "documents/doc-0029.png",
+      "annotation_path": "annotations/doc-0029.json",
+      "format": "png",
+      "category": "international_commercial",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0029",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 78530
+    },
+    {
+      "document_id": "doc-0030",
+      "document_path": "documents/doc-0030.pdf",
+      "annotation_path": "annotations/doc-0030.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0030",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3465
+    },
+    {
+      "document_id": "doc-0031",
+      "document_path": "documents/doc-0031.pdf",
+      "annotation_path": "annotations/doc-0031.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0031",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2979
+    },
+    {
+      "document_id": "doc-0032",
+      "document_path": "documents/doc-0032.pdf",
+      "annotation_path": "annotations/doc-0032.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0032",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3295
+    },
+    {
+      "document_id": "doc-0033",
+      "document_path": "documents/doc-0033.pdf",
+      "annotation_path": "annotations/doc-0033.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0033",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3173
+    },
+    {
+      "document_id": "doc-0034",
+      "document_path": "documents/doc-0034.jpg",
+      "annotation_path": "annotations/doc-0034.json",
+      "format": "jpeg",
+      "category": "tax_exempt",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0034",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 94372
+    },
+    {
+      "document_id": "doc-0035",
+      "document_path": "documents/doc-0035.pdf",
+      "annotation_path": "annotations/doc-0035.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0035",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3086
+    },
+    {
+      "document_id": "doc-0036",
+      "document_path": "documents/doc-0036.pdf",
+      "annotation_path": "annotations/doc-0036.json",
+      "format": "scanned_pdf",
+      "category": "multi_page",
+      "template_id": "wholesale",
+      "page_count": 3,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0036",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 183349
+    },
+    {
+      "document_id": "doc-0037",
+      "document_path": "documents/doc-0037.pdf",
+      "annotation_path": "annotations/doc-0037.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0037",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3464
+    },
+    {
+      "document_id": "doc-0038",
+      "document_path": "documents/doc-0038.pdf",
+      "annotation_path": "annotations/doc-0038.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0038",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2707
+    },
+    {
+      "document_id": "doc-0039",
+      "document_path": "documents/doc-0039.pdf",
+      "annotation_path": "annotations/doc-0039.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0039",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3993
+    },
+    {
+      "document_id": "doc-0040",
+      "document_path": "documents/doc-0040.pdf",
+      "annotation_path": "annotations/doc-0040.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0040",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3215
+    },
+    {
+      "document_id": "doc-0041",
+      "document_path": "documents/doc-0041.jpg",
+      "annotation_path": "annotations/doc-0041.json",
+      "format": "jpeg",
+      "category": "wholesale",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0041",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 65758
+    },
+    {
+      "document_id": "doc-0042",
+      "document_path": "documents/doc-0042.pdf",
+      "annotation_path": "annotations/doc-0042.json",
+      "format": "scanned_pdf",
+      "category": "retail_receipt",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0042",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 109301
+    },
+    {
+      "document_id": "doc-0043",
+      "document_path": "documents/doc-0043.pdf",
+      "annotation_path": "annotations/doc-0043.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0043",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 63120
+    },
+    {
+      "document_id": "doc-0044",
+      "document_path": "documents/doc-0044.pdf",
+      "annotation_path": "annotations/doc-0044.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0044",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3051
+    },
+    {
+      "document_id": "doc-0045",
+      "document_path": "documents/doc-0045.pdf",
+      "annotation_path": "annotations/doc-0045.json",
+      "format": "scanned_pdf",
+      "category": "multi_page",
+      "template_id": "counter",
+      "page_count": 3,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0045",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 248659
+    },
+    {
+      "document_id": "doc-0046",
+      "document_path": "documents/doc-0046.pdf",
+      "annotation_path": "annotations/doc-0046.json",
+      "format": "scanned_pdf",
+      "category": "indian_gst",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0046",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 90421
+    },
+    {
+      "document_id": "doc-0047",
+      "document_path": "documents/doc-0047.pdf",
+      "annotation_path": "annotations/doc-0047.json",
+      "format": "scanned_pdf",
+      "category": "international_commercial",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0047",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 112981
+    },
+    {
+      "document_id": "doc-0048",
+      "document_path": "documents/doc-0048.jpg",
+      "annotation_path": "annotations/doc-0048.json",
+      "format": "jpeg",
+      "category": "service",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0048",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 100764
+    },
+    {
+      "document_id": "doc-0049",
+      "document_path": "documents/doc-0049.pdf",
+      "annotation_path": "annotations/doc-0049.json",
+      "format": "scanned_pdf",
+      "category": "product_purchase",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0049",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 93531
+    },
+    {
+      "document_id": "doc-0050",
+      "document_path": "documents/doc-0050.png",
+      "annotation_path": "annotations/doc-0050.json",
+      "format": "png",
+      "category": "wholesale",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0050",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 321689
+    },
+    {
+      "document_id": "doc-0051",
+      "document_path": "documents/doc-0051.pdf",
+      "annotation_path": "annotations/doc-0051.json",
+      "format": "scanned_pdf",
+      "category": "retail_receipt",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0051",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 102012
+    },
+    {
+      "document_id": "doc-0052",
+      "document_path": "documents/doc-0052.pdf",
+      "annotation_path": "annotations/doc-0052.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0052",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 65787
+    },
+    {
+      "document_id": "doc-0053",
+      "document_path": "documents/doc-0053.pdf",
+      "annotation_path": "annotations/doc-0053.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0053",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2681
+    },
+    {
+      "document_id": "doc-0054",
+      "document_path": "documents/doc-0054.pdf",
+      "annotation_path": "annotations/doc-0054.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "statement",
+      "page_count": 3,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0054",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 7541
+    },
+    {
+      "document_id": "doc-0055",
+      "document_path": "documents/doc-0055.pdf",
+      "annotation_path": "annotations/doc-0055.json",
+      "format": "scanned_pdf",
+      "category": "indian_gst",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0055",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 62454
+    },
+    {
+      "document_id": "doc-0056",
+      "document_path": "documents/doc-0056.pdf",
+      "annotation_path": "annotations/doc-0056.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0056",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2911
+    },
+    {
+      "document_id": "doc-0057",
+      "document_path": "documents/doc-0057.pdf",
+      "annotation_path": "annotations/doc-0057.json",
+      "format": "scanned_pdf",
+      "category": "service",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0057",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 92561
+    },
+    {
+      "document_id": "doc-0058",
+      "document_path": "documents/doc-0058.pdf",
+      "annotation_path": "annotations/doc-0058.json",
+      "format": "scanned_pdf",
+      "category": "product_purchase",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0058",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 71992
+    },
+    {
+      "document_id": "doc-0059",
+      "document_path": "documents/doc-0059.png",
+      "annotation_path": "annotations/doc-0059.json",
+      "format": "png",
+      "category": "wholesale",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0059",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 92203
+    },
+    {
+      "document_id": "doc-0060",
+      "document_path": "documents/doc-0060.jpg",
+      "annotation_path": "annotations/doc-0060.json",
+      "format": "jpeg",
+      "category": "retail_receipt",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0060",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 77828
+    },
+    {
+      "document_id": "doc-0061",
+      "document_path": "documents/doc-0061.pdf",
+      "annotation_path": "annotations/doc-0061.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0061",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 86568
+    },
+    {
+      "document_id": "doc-0062",
+      "document_path": "documents/doc-0062.pdf",
+      "annotation_path": "annotations/doc-0062.json",
+      "format": "scanned_pdf",
+      "category": "discounted",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0062",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 91019
+    },
+    {
+      "document_id": "doc-0063",
+      "document_path": "documents/doc-0063.pdf",
+      "annotation_path": "annotations/doc-0063.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "outline",
+      "page_count": 3,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0063",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 9492
+    },
+    {
+      "document_id": "doc-0064",
+      "document_path": "documents/doc-0064.pdf",
+      "annotation_path": "annotations/doc-0064.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0064",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3036
+    },
+    {
+      "document_id": "doc-0065",
+      "document_path": "documents/doc-0065.pdf",
+      "annotation_path": "annotations/doc-0065.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0065",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3375
+    },
+    {
+      "document_id": "doc-0066",
+      "document_path": "documents/doc-0066.pdf",
+      "annotation_path": "annotations/doc-0066.json",
+      "format": "scanned_pdf",
+      "category": "service",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0066",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 80604
+    },
+    {
+      "document_id": "doc-0067",
+      "document_path": "documents/doc-0067.pdf",
+      "annotation_path": "annotations/doc-0067.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0067",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3153
+    },
+    {
+      "document_id": "doc-0068",
+      "document_path": "documents/doc-0068.jpg",
+      "annotation_path": "annotations/doc-0068.json",
+      "format": "jpeg",
+      "category": "wholesale",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0068",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 65888
+    },
+    {
+      "document_id": "doc-0069",
+      "document_path": "documents/doc-0069.jpg",
+      "annotation_path": "annotations/doc-0069.json",
+      "format": "jpeg",
+      "category": "retail_receipt",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0069",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 77428
+    },
+    {
+      "document_id": "doc-0070",
+      "document_path": "documents/doc-0070.pdf",
+      "annotation_path": "annotations/doc-0070.json",
+      "format": "digital_pdf",
+      "category": "tax_exempt",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0070",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2617
+    },
+    {
+      "document_id": "doc-0071",
+      "document_path": "documents/doc-0071.pdf",
+      "annotation_path": "annotations/doc-0071.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0071",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3049
+    },
+    {
+      "document_id": "doc-0072",
+      "document_path": "documents/doc-0072.pdf",
+      "annotation_path": "annotations/doc-0072.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "folio",
+      "page_count": 3,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0072",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 8064
+    },
+    {
+      "document_id": "doc-0073",
+      "document_path": "documents/doc-0073.png",
+      "annotation_path": "annotations/doc-0073.json",
+      "format": "png",
+      "category": "indian_gst",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0073",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 144086
+    },
+    {
+      "document_id": "doc-0074",
+      "document_path": "documents/doc-0074.jpg",
+      "annotation_path": "annotations/doc-0074.json",
+      "format": "jpeg",
+      "category": "international_commercial",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0074",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 24323
+    },
+    {
+      "document_id": "doc-0075",
+      "document_path": "documents/doc-0075.pdf",
+      "annotation_path": "annotations/doc-0075.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0075",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2511
+    },
+    {
+      "document_id": "doc-0076",
+      "document_path": "documents/doc-0076.pdf",
+      "annotation_path": "annotations/doc-0076.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0076",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3661
+    },
+    {
+      "document_id": "doc-0077",
+      "document_path": "documents/doc-0077.pdf",
+      "annotation_path": "annotations/doc-0077.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0077",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3293
+    },
+    {
+      "document_id": "doc-0078",
+      "document_path": "documents/doc-0078.pdf",
+      "annotation_path": "annotations/doc-0078.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0078",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2956
+    },
+    {
+      "document_id": "doc-0079",
+      "document_path": "documents/doc-0079.pdf",
+      "annotation_path": "annotations/doc-0079.json",
+      "format": "digital_pdf",
+      "category": "tax_exempt",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0079",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 4058
+    },
+    {
+      "document_id": "doc-0080",
+      "document_path": "documents/doc-0080.pdf",
+      "annotation_path": "annotations/doc-0080.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0080",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3473
+    },
+    {
+      "document_id": "doc-0081",
+      "document_path": "documents/doc-0081.pdf",
+      "annotation_path": "annotations/doc-0081.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "ledger",
+      "page_count": 3,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0081",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 6863
+    },
+    {
+      "document_id": "doc-0082",
+      "document_path": "documents/doc-0082.pdf",
+      "annotation_path": "annotations/doc-0082.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0082",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3142
+    },
+    {
+      "document_id": "doc-0083",
+      "document_path": "documents/doc-0083.png",
+      "annotation_path": "annotations/doc-0083.json",
+      "format": "png",
+      "category": "international_commercial",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0083",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 92879
+    },
+    {
+      "document_id": "doc-0084",
+      "document_path": "documents/doc-0084.pdf",
+      "annotation_path": "annotations/doc-0084.json",
+      "format": "scanned_pdf",
+      "category": "service",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0084",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 60758
+    },
+    {
+      "document_id": "doc-0085",
+      "document_path": "documents/doc-0085.pdf",
+      "annotation_path": "annotations/doc-0085.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0085",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2638
+    },
+    {
+      "document_id": "doc-0086",
+      "document_path": "documents/doc-0086.pdf",
+      "annotation_path": "annotations/doc-0086.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0086",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2998
+    },
+    {
+      "document_id": "doc-0087",
+      "document_path": "documents/doc-0087.pdf",
+      "annotation_path": "annotations/doc-0087.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0087",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 4129
+    },
+    {
+      "document_id": "doc-0088",
+      "document_path": "documents/doc-0088.pdf",
+      "annotation_path": "annotations/doc-0088.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0088",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 61234
+    },
+    {
+      "document_id": "doc-0089",
+      "document_path": "documents/doc-0089.png",
+      "annotation_path": "annotations/doc-0089.json",
+      "format": "png",
+      "category": "discounted",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0089",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 104364
+    },
+    {
+      "document_id": "doc-0090",
+      "document_path": "documents/doc-0090.pdf",
+      "annotation_path": "annotations/doc-0090.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "dispatch",
+      "page_count": 4,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0090",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 9282
+    },
+    {
+      "document_id": "doc-0091",
+      "document_path": "documents/doc-0091.pdf",
+      "annotation_path": "annotations/doc-0091.json",
+      "format": "scanned_pdf",
+      "category": "indian_gst",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0091",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 61159
+    },
+    {
+      "document_id": "doc-0092",
+      "document_path": "documents/doc-0092.pdf",
+      "annotation_path": "annotations/doc-0092.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0092",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3543
+    },
+    {
+      "document_id": "doc-0093",
+      "document_path": "documents/doc-0093.pdf",
+      "annotation_path": "annotations/doc-0093.json",
+      "format": "scanned_pdf",
+      "category": "service",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0093",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 60852
+    },
+    {
+      "document_id": "doc-0094",
+      "document_path": "documents/doc-0094.pdf",
+      "annotation_path": "annotations/doc-0094.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0094",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2855
+    },
+    {
+      "document_id": "doc-0095",
+      "document_path": "documents/doc-0095.pdf",
+      "annotation_path": "annotations/doc-0095.json",
+      "format": "scanned_pdf",
+      "category": "wholesale",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0095",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 67633
+    },
+    {
+      "document_id": "doc-0096",
+      "document_path": "documents/doc-0096.pdf",
+      "annotation_path": "annotations/doc-0096.json",
+      "format": "scanned_pdf",
+      "category": "retail_receipt",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0096",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 89209
+    },
+    {
+      "document_id": "doc-0097",
+      "document_path": "documents/doc-0097.pdf",
+      "annotation_path": "annotations/doc-0097.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0097",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 64271
+    },
+    {
+      "document_id": "doc-0098",
+      "document_path": "documents/doc-0098.pdf",
+      "annotation_path": "annotations/doc-0098.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0098",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2947
+    },
+    {
+      "document_id": "doc-0099",
+      "document_path": "documents/doc-0099.pdf",
+      "annotation_path": "annotations/doc-0099.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "studio",
+      "page_count": 3,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0099",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 7628
+    },
+    {
+      "document_id": "doc-0100",
+      "document_path": "documents/doc-0100.pdf",
+      "annotation_path": "annotations/doc-0100.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0100",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2800
+    },
+    {
+      "document_id": "doc-0101",
+      "document_path": "documents/doc-0101.pdf",
+      "annotation_path": "annotations/doc-0101.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0101",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3173
+    },
+    {
+      "document_id": "doc-0102",
+      "document_path": "documents/doc-0102.pdf",
+      "annotation_path": "annotations/doc-0102.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0102",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3313
+    },
+    {
+      "document_id": "doc-0103",
+      "document_path": "documents/doc-0103.pdf",
+      "annotation_path": "annotations/doc-0103.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0103",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3460
+    },
+    {
+      "document_id": "doc-0104",
+      "document_path": "documents/doc-0104.pdf",
+      "annotation_path": "annotations/doc-0104.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0104",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3045
+    },
+    {
+      "document_id": "doc-0105",
+      "document_path": "documents/doc-0105.pdf",
+      "annotation_path": "annotations/doc-0105.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0105",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2770
+    },
+    {
+      "document_id": "doc-0106",
+      "document_path": "documents/doc-0106.pdf",
+      "annotation_path": "annotations/doc-0106.json",
+      "format": "digital_pdf",
+      "category": "tax_exempt",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0106",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2927
+    },
+    {
+      "document_id": "doc-0107",
+      "document_path": "documents/doc-0107.jpg",
+      "annotation_path": "annotations/doc-0107.json",
+      "format": "jpeg",
+      "category": "discounted",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0107",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 74695
+    },
+    {
+      "document_id": "doc-0108",
+      "document_path": "documents/doc-0108.pdf",
+      "annotation_path": "annotations/doc-0108.json",
+      "format": "scanned_pdf",
+      "category": "multi_page",
+      "template_id": "wholesale",
+      "page_count": 3,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0108",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 264133
+    },
+    {
+      "document_id": "doc-0109",
+      "document_path": "documents/doc-0109.pdf",
+      "annotation_path": "annotations/doc-0109.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0109",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3040
+    },
+    {
+      "document_id": "doc-0110",
+      "document_path": "documents/doc-0110.pdf",
+      "annotation_path": "annotations/doc-0110.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0110",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3113
+    },
+    {
+      "document_id": "doc-0111",
+      "document_path": "documents/doc-0111.pdf",
+      "annotation_path": "annotations/doc-0111.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0111",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3485
+    },
+    {
+      "document_id": "doc-0112",
+      "document_path": "documents/doc-0112.pdf",
+      "annotation_path": "annotations/doc-0112.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0112",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3505
+    },
+    {
+      "document_id": "doc-0113",
+      "document_path": "documents/doc-0113.pdf",
+      "annotation_path": "annotations/doc-0113.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0113",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3123
+    },
+    {
+      "document_id": "doc-0114",
+      "document_path": "documents/doc-0114.png",
+      "annotation_path": "annotations/doc-0114.json",
+      "format": "png",
+      "category": "retail_receipt",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0114",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 89140
+    },
+    {
+      "document_id": "doc-0115",
+      "document_path": "documents/doc-0115.pdf",
+      "annotation_path": "annotations/doc-0115.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0115",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 63836
+    },
+    {
+      "document_id": "doc-0116",
+      "document_path": "documents/doc-0116.pdf",
+      "annotation_path": "annotations/doc-0116.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0116",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 4051
+    },
+    {
+      "document_id": "doc-0117",
+      "document_path": "documents/doc-0117.pdf",
+      "annotation_path": "annotations/doc-0117.json",
+      "format": "scanned_pdf",
+      "category": "multi_page",
+      "template_id": "counter",
+      "page_count": 3,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0117",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 176826
+    },
+    {
+      "document_id": "doc-0118",
+      "document_path": "documents/doc-0118.jpg",
+      "annotation_path": "annotations/doc-0118.json",
+      "format": "jpeg",
+      "category": "indian_gst",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0118",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 100164
+    },
+    {
+      "document_id": "doc-0119",
+      "document_path": "documents/doc-0119.png",
+      "annotation_path": "annotations/doc-0119.json",
+      "format": "png",
+      "category": "international_commercial",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0119",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 123903
+    },
+    {
+      "document_id": "doc-0120",
+      "document_path": "documents/doc-0120.pdf",
+      "annotation_path": "annotations/doc-0120.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0120",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3351
+    },
+    {
+      "document_id": "doc-0121",
+      "document_path": "documents/doc-0121.pdf",
+      "annotation_path": "annotations/doc-0121.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0121",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3094
+    },
+    {
+      "document_id": "doc-0122",
+      "document_path": "documents/doc-0122.pdf",
+      "annotation_path": "annotations/doc-0122.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0122",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3306
+    },
+    {
+      "document_id": "doc-0123",
+      "document_path": "documents/doc-0123.pdf",
+      "annotation_path": "annotations/doc-0123.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0123",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2890
+    },
+    {
+      "document_id": "doc-0124",
+      "document_path": "documents/doc-0124.pdf",
+      "annotation_path": "annotations/doc-0124.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0124",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 84182
+    },
+    {
+      "document_id": "doc-0125",
+      "document_path": "documents/doc-0125.pdf",
+      "annotation_path": "annotations/doc-0125.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0125",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2644
+    },
+    {
+      "document_id": "doc-0126",
+      "document_path": "documents/doc-0126.pdf",
+      "annotation_path": "annotations/doc-0126.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "statement",
+      "page_count": 3,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0126",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 7805
+    },
+    {
+      "document_id": "doc-0127",
+      "document_path": "documents/doc-0127.pdf",
+      "annotation_path": "annotations/doc-0127.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0127",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2621
+    },
+    {
+      "document_id": "doc-0128",
+      "document_path": "documents/doc-0128.jpg",
+      "annotation_path": "annotations/doc-0128.json",
+      "format": "jpeg",
+      "category": "international_commercial",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0128",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 76494
+    },
+    {
+      "document_id": "doc-0129",
+      "document_path": "documents/doc-0129.pdf",
+      "annotation_path": "annotations/doc-0129.json",
+      "format": "scanned_pdf",
+      "category": "service",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0129",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 75886
+    },
+    {
+      "document_id": "doc-0130",
+      "document_path": "documents/doc-0130.png",
+      "annotation_path": "annotations/doc-0130.json",
+      "format": "png",
+      "category": "product_purchase",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0130",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 100089
+    },
+    {
+      "document_id": "doc-0131",
+      "document_path": "documents/doc-0131.pdf",
+      "annotation_path": "annotations/doc-0131.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0131",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2820
+    },
+    {
+      "document_id": "doc-0132",
+      "document_path": "documents/doc-0132.pdf",
+      "annotation_path": "annotations/doc-0132.json",
+      "format": "scanned_pdf",
+      "category": "retail_receipt",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0132",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 78101
+    },
+    {
+      "document_id": "doc-0133",
+      "document_path": "documents/doc-0133.pdf",
+      "annotation_path": "annotations/doc-0133.json",
+      "format": "digital_pdf",
+      "category": "tax_exempt",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0133",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3081
+    },
+    {
+      "document_id": "doc-0134",
+      "document_path": "documents/doc-0134.pdf",
+      "annotation_path": "annotations/doc-0134.json",
+      "format": "scanned_pdf",
+      "category": "discounted",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0134",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 60697
+    },
+    {
+      "document_id": "doc-0135",
+      "document_path": "documents/doc-0135.pdf",
+      "annotation_path": "annotations/doc-0135.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "outline",
+      "page_count": 3,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0135",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 9545
+    },
+    {
+      "document_id": "doc-0136",
+      "document_path": "documents/doc-0136.jpg",
+      "annotation_path": "annotations/doc-0136.json",
+      "format": "jpeg",
+      "category": "indian_gst",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0136",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 50215
+    },
+    {
+      "document_id": "doc-0137",
+      "document_path": "documents/doc-0137.pdf",
+      "annotation_path": "annotations/doc-0137.json",
+      "format": "scanned_pdf",
+      "category": "international_commercial",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0137",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 83376
+    },
+    {
+      "document_id": "doc-0138",
+      "document_path": "documents/doc-0138.pdf",
+      "annotation_path": "annotations/doc-0138.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0138",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3248
+    },
+    {
+      "document_id": "doc-0139",
+      "document_path": "documents/doc-0139.pdf",
+      "annotation_path": "annotations/doc-0139.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0139",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3186
+    },
+    {
+      "document_id": "doc-0140",
+      "document_path": "documents/doc-0140.pdf",
+      "annotation_path": "annotations/doc-0140.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0140",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 4233
+    },
+    {
+      "document_id": "doc-0141",
+      "document_path": "documents/doc-0141.pdf",
+      "annotation_path": "annotations/doc-0141.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0141",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2744
+    },
+    {
+      "document_id": "doc-0142",
+      "document_path": "documents/doc-0142.pdf",
+      "annotation_path": "annotations/doc-0142.json",
+      "format": "digital_pdf",
+      "category": "tax_exempt",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0142",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2610
+    },
+    {
+      "document_id": "doc-0143",
+      "document_path": "documents/doc-0143.png",
+      "annotation_path": "annotations/doc-0143.json",
+      "format": "png",
+      "category": "discounted",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0143",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 135389
+    },
+    {
+      "document_id": "doc-0144",
+      "document_path": "documents/doc-0144.pdf",
+      "annotation_path": "annotations/doc-0144.json",
+      "format": "scanned_pdf",
+      "category": "multi_page",
+      "template_id": "folio",
+      "page_count": 3,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0144",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 155105
+    },
+    {
+      "document_id": "doc-0145",
+      "document_path": "documents/doc-0145.png",
+      "annotation_path": "annotations/doc-0145.json",
+      "format": "png",
+      "category": "indian_gst",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0145",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 81864
+    },
+    {
+      "document_id": "doc-0146",
+      "document_path": "documents/doc-0146.pdf",
+      "annotation_path": "annotations/doc-0146.json",
+      "format": "scanned_pdf",
+      "category": "international_commercial",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0146",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 64536
+    },
+    {
+      "document_id": "doc-0147",
+      "document_path": "documents/doc-0147.pdf",
+      "annotation_path": "annotations/doc-0147.json",
+      "format": "scanned_pdf",
+      "category": "service",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0147",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 96001
+    },
+    {
+      "document_id": "doc-0148",
+      "document_path": "documents/doc-0148.png",
+      "annotation_path": "annotations/doc-0148.json",
+      "format": "png",
+      "category": "product_purchase",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0148",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 86791
+    },
+    {
+      "document_id": "doc-0149",
+      "document_path": "documents/doc-0149.pdf",
+      "annotation_path": "annotations/doc-0149.json",
+      "format": "scanned_pdf",
+      "category": "wholesale",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0149",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 86466
+    },
+    {
+      "document_id": "doc-0150",
+      "document_path": "documents/doc-0150.pdf",
+      "annotation_path": "annotations/doc-0150.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0150",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3250
+    },
+    {
+      "document_id": "doc-0151",
+      "document_path": "documents/doc-0151.jpg",
+      "annotation_path": "annotations/doc-0151.json",
+      "format": "jpeg",
+      "category": "tax_exempt",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0151",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 109771
+    },
+    {
+      "document_id": "doc-0152",
+      "document_path": "documents/doc-0152.pdf",
+      "annotation_path": "annotations/doc-0152.json",
+      "format": "scanned_pdf",
+      "category": "discounted",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0152",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 77940
+    },
+    {
+      "document_id": "doc-0153",
+      "document_path": "documents/doc-0153.pdf",
+      "annotation_path": "annotations/doc-0153.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "ledger",
+      "page_count": 3,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0153",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 7424
+    },
+    {
+      "document_id": "doc-0154",
+      "document_path": "documents/doc-0154.pdf",
+      "annotation_path": "annotations/doc-0154.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0154",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2958
+    },
+    {
+      "document_id": "doc-0155",
+      "document_path": "documents/doc-0155.png",
+      "annotation_path": "annotations/doc-0155.json",
+      "format": "png",
+      "category": "international_commercial",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0155",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 107075
+    },
+    {
+      "document_id": "doc-0156",
+      "document_path": "documents/doc-0156.pdf",
+      "annotation_path": "annotations/doc-0156.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0156",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3335
+    },
+    {
+      "document_id": "doc-0157",
+      "document_path": "documents/doc-0157.pdf",
+      "annotation_path": "annotations/doc-0157.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0157",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2805
+    },
+    {
+      "document_id": "doc-0158",
+      "document_path": "documents/doc-0158.jpg",
+      "annotation_path": "annotations/doc-0158.json",
+      "format": "jpeg",
+      "category": "wholesale",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0158",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 37847
+    },
+    {
+      "document_id": "doc-0159",
+      "document_path": "documents/doc-0159.pdf",
+      "annotation_path": "annotations/doc-0159.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0159",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2538
+    },
+    {
+      "document_id": "doc-0160",
+      "document_path": "documents/doc-0160.png",
+      "annotation_path": "annotations/doc-0160.json",
+      "format": "png",
+      "category": "tax_exempt",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0160",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 129387
+    },
+    {
+      "document_id": "doc-0161",
+      "document_path": "documents/doc-0161.pdf",
+      "annotation_path": "annotations/doc-0161.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0161",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2921
+    },
+    {
+      "document_id": "doc-0162",
+      "document_path": "documents/doc-0162.pdf",
+      "annotation_path": "annotations/doc-0162.json",
+      "format": "scanned_pdf",
+      "category": "multi_page",
+      "template_id": "dispatch",
+      "page_count": 3,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0162",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 247140
+    },
+    {
+      "document_id": "doc-0163",
+      "document_path": "documents/doc-0163.jpg",
+      "annotation_path": "annotations/doc-0163.json",
+      "format": "jpeg",
+      "category": "indian_gst",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0163",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 88405
+    },
+    {
+      "document_id": "doc-0164",
+      "document_path": "documents/doc-0164.pdf",
+      "annotation_path": "annotations/doc-0164.json",
+      "format": "scanned_pdf",
+      "category": "international_commercial",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0164",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 104428
+    },
+    {
+      "document_id": "doc-0165",
+      "document_path": "documents/doc-0165.pdf",
+      "annotation_path": "annotations/doc-0165.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0165",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3079
+    },
+    {
+      "document_id": "doc-0166",
+      "document_path": "documents/doc-0166.pdf",
+      "annotation_path": "annotations/doc-0166.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0166",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2876
+    },
+    {
+      "document_id": "doc-0167",
+      "document_path": "documents/doc-0167.pdf",
+      "annotation_path": "annotations/doc-0167.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0167",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 4058
+    },
+    {
+      "document_id": "doc-0168",
+      "document_path": "documents/doc-0168.png",
+      "annotation_path": "annotations/doc-0168.json",
+      "format": "png",
+      "category": "retail_receipt",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0168",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 174715
+    },
+    {
+      "document_id": "doc-0169",
+      "document_path": "documents/doc-0169.pdf",
+      "annotation_path": "annotations/doc-0169.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0169",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 73812
+    },
+    {
+      "document_id": "doc-0170",
+      "document_path": "documents/doc-0170.pdf",
+      "annotation_path": "annotations/doc-0170.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0170",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3022
+    },
+    {
+      "document_id": "doc-0171",
+      "document_path": "documents/doc-0171.pdf",
+      "annotation_path": "annotations/doc-0171.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "studio",
+      "page_count": 3,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0171",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 6811
+    },
+    {
+      "document_id": "doc-0172",
+      "document_path": "documents/doc-0172.pdf",
+      "annotation_path": "annotations/doc-0172.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0172",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3260
+    },
+    {
+      "document_id": "doc-0173",
+      "document_path": "documents/doc-0173.jpg",
+      "annotation_path": "annotations/doc-0173.json",
+      "format": "jpeg",
+      "category": "international_commercial",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0173",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 58461
+    },
+    {
+      "document_id": "doc-0174",
+      "document_path": "documents/doc-0174.pdf",
+      "annotation_path": "annotations/doc-0174.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0174",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3027
+    },
+    {
+      "document_id": "doc-0175",
+      "document_path": "documents/doc-0175.pdf",
+      "annotation_path": "annotations/doc-0175.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0175",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 4013
+    },
+    {
+      "document_id": "doc-0176",
+      "document_path": "documents/doc-0176.pdf",
+      "annotation_path": "annotations/doc-0176.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0176",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2915
+    },
+    {
+      "document_id": "doc-0177",
+      "document_path": "documents/doc-0177.pdf",
+      "annotation_path": "annotations/doc-0177.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0177",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2765
+    },
+    {
+      "document_id": "doc-0178",
+      "document_path": "documents/doc-0178.jpg",
+      "annotation_path": "annotations/doc-0178.json",
+      "format": "jpeg",
+      "category": "tax_exempt",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0178",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 76754
+    },
+    {
+      "document_id": "doc-0179",
+      "document_path": "documents/doc-0179.pdf",
+      "annotation_path": "annotations/doc-0179.json",
+      "format": "digital_pdf",
+      "category": "discounted",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0179",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2814
+    },
+    {
+      "document_id": "doc-0180",
+      "document_path": "documents/doc-0180.pdf",
+      "annotation_path": "annotations/doc-0180.json",
+      "format": "scanned_pdf",
+      "category": "multi_page",
+      "template_id": "wholesale",
+      "page_count": 3,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0180",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 281638
+    },
+    {
+      "document_id": "doc-0181",
+      "document_path": "documents/doc-0181.pdf",
+      "annotation_path": "annotations/doc-0181.json",
+      "format": "digital_pdf",
+      "category": "indian_gst",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0181",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3339
+    },
+    {
+      "document_id": "doc-0182",
+      "document_path": "documents/doc-0182.pdf",
+      "annotation_path": "annotations/doc-0182.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0182",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2690
+    },
+    {
+      "document_id": "doc-0183",
+      "document_path": "documents/doc-0183.pdf",
+      "annotation_path": "annotations/doc-0183.json",
+      "format": "digital_pdf",
+      "category": "service",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0183",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3054
+    },
+    {
+      "document_id": "doc-0184",
+      "document_path": "documents/doc-0184.pdf",
+      "annotation_path": "annotations/doc-0184.json",
+      "format": "scanned_pdf",
+      "category": "product_purchase",
+      "template_id": "folio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0184",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 51011
+    },
+    {
+      "document_id": "doc-0185",
+      "document_path": "documents/doc-0185.pdf",
+      "annotation_path": "annotations/doc-0185.json",
+      "format": "digital_pdf",
+      "category": "wholesale",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0185",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 3153
+    },
+    {
+      "document_id": "doc-0186",
+      "document_path": "documents/doc-0186.pdf",
+      "annotation_path": "annotations/doc-0186.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0186",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2836
+    },
+    {
+      "document_id": "doc-0187",
+      "document_path": "documents/doc-0187.pdf",
+      "annotation_path": "annotations/doc-0187.json",
+      "format": "scanned_pdf",
+      "category": "tax_exempt",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0187",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 62488
+    },
+    {
+      "document_id": "doc-0188",
+      "document_path": "documents/doc-0188.pdf",
+      "annotation_path": "annotations/doc-0188.json",
+      "format": "scanned_pdf",
+      "category": "discounted",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0188",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 84330
+    },
+    {
+      "document_id": "doc-0189",
+      "document_path": "documents/doc-0189.pdf",
+      "annotation_path": "annotations/doc-0189.json",
+      "format": "digital_pdf",
+      "category": "multi_page",
+      "template_id": "counter",
+      "page_count": 3,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0189",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 7022
+    },
+    {
+      "document_id": "doc-0190",
+      "document_path": "documents/doc-0190.png",
+      "annotation_path": "annotations/doc-0190.json",
+      "format": "png",
+      "category": "indian_gst",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0190",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 148585
+    },
+    {
+      "document_id": "doc-0191",
+      "document_path": "documents/doc-0191.pdf",
+      "annotation_path": "annotations/doc-0191.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0191",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 2980
+    },
+    {
+      "document_id": "doc-0192",
+      "document_path": "documents/doc-0192.pdf",
+      "annotation_path": "annotations/doc-0192.json",
+      "format": "digital_pdf",
+      "category": "tax_exempt",
+      "template_id": "outline",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "evaluation",
+      "unseen_template": true,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0007",
+        "source_id": "doc-0007",
+        "relationship": "near"
+      },
+      "size_bytes": 3918
+    },
+    {
+      "document_id": "doc-0193",
+      "document_path": "documents/doc-0193.pdf",
+      "annotation_path": "annotations/doc-0193.json",
+      "format": "digital_pdf",
+      "category": "retail_receipt",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0006",
+        "source_id": "doc-0006",
+        "relationship": "exact"
+      },
+      "size_bytes": 3381
+    },
+    {
+      "document_id": "doc-0194",
+      "document_path": "documents/doc-0194.jpg",
+      "annotation_path": "annotations/doc-0194.json",
+      "format": "jpeg",
+      "category": "product_purchase",
+      "template_id": "statement",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0022",
+        "source_id": "doc-0022",
+        "relationship": "near"
+      },
+      "size_bytes": 85733
+    },
+    {
+      "document_id": "doc-0195",
+      "document_path": "documents/doc-0195.jpg",
+      "annotation_path": "annotations/doc-0195.json",
+      "format": "jpeg",
+      "category": "service",
+      "template_id": "studio",
+      "page_count": 1,
+      "currency": "EUR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0003",
+        "source_id": "doc-0003",
+        "relationship": "exact"
+      },
+      "size_bytes": 81768
+    },
+    {
+      "document_id": "doc-0196",
+      "document_path": "documents/doc-0196.png",
+      "annotation_path": "annotations/doc-0196.json",
+      "format": "png",
+      "category": "indian_gst",
+      "template_id": "ledger",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "evaluation",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0001",
+        "source_id": "doc-0001",
+        "relationship": "near"
+      },
+      "size_bytes": 119632
+    },
+    {
+      "document_id": "doc-0197",
+      "document_path": "documents/doc-0197.pdf",
+      "annotation_path": "annotations/doc-0197.json",
+      "format": "digital_pdf",
+      "category": "product_purchase",
+      "template_id": "wholesale",
+      "page_count": 1,
+      "currency": "GBP",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0004",
+        "source_id": "doc-0004",
+        "relationship": "exact"
+      },
+      "size_bytes": 3349
+    },
+    {
+      "document_id": "doc-0198",
+      "document_path": "documents/doc-0198.pdf",
+      "annotation_path": "annotations/doc-0198.json",
+      "format": "scanned_pdf",
+      "category": "multi_page",
+      "template_id": "statement",
+      "page_count": 3,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": false,
+      "duplicate": {
+        "family_id": "doc-0198",
+        "source_id": null,
+        "relationship": null
+      },
+      "size_bytes": 241223
+    },
+    {
+      "document_id": "doc-0199",
+      "document_path": "documents/doc-0199.pdf",
+      "annotation_path": "annotations/doc-0199.json",
+      "format": "digital_pdf",
+      "category": "international_commercial",
+      "template_id": "dispatch",
+      "page_count": 1,
+      "currency": "USD",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0002",
+        "source_id": "doc-0002",
+        "relationship": "near"
+      },
+      "size_bytes": 3093
+    },
+    {
+      "document_id": "doc-0200",
+      "document_path": "documents/doc-0200.pdf",
+      "annotation_path": "annotations/doc-0200.json",
+      "format": "scanned_pdf",
+      "category": "wholesale",
+      "template_id": "counter",
+      "page_count": 1,
+      "currency": "INR",
+      "split": "development",
+      "unseen_template": false,
+      "challenging": true,
+      "duplicate": {
+        "family_id": "doc-0005",
+        "source_id": "doc-0005",
+        "relationship": "exact"
+      },
+      "size_bytes": 73734
+    }
+  ],
+  "summary": {
+    "total_documents": 200,
+    "formats": {
+      "png": 20,
+      "digital_pdf": 110,
+      "jpeg": 20,
+      "scanned_pdf": 50
+    },
+    "templates": {
+      "ledger": 25,
+      "dispatch": 25,
+      "studio": 25,
+      "wholesale": 25,
+      "counter": 25,
+      "statement": 27,
+      "outline": 25,
+      "folio": 23
+    },
+    "currencies": {
+      "INR": 65,
+      "USD": 47,
+      "EUR": 42,
+      "GBP": 46
+    },
+    "splits": {
+      "evaluation": 79,
+      "development": 121
+    },
+    "unseen_template_documents": 48,
+    "clean_documents": 130,
+    "challenging_documents": 70,
+    "duplicate_documents": 8,
+    "document_bytes": 9470768
+  }
+}

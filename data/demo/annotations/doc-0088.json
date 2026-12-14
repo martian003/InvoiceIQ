@@ -1,0 +1,248 @@
+{
+  "document_id": "doc-0088",
+  "document_path": "documents/doc-0088.pdf",
+  "annotation_path": "annotations/doc-0088.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0088",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 61234,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nDocument Supplier Bill to\nNo. IQ-00088 Synthetic BlanchedAlmond Supply 88 Example Heath Trading 88\nIssued 2025-01-27 200 Sample Avenue 508 Example Road\nDue 2025-03-13 Demo City Sample Town\nOrder PO-2887 United States United States\nShip to\n660 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-07-001 6 Desk organizer 456.95 0 0.00 0.00 2741.70\nIQ-07-002 9 Label cartridges 257.08 0 0.00 115.69 2198.03\nIQ-07-003 10 Cable tray 92.85 0 0.00 0.00 928.50\nSubtotal (excl. tax) 5868.23 Payment\nNet 45 / Direct debit\nInvoice discount 0.00\nShipping 23.01\nTotal tax 0.00\nGrand total 5891.24\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00088",
+      "invoice_date": "2025-01-27",
+      "due_date": "2025-03-13",
+      "purchase_order": "PO-2887"
+    },
+    "vendor": {
+      "name": "Synthetic BlanchedAlmond Supply 88",
+      "address": {
+        "street": "200 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Heath Trading 88",
+      "address": {
+        "street": "508 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "508 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "660 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-07-001",
+        "quantity": "6",
+        "unit_price": "456.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2741.70"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-07-002",
+        "quantity": "9",
+        "unit_price": "257.08",
+        "discount": {
+          "amount": "115.69",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2198.03"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-07-003",
+        "quantity": "10",
+        "unit_price": "92.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "928.50"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "5868.23",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "23.01",
+    "total_tax": "0.00",
+    "grand_total": "5891.24",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00088",
+      "invoice_date": "2025-01-27",
+      "due_date": "2025-03-13",
+      "purchase_order": "PO-2887"
+    },
+    "vendor": {
+      "name": "Synthetic BlanchedAlmond Supply 88",
+      "address": {
+        "street": "200 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Heath Trading 88",
+      "address": {
+        "street": "508 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "508 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "660 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-07-001",
+        "quantity": "6",
+        "unit_price": "456.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2741.70"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-07-002",
+        "quantity": "9",
+        "unit_price": "257.08",
+        "discount": {
+          "amount": "115.69",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2198.03"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-07-003",
+        "quantity": "10",
+        "unit_price": "92.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "928.50"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "5868.23",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "23.01",
+    "total_tax": "0.00",
+    "grand_total": "5891.24",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

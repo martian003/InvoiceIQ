@@ -1,0 +1,222 @@
+{
+  "document_id": "doc-0100",
+  "document_path": "documents/doc-0100.pdf",
+  "annotation_path": "annotations/doc-0100.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0100",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2800,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Document Bill to\nSynthetic DarkMagenta Supply 100 No. IQ-00100 Example Wright Trading 100\n963 Sample Avenue Issued 2024-06-02 993 Example Road\nDemo City Due 2024-06-17 Sample Town\nIndia Order PO-2899 India\nDEMO-V-0100 DEMO-C-0100\nShip to\n888 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n8 IQ-19-001 Label cartridges 241.03 0.00 96.41 5.0 2024.65\nSubtotal (excl. tax) 1928.24\nInvoice discount 0.00\nShipping 2.44\nCGST 2.5% on 1928.24 48.21\nSGST 2.5% on 1928.24 48.20\nTotal tax 96.41\nGrand total 2027.09\nPayment\nNet 15 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00100",
+      "invoice_date": "2024-06-02",
+      "due_date": "2024-06-17",
+      "purchase_order": "PO-2899"
+    },
+    "vendor": {
+      "name": "Synthetic DarkMagenta Supply 100",
+      "address": {
+        "street": "963 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0100"
+    },
+    "customer": {
+      "name": "Example Wright Trading 100",
+      "address": {
+        "street": "993 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0100"
+    },
+    "billing_address": {
+      "street": "993 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "888 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-001",
+        "quantity": "8",
+        "unit_price": "241.03",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "96.41",
+        "total": "2024.65"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "2.5",
+        "taxable_base": "1928.24",
+        "amount": "48.21"
+      },
+      {
+        "name": "SGST",
+        "rate": "2.5",
+        "taxable_base": "1928.24",
+        "amount": "48.20"
+      }
+    ],
+    "subtotal": "1928.24",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "2.44",
+    "total_tax": "96.41",
+    "grand_total": "2027.09",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00100",
+      "invoice_date": "2024-06-02",
+      "due_date": "2024-06-17",
+      "purchase_order": "PO-2899"
+    },
+    "vendor": {
+      "name": "Synthetic DarkMagenta Supply 100",
+      "address": {
+        "street": "963 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0100"
+    },
+    "customer": {
+      "name": "Example Wright Trading 100",
+      "address": {
+        "street": "993 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0100"
+    },
+    "billing_address": {
+      "street": "993 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "888 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-001",
+        "quantity": "8",
+        "unit_price": "241.03",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "96.41",
+        "total": "2024.65"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "2.5",
+        "taxable_base": "1928.24",
+        "amount": "48.21"
+      },
+      {
+        "name": "SGST",
+        "rate": "2.5",
+        "taxable_base": "1928.24",
+        "amount": "48.20"
+      }
+    ],
+    "subtotal": "1928.24",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "2.44",
+    "total_tax": "96.41",
+    "grand_total": "2027.09",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

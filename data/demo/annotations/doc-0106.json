@@ -1,0 +1,300 @@
+{
+  "document_id": "doc-0106",
+  "document_path": "documents/doc-0106.pdf",
+  "annotation_path": "annotations/doc-0106.json",
+  "format": "digital_pdf",
+  "category": "tax_exempt",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0106",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2927,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nBill to Supplier Document\nExample Huff Trading 106 Synthetic Yellow Supply 106 No. IQ-00106\n860 Example Road 73 Sample Avenue Issued 2024-05-04\nSample Town Demo City Due 2024-05-04\nIreland Ireland Order PO-2905\nShip to\n809 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nDesk organizer IQ-05-001 5 539.95 0 0.00 0.00 2699.75\nLabel cartridges IQ-05-002 1 267.52 0 0.00 0.00 267.52\nCable tray IQ-05-003 9 492.76 0 0.00 0.00 4434.84\nLabel cartridges IQ-05-004 4 64.57 0 0.00 12.91 245.37\nDesk organizer IQ-05-005 2 529.34 0 0.00 0.00 1058.68\nSubtotal (excl. tax) 8706.16 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 10.10\nTotal tax 0.00\nGrand total 8716.26\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00106",
+      "invoice_date": "2024-05-04",
+      "due_date": "2024-05-04",
+      "purchase_order": "PO-2905"
+    },
+    "vendor": {
+      "name": "Synthetic Yellow Supply 106",
+      "address": {
+        "street": "73 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Huff Trading 106",
+      "address": {
+        "street": "860 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "860 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "809 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-001",
+        "quantity": "5",
+        "unit_price": "539.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2699.75"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-002",
+        "quantity": "1",
+        "unit_price": "267.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "267.52"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-003",
+        "quantity": "9",
+        "unit_price": "492.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4434.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-004",
+        "quantity": "4",
+        "unit_price": "64.57",
+        "discount": {
+          "amount": "12.91",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "245.37"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-005",
+        "quantity": "2",
+        "unit_price": "529.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1058.68"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "8706.16",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "10.10",
+    "total_tax": "0.00",
+    "grand_total": "8716.26",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00106",
+      "invoice_date": "2024-05-04",
+      "due_date": "2024-05-04",
+      "purchase_order": "PO-2905"
+    },
+    "vendor": {
+      "name": "Synthetic Yellow Supply 106",
+      "address": {
+        "street": "73 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Huff Trading 106",
+      "address": {
+        "street": "860 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "860 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "809 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-001",
+        "quantity": "5",
+        "unit_price": "539.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2699.75"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-002",
+        "quantity": "1",
+        "unit_price": "267.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "267.52"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-003",
+        "quantity": "9",
+        "unit_price": "492.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4434.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-004",
+        "quantity": "4",
+        "unit_price": "64.57",
+        "discount": {
+          "amount": "12.91",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "245.37"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-005",
+        "quantity": "2",
+        "unit_price": "529.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1058.68"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "8706.16",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "10.10",
+    "total_tax": "0.00",
+    "grand_total": "8716.26",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

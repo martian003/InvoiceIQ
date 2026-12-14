@@ -1,0 +1,288 @@
+{
+  "document_id": "doc-0060",
+  "document_path": "documents/doc-0060.jpg",
+  "annotation_path": "annotations/doc-0060.json",
+  "format": "jpeg",
+  "category": "retail_receipt",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0060",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 77828,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nSupplier Document Bill to\nSynthetic LightGray Supply 60 No. IQ-00060 Example Stanton Trading 60\n42 Sample Avenue Issued 2024-05-31 596 Example Road\nDemo City Due 2024-05-31 Sample Town\nIreland Order PO-2859 Ireland\nDEMO-V-0060 DEMO-C-0060\nShip to\n980 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n12 IQ-19-001 Cable tray 36.15 0.00 72.30 20 433.80\n8 IQ-19-002 Cable tray 114.24 45.70 144.70 20 868.22\n11 IQ-19-003 Cable tray 475.13 0.00 871.07 20 5226.43\n13 IQ-19-004 Label cartridges 553.76 0.00 1199.81 20 7198.88\nSubtotal (excl. tax) 11439.45\nInvoice discount 0.00\nShipping 0.00\nVAT 20% on 11439.45 2287.88\nTotal tax 2287.88\nGrand total 13727.33\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00060",
+      "invoice_date": "2024-05-31",
+      "due_date": "2024-05-31",
+      "purchase_order": "PO-2859"
+    },
+    "vendor": {
+      "name": "Synthetic LightGray Supply 60",
+      "address": {
+        "street": "42 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0060"
+    },
+    "customer": {
+      "name": "Example Stanton Trading 60",
+      "address": {
+        "street": "596 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0060"
+    },
+    "billing_address": {
+      "street": "596 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "980 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-001",
+        "quantity": "12",
+        "unit_price": "36.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "72.30",
+        "total": "433.80"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-002",
+        "quantity": "8",
+        "unit_price": "114.24",
+        "discount": {
+          "amount": "45.70",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "144.70",
+        "total": "868.22"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-003",
+        "quantity": "11",
+        "unit_price": "475.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "871.07",
+        "total": "5226.43"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-004",
+        "quantity": "13",
+        "unit_price": "553.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1199.81",
+        "total": "7198.88"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "11439.45",
+        "amount": "2287.88"
+      }
+    ],
+    "subtotal": "11439.45",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2287.88",
+    "grand_total": "13727.33",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00060",
+      "invoice_date": "2024-05-31",
+      "due_date": "2024-05-31",
+      "purchase_order": "PO-2859"
+    },
+    "vendor": {
+      "name": "Synthetic LightGray Supply 60",
+      "address": {
+        "street": "42 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0060"
+    },
+    "customer": {
+      "name": "Example Stanton Trading 60",
+      "address": {
+        "street": "596 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0060"
+    },
+    "billing_address": {
+      "street": "596 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "980 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-001",
+        "quantity": "12",
+        "unit_price": "36.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "72.30",
+        "total": "433.80"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-002",
+        "quantity": "8",
+        "unit_price": "114.24",
+        "discount": {
+          "amount": "45.70",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "144.70",
+        "total": "868.22"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-003",
+        "quantity": "11",
+        "unit_price": "475.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "871.07",
+        "total": "5226.43"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-004",
+        "quantity": "13",
+        "unit_price": "553.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1199.81",
+        "total": "7198.88"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "11439.45",
+        "amount": "2287.88"
+      }
+    ],
+    "subtotal": "11439.45",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2287.88",
+    "grand_total": "13727.33",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "document_id": "doc-0037",
+  "document_path": "documents/doc-0037.pdf",
+  "annotation_path": "annotations/doc-0037.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0037",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3464,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Bill to Document\nSynthetic BlanchedAlmond Supply 37 Example Trujillo Trading 37 No. IQ-00037\n187 Sample Avenue 626 Example Road Issued 2024-09-19\nDemo City Sample Town Due 2024-10-04\nIndia India Order PO-2836\nDEMO-V-0037 DEMO-C-0037\nShip to\n166 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nArchive box IQ-16-001 15 239.64 179.73 12 409.78 3824.65\nArchive box IQ-16-002 7 555.94 0.00 12 466.99 4358.57\nCable tray IQ-16-003 4 288.02 0.00 12 138.25 1290.33\nArchive box IQ-16-004 7 345.88 0.00 12 290.54 2711.70\nPacking rolls IQ-16-005 7 573.00 200.55 12 457.25 4267.70\nDesk organizer IQ-16-006 12 225.00 0.00 12 324.00 3024.00\nDesk organizer IQ-16-007 6 513.10 0.00 12 369.43 3448.03\nArchive box IQ-16-008 2 337.05 0.00 12 80.89 754.99\nDesk organizer IQ-16-009 9 336.70 151.52 12 345.45 3224.23\nPacking rolls IQ-16-010 15 511.20 0.00 12 920.16 8588.16\nDesk organizer IQ-16-011 6 479.19 0.00 12 345.02 3220.16\nDesk organizer IQ-16-012 4 69.87 0.00 12 33.54 313.02\nSubtotal (excl. tax) 34844.24\nInvoice discount 1393.77\nShipping 32.13\nCGST 6% on 34844.24 2090.68\nSGST 6% on 34844.24 2090.62\nTotal tax 4181.30\nGrand total 37663.90\nPayment\nNet 15 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00037",
+      "invoice_date": "2024-09-19",
+      "due_date": "2024-10-04",
+      "purchase_order": "PO-2836"
+    },
+    "vendor": {
+      "name": "Synthetic BlanchedAlmond Supply 37",
+      "address": {
+        "street": "187 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0037"
+    },
+    "customer": {
+      "name": "Example Trujillo Trading 37",
+      "address": {
+        "street": "626 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0037"
+    },
+    "billing_address": {
+      "street": "626 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "166 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-001",
+        "quantity": "15",
+        "unit_price": "239.64",
+        "discount": {
+          "amount": "179.73",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "409.78",
+        "total": "3824.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-002",
+        "quantity": "7",
+        "unit_price": "555.94",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "466.99",
+        "total": "4358.57"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-003",
+        "quantity": "4",
+        "unit_price": "288.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "138.25",
+        "total": "1290.33"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-004",
+        "quantity": "7",
+        "unit_price": "345.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "290.54",
+        "total": "2711.70"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-16-005",
+        "quantity": "7",
+        "unit_price": "573.00",
+        "discount": {
+          "amount": "200.55",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "457.25",
+        "total": "4267.70"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-006",
+        "quantity": "12",
+        "unit_price": "225.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "324.00",
+        "total": "3024.00"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-007",
+        "quantity": "6",
+        "unit_price": "513.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "369.43",
+        "total": "3448.03"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-008",
+        "quantity": "2",
+        "unit_price": "337.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "80.89",
+        "total": "754.99"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-009",
+        "quantity": "9",
+        "unit_price": "336.70",
+        "discount": {
+          "amount": "151.52",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "345.45",
+        "total": "3224.23"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-16-010",
+        "quantity": "15",
+        "unit_price": "511.20",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "920.16",
+        "total": "8588.16"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-011",
+        "quantity": "6",
+        "unit_price": "479.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "345.02",
+        "total": "3220.16"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-012",
+        "quantity": "4",
+        "unit_price": "69.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "33.54",
+        "total": "313.02"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "34844.24",
+        "amount": "2090.68"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "34844.24",
+        "amount": "2090.62"
+      }
+    ],
+    "subtotal": "34844.24",
+    "discount": {
+      "amount": "1393.77",
+      "rate": null
+    },
+    "shipping": "32.13",
+    "total_tax": "4181.30",
+    "grand_total": "37663.90",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00037",
+      "invoice_date": "2024-09-19",
+      "due_date": "2024-10-04",
+      "purchase_order": "PO-2836"
+    },
+    "vendor": {
+      "name": "Synthetic BlanchedAlmond Supply 37",
+      "address": {
+        "street": "187 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0037"
+    },
+    "customer": {
+      "name": "Example Trujillo Trading 37",
+      "address": {
+        "street": "626 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0037"
+    },
+    "billing_address": {
+      "street": "626 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "166 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-001",
+        "quantity": "15",
+        "unit_price": "239.64",
+        "discount": {
+          "amount": "179.73",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "409.78",
+        "total": "3824.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-002",
+        "quantity": "7",
+        "unit_price": "555.94",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "466.99",
+        "total": "4358.57"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-003",
+        "quantity": "4",
+        "unit_price": "288.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "138.25",
+        "total": "1290.33"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-004",
+        "quantity": "7",
+        "unit_price": "345.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "290.54",
+        "total": "2711.70"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-16-005",
+        "quantity": "7",
+        "unit_price": "573.00",
+        "discount": {
+          "amount": "200.55",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "457.25",
+        "total": "4267.70"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-006",
+        "quantity": "12",
+        "unit_price": "225.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "324.00",
+        "total": "3024.00"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-007",
+        "quantity": "6",
+        "unit_price": "513.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "369.43",
+        "total": "3448.03"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-008",
+        "quantity": "2",
+        "unit_price": "337.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "80.89",
+        "total": "754.99"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-009",
+        "quantity": "9",
+        "unit_price": "336.70",
+        "discount": {
+          "amount": "151.52",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "345.45",
+        "total": "3224.23"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-16-010",
+        "quantity": "15",
+        "unit_price": "511.20",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "920.16",
+        "total": "8588.16"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-011",
+        "quantity": "6",
+        "unit_price": "479.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "345.02",
+        "total": "3220.16"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-012",
+        "quantity": "4",
+        "unit_price": "69.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "33.54",
+        "total": "313.02"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "34844.24",
+        "amount": "2090.68"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "34844.24",
+        "amount": "2090.62"
+      }
+    ],
+    "subtotal": "34844.24",
+    "discount": {
+      "amount": "1393.77",
+      "rate": null
+    },
+    "shipping": "32.13",
+    "total_tax": "4181.30",
+    "grand_total": "37663.90",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

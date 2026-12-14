@@ -1,0 +1,392 @@
+{
+  "document_id": "doc-0015",
+  "document_path": "documents/doc-0015.png",
+  "annotation_path": "annotations/doc-0015.json",
+  "format": "png",
+  "category": "retail_receipt",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0015",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 131839,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nBill to Document Supplier\nExample Garcia Trading 15 No. IQ-00015 Synthetic MediumSlateBlue Supply 15\n643 Example Road Issued 2025-09-12 819 Sample Avenue\nSample Town Due 2025-09-12 Demo City\nUnited Kingdom Order PO-2814 United Kingdom\nDEMO-C-0015 DEMO-V-0015\nShip to\n241 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-inclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nArchive box 6 123.32 IQ-14-001 0.00 67.27 10 739.92\nLabel cartridges 5 567.23 IQ-14-002 0.00 257.83 10 2836.15\nArchive box 2 541.28 IQ-14-003 54.13 93.49 10 1028.43\nArchive box 7 324.77 IQ-14-004 0.00 206.67 10 2273.39\nArchive box 10 415.01 IQ-14-005 0.00 377.28 10 4150.10\nCable tray 3 100.27 IQ-14-006 0.00 27.35 10 300.81\nDesk organizer 5 58.32 IQ-14-007 14.58 25.18 10 277.02\nLabel cartridges 2 368.23 IQ-14-008 0.00 66.95 10 736.46\nSubtotal (excl. tax) 11220.26\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 11220.26 1122.02\nTotal tax 1122.02\nGrand total 12342.28\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00015",
+      "invoice_date": "2025-09-12",
+      "due_date": "2025-09-12",
+      "purchase_order": "PO-2814"
+    },
+    "vendor": {
+      "name": "Synthetic MediumSlateBlue Supply 15",
+      "address": {
+        "street": "819 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0015"
+    },
+    "customer": {
+      "name": "Example Garcia Trading 15",
+      "address": {
+        "street": "643 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0015"
+    },
+    "billing_address": {
+      "street": "643 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "241 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-14-001",
+        "quantity": "6",
+        "unit_price": "123.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "67.27",
+        "total": "739.92"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-002",
+        "quantity": "5",
+        "unit_price": "567.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "257.83",
+        "total": "2836.15"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-14-003",
+        "quantity": "2",
+        "unit_price": "541.28",
+        "discount": {
+          "amount": "54.13",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "93.49",
+        "total": "1028.43"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-14-004",
+        "quantity": "7",
+        "unit_price": "324.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "206.67",
+        "total": "2273.39"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-14-005",
+        "quantity": "10",
+        "unit_price": "415.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "377.28",
+        "total": "4150.10"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-006",
+        "quantity": "3",
+        "unit_price": "100.27",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "27.35",
+        "total": "300.81"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-007",
+        "quantity": "5",
+        "unit_price": "58.32",
+        "discount": {
+          "amount": "14.58",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "25.18",
+        "total": "277.02"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-008",
+        "quantity": "2",
+        "unit_price": "368.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "66.95",
+        "total": "736.46"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "11220.26",
+        "amount": "1122.02"
+      }
+    ],
+    "subtotal": "11220.26",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1122.02",
+    "grand_total": "12342.28",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00015",
+      "invoice_date": "2025-09-12",
+      "due_date": "2025-09-12",
+      "purchase_order": "PO-2814"
+    },
+    "vendor": {
+      "name": "Synthetic MediumSlateBlue Supply 15",
+      "address": {
+        "street": "819 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0015"
+    },
+    "customer": {
+      "name": "Example Garcia Trading 15",
+      "address": {
+        "street": "643 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0015"
+    },
+    "billing_address": {
+      "street": "643 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "241 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-14-001",
+        "quantity": "6",
+        "unit_price": "123.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "67.27",
+        "total": "739.92"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-002",
+        "quantity": "5",
+        "unit_price": "567.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "257.83",
+        "total": "2836.15"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-14-003",
+        "quantity": "2",
+        "unit_price": "541.28",
+        "discount": {
+          "amount": "54.13",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "93.49",
+        "total": "1028.43"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-14-004",
+        "quantity": "7",
+        "unit_price": "324.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "206.67",
+        "total": "2273.39"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-14-005",
+        "quantity": "10",
+        "unit_price": "415.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "377.28",
+        "total": "4150.10"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-006",
+        "quantity": "3",
+        "unit_price": "100.27",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "27.35",
+        "total": "300.81"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-007",
+        "quantity": "5",
+        "unit_price": "58.32",
+        "discount": {
+          "amount": "14.58",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "25.18",
+        "total": "277.02"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-008",
+        "quantity": "2",
+        "unit_price": "368.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "66.95",
+        "total": "736.46"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "11220.26",
+        "amount": "1122.02"
+      }
+    ],
+    "subtotal": "11220.26",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1122.02",
+    "grand_total": "12342.28",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

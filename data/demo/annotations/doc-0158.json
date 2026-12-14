@@ -1,0 +1,217 @@
+{
+  "document_id": "doc-0158",
+  "document_path": "documents/doc-0158.jpg",
+  "annotation_path": "annotations/doc-0158.json",
+  "format": "jpeg",
+  "category": "wholesale",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0158",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 37847,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nDocument Supplier Bill to\nSynthetic DarkOliveGreen Supply 158 Example Jones Trading 158\nIssued 2025-11-02 303 Sample Avenue 738 Example Road\nDue 2026-01-01 Demo City Sample Town\nOrder PO-2957 India India\nDEMO-V-0158 DEMO-C-0158\nShip to\n996 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-17-001 Cable tray 265.06 61 18 0.00 2910.36 19079.02\nSubtotal (excl. tax) 16168.66 Payment\nNet 60 / Direct debit\nInvoice discount 0.00\nShipping 0.00\nIGST 18% on 16168.66 2910.36\nTotal tax 2910.36\nGrand total 19079.02\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00158",
+      "invoice_date": "2025-11-02",
+      "due_date": "2026-01-01",
+      "purchase_order": "PO-2957"
+    },
+    "vendor": {
+      "name": "Synthetic DarkOliveGreen Supply 158",
+      "address": {
+        "street": "303 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0158"
+    },
+    "customer": {
+      "name": "Example Jones Trading 158",
+      "address": {
+        "street": "738 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0158"
+    },
+    "billing_address": {
+      "street": "738 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "996 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-001",
+        "quantity": "61",
+        "unit_price": "265.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "2910.36",
+        "total": "19079.02"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "18",
+        "taxable_base": "16168.66",
+        "amount": "2910.36"
+      }
+    ],
+    "subtotal": "16168.66",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2910.36",
+    "grand_total": "19079.02",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": null,
+      "invoice_date": "2025-11-02",
+      "due_date": "2026-01-01",
+      "purchase_order": "PO-2957"
+    },
+    "vendor": {
+      "name": "Synthetic DarkOliveGreen Supply 158",
+      "address": {
+        "street": "303 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0158"
+    },
+    "customer": {
+      "name": "Example Jones Trading 158",
+      "address": {
+        "street": "738 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0158"
+    },
+    "billing_address": {
+      "street": "738 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "996 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-001",
+        "quantity": "61",
+        "unit_price": "265.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "2910.36",
+        "total": "19079.02"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "18",
+        "taxable_base": "16168.66",
+        "amount": "2910.36"
+      }
+    ],
+    "subtotal": "16168.66",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2910.36",
+    "grand_total": "19079.02",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.number"
+  ],
+  "corruptions": [],
+  "image_degradations": [
+    {
+      "name": "blur",
+      "value": 1.25
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.number",
+      "message": null
+    }
+  ]
+}

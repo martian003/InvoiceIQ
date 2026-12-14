@@ -1,0 +1,352 @@
+{
+  "document_id": "doc-0109",
+  "document_path": "documents/doc-0109.pdf",
+  "annotation_path": "annotations/doc-0109.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0109",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3040,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Bill to Document\nSynthetic SlateBlue Supply 109 Example Olson Trading 109 No. IQ-00109\n626 Sample Avenue 234 Example Road Issued 2024-02-27\nDemo City Sample Town Due 2024-03-13\nIndia India Order PO-2908\nDEMO-V-0109 DEMO-C-0109\nShip to\n30 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nArchive box IQ-08-001 15 390.18 292.64 18 1000.81 6560.87\nPacking rolls IQ-08-002 12 461.61 0.00 18 997.08 6536.40\nDesk organizer IQ-08-003 10 371.86 0.00 18 669.35 4387.95\nLabel cartridges IQ-08-004 10 125.86 0.00 18 226.55 1485.15\nDesk organizer IQ-08-005 9 205.04 92.27 18 315.56 2068.65\nArchive box IQ-08-006 8 27.37 0.00 18 39.41 258.37\nSubtotal (excl. tax) 18048.63\nInvoice discount 721.95\nShipping 22.56\nCGST 9% on 18048.63 1624.40\nSGST 9% on 18048.63 1624.36\nTotal tax 3248.76\nGrand total 20598.00\nPayment\nNet 15 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00109",
+      "invoice_date": "2024-02-27",
+      "due_date": "2024-03-13",
+      "purchase_order": "PO-2908"
+    },
+    "vendor": {
+      "name": "Synthetic SlateBlue Supply 109",
+      "address": {
+        "street": "626 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0109"
+    },
+    "customer": {
+      "name": "Example Olson Trading 109",
+      "address": {
+        "street": "234 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0109"
+    },
+    "billing_address": {
+      "street": "234 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "30 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-001",
+        "quantity": "15",
+        "unit_price": "390.18",
+        "discount": {
+          "amount": "292.64",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1000.81",
+        "total": "6560.87"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-002",
+        "quantity": "12",
+        "unit_price": "461.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "997.08",
+        "total": "6536.40"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-003",
+        "quantity": "10",
+        "unit_price": "371.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "669.35",
+        "total": "4387.95"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-004",
+        "quantity": "10",
+        "unit_price": "125.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "226.55",
+        "total": "1485.15"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-005",
+        "quantity": "9",
+        "unit_price": "205.04",
+        "discount": {
+          "amount": "92.27",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "315.56",
+        "total": "2068.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-006",
+        "quantity": "8",
+        "unit_price": "27.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "39.41",
+        "total": "258.37"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "18048.63",
+        "amount": "1624.40"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "18048.63",
+        "amount": "1624.36"
+      }
+    ],
+    "subtotal": "18048.63",
+    "discount": {
+      "amount": "721.95",
+      "rate": null
+    },
+    "shipping": "22.56",
+    "total_tax": "3248.76",
+    "grand_total": "20598.00",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00109",
+      "invoice_date": "2024-02-27",
+      "due_date": "2024-03-13",
+      "purchase_order": "PO-2908"
+    },
+    "vendor": {
+      "name": "Synthetic SlateBlue Supply 109",
+      "address": {
+        "street": "626 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0109"
+    },
+    "customer": {
+      "name": "Example Olson Trading 109",
+      "address": {
+        "street": "234 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0109"
+    },
+    "billing_address": {
+      "street": "234 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "30 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-001",
+        "quantity": "15",
+        "unit_price": "390.18",
+        "discount": {
+          "amount": "292.64",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1000.81",
+        "total": "6560.87"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-002",
+        "quantity": "12",
+        "unit_price": "461.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "997.08",
+        "total": "6536.40"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-003",
+        "quantity": "10",
+        "unit_price": "371.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "669.35",
+        "total": "4387.95"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-004",
+        "quantity": "10",
+        "unit_price": "125.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "226.55",
+        "total": "1485.15"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-005",
+        "quantity": "9",
+        "unit_price": "205.04",
+        "discount": {
+          "amount": "92.27",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "315.56",
+        "total": "2068.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-006",
+        "quantity": "8",
+        "unit_price": "27.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "39.41",
+        "total": "258.37"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "18048.63",
+        "amount": "1624.40"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "18048.63",
+        "amount": "1624.36"
+      }
+    ],
+    "subtotal": "18048.63",
+    "discount": {
+      "amount": "721.95",
+      "rate": null
+    },
+    "shipping": "22.56",
+    "total_tax": "3248.76",
+    "grand_total": "20598.00",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

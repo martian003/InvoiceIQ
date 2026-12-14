@@ -1,0 +1,508 @@
+{
+  "document_id": "doc-0190",
+  "document_path": "documents/doc-0190.png",
+  "annotation_path": "annotations/doc-0190.json",
+  "format": "png",
+  "category": "indian_gst",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0190",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 148585,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nDocument Supplier Bill to\nNo. IQ-00190 Synthetic Gold Supply 190 Example Scott Trading 190\nIssued 2025-09-23 630 Sample Avenue 590 Example Road\nDue 2025-10-23 Demo City Sample Town\nOrder PO-2989 India India\nDEMO-V-0190 DEMO-C-0190\nShip to\n637 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-09-001 Desk organizer 345.78 12 12 0.00 444.57 4149.36\nIQ-09-002 Desk organizer 507.15 7 12 0.00 380.36 3550.05\nIQ-09-003 Desk organizer 372.67 11 12 0.00 439.22 4099.37\nIQ-09-004 Cable tray 46.94 6 12 14.08 28.67 267.56\nIQ-09-005 Archive box 473.99 9 12 0.00 457.06 4265.91\nIQ-09-006 Desk organizer 210.64 3 12 0.00 67.71 631.92\nIQ-09-007 Packing rolls 21.82 12 12 0.00 28.05 261.84\nIQ-09-008 Label cartridges 273.84 15 12 205.38 418.09 3902.22\nIQ-09-009 Packing rolls 292.82 5 12 0.00 156.87 1464.10\nIQ-09-010 Desk organizer 513.09 3 12 0.00 164.92 1539.27\nIQ-09-011 Desk organizer 88.70 2 12 0.00 19.01 177.40\nIQ-09-012 Cable tray 502.17 1 12 25.11 51.11 477.06\nSubtotal (excl. tax) 22130.42 Payment\nNet 30 / Direct debit\nInvoice discount 0.00\nShipping 10.45\nCGST 6% on 22130.42 1327.86\nSGST 6% on 22130.42 1327.78\nTotal tax 2655.64\nGrand total 24796.51\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00190",
+      "invoice_date": "2025-09-23",
+      "due_date": "2025-10-23",
+      "purchase_order": "PO-2989"
+    },
+    "vendor": {
+      "name": "Synthetic Gold Supply 190",
+      "address": {
+        "street": "630 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0190"
+    },
+    "customer": {
+      "name": "Example Scott Trading 190",
+      "address": {
+        "street": "590 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0190"
+    },
+    "billing_address": {
+      "street": "590 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "637 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-001",
+        "quantity": "12",
+        "unit_price": "345.78",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "444.57",
+        "total": "4149.36"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-002",
+        "quantity": "7",
+        "unit_price": "507.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "380.36",
+        "total": "3550.05"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-003",
+        "quantity": "11",
+        "unit_price": "372.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "439.22",
+        "total": "4099.37"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-004",
+        "quantity": "6",
+        "unit_price": "46.94",
+        "discount": {
+          "amount": "14.08",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "28.67",
+        "total": "267.56"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-09-005",
+        "quantity": "9",
+        "unit_price": "473.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "457.06",
+        "total": "4265.91"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-006",
+        "quantity": "3",
+        "unit_price": "210.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "67.71",
+        "total": "631.92"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-09-007",
+        "quantity": "12",
+        "unit_price": "21.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "28.05",
+        "total": "261.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-008",
+        "quantity": "15",
+        "unit_price": "273.84",
+        "discount": {
+          "amount": "205.38",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "418.09",
+        "total": "3902.22"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-09-009",
+        "quantity": "5",
+        "unit_price": "292.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "156.87",
+        "total": "1464.10"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-010",
+        "quantity": "3",
+        "unit_price": "513.09",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "164.92",
+        "total": "1539.27"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-011",
+        "quantity": "2",
+        "unit_price": "88.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "19.01",
+        "total": "177.40"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-012",
+        "quantity": "1",
+        "unit_price": "502.17",
+        "discount": {
+          "amount": "25.11",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "51.11",
+        "total": "477.06"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "22130.42",
+        "amount": "1327.86"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "22130.42",
+        "amount": "1327.78"
+      }
+    ],
+    "subtotal": "22130.42",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "10.45",
+    "total_tax": "2655.64",
+    "grand_total": "24796.51",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00190",
+      "invoice_date": "2025-09-23",
+      "due_date": "2025-10-23",
+      "purchase_order": "PO-2989"
+    },
+    "vendor": {
+      "name": "Synthetic Gold Supply 190",
+      "address": {
+        "street": "630 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0190"
+    },
+    "customer": {
+      "name": "Example Scott Trading 190",
+      "address": {
+        "street": "590 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0190"
+    },
+    "billing_address": {
+      "street": "590 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "637 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-001",
+        "quantity": "12",
+        "unit_price": "345.78",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "444.57",
+        "total": "4149.36"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-002",
+        "quantity": "7",
+        "unit_price": "507.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "380.36",
+        "total": "3550.05"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-003",
+        "quantity": "11",
+        "unit_price": "372.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "439.22",
+        "total": "4099.37"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-004",
+        "quantity": "6",
+        "unit_price": "46.94",
+        "discount": {
+          "amount": "14.08",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "28.67",
+        "total": "267.56"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-09-005",
+        "quantity": "9",
+        "unit_price": "473.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "457.06",
+        "total": "4265.91"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-006",
+        "quantity": "3",
+        "unit_price": "210.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "67.71",
+        "total": "631.92"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-09-007",
+        "quantity": "12",
+        "unit_price": "21.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "28.05",
+        "total": "261.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-008",
+        "quantity": "15",
+        "unit_price": "273.84",
+        "discount": {
+          "amount": "205.38",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "418.09",
+        "total": "3902.22"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-09-009",
+        "quantity": "5",
+        "unit_price": "292.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "156.87",
+        "total": "1464.10"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-010",
+        "quantity": "3",
+        "unit_price": "513.09",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "164.92",
+        "total": "1539.27"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-011",
+        "quantity": "2",
+        "unit_price": "88.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "19.01",
+        "total": "177.40"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-012",
+        "quantity": "1",
+        "unit_price": "502.17",
+        "discount": {
+          "amount": "25.11",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "51.11",
+        "total": "477.06"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "22130.42",
+        "amount": "1327.86"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "22130.42",
+        "amount": "1327.78"
+      }
+    ],
+    "subtotal": "22130.42",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "10.45",
+    "total_tax": "2655.64",
+    "grand_total": "24796.51",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

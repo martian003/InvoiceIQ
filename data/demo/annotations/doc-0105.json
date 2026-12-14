@@ -1,0 +1,300 @@
+{
+  "document_id": "doc-0105",
+  "document_path": "documents/doc-0105.pdf",
+  "annotation_path": "annotations/doc-0105.json",
+  "format": "digital_pdf",
+  "category": "retail_receipt",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0105",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2770,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nSupplier Bill to Document\nSynthetic DarkGreen Supply 105 Example Williams Trading 105 No. IQ-00105\n535 Sample Avenue 60 Example Road Issued 2024-12-30\nDemo City Sample Town Due 2024-12-30\nUnited States United States Order PO-2904\nShip to\n703 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-04-001 Archive box 8 176.17 70.47 0 0.00 1338.89\nIQ-04-002 Packing rolls 2 105.79 0.00 0 0.00 211.58\nIQ-04-003 Cable tray 14 464.33 0.00 0 0.00 6500.62\nIQ-04-004 Packing rolls 1 143.41 0.00 0 0.00 143.41\nIQ-04-005 Desk organizer 3 62.27 9.34 0 0.00 177.47\nSubtotal (excl. tax) 8371.97\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 8371.97\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00105",
+      "invoice_date": "2024-12-30",
+      "due_date": "2024-12-30",
+      "purchase_order": "PO-2904"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGreen Supply 105",
+      "address": {
+        "street": "535 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Williams Trading 105",
+      "address": {
+        "street": "60 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "60 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "703 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-04-001",
+        "quantity": "8",
+        "unit_price": "176.17",
+        "discount": {
+          "amount": "70.47",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1338.89"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-04-002",
+        "quantity": "2",
+        "unit_price": "105.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "211.58"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-04-003",
+        "quantity": "14",
+        "unit_price": "464.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6500.62"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-04-004",
+        "quantity": "1",
+        "unit_price": "143.41",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "143.41"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-005",
+        "quantity": "3",
+        "unit_price": "62.27",
+        "discount": {
+          "amount": "9.34",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "177.47"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "8371.97",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "8371.97",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00105",
+      "invoice_date": "2024-12-30",
+      "due_date": "2024-12-30",
+      "purchase_order": "PO-2904"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGreen Supply 105",
+      "address": {
+        "street": "535 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Williams Trading 105",
+      "address": {
+        "street": "60 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "60 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "703 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-04-001",
+        "quantity": "8",
+        "unit_price": "176.17",
+        "discount": {
+          "amount": "70.47",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1338.89"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-04-002",
+        "quantity": "2",
+        "unit_price": "105.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "211.58"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-04-003",
+        "quantity": "14",
+        "unit_price": "464.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6500.62"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-04-004",
+        "quantity": "1",
+        "unit_price": "143.41",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "143.41"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-005",
+        "quantity": "3",
+        "unit_price": "62.27",
+        "discount": {
+          "amount": "9.34",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "177.47"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "8371.97",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "8371.97",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "document_id": "doc-0058",
+  "document_path": "documents/doc-0058.pdf",
+  "annotation_path": "annotations/doc-0058.json",
+  "format": "scanned_pdf",
+  "category": "product_purchase",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0058",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 71992,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nBill to Supplier Document\nExample Moore Trading 58 Synthetic PowderBlue Supply 58 No. IQ-00058\n27 Example Road 845 Sample Avenue Issued 2024-11-02\nSample Town Demo City Due 2024-12-17\nIndia India Order PO-2857\nDEMO-C-0058 DEMO-V-0058\nShip to\n387 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nPacking rolls IQ-17-001 15 404.28 5.0 303.21 0.00 6367.41\nCable tray IQ-17-002 3 260.02 5.0 39.00 0.00 819.06\nPacking rolls IQ-17-003 12 554.70 5.0 332.82 0.00 6989.22\nCable tray IQ-17-004 10 222.94 5.0 105.90 111.47 2223.83\nCable tray IQ-17-005 14 336.54 5.0 235.58 0.00 4947.14\nCable tray IQ-17-006 8 466.97 5.0 186.79 0.00 3922.55\nSubtotal (excl. tax) 24065.91 Payment\nNet 45 / Direct debit\nInvoice discount 0.00\nShipping 14.56\nCGST 2.5% on 24065.91 601.66\nSGST 2.5% on 24065.91 601.64\nTotal tax 1203.30\nGrand total 25283.77\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00058",
+      "invoice_date": "2024-11-02",
+      "due_date": "2024-12-17",
+      "purchase_order": "PO-2857"
+    },
+    "vendor": {
+      "name": "Synthetic PowderBlue Supply 58",
+      "address": {
+        "street": "845 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0058"
+    },
+    "customer": {
+      "name": "Example Moore Trading 58",
+      "address": {
+        "street": "27 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0058"
+    },
+    "billing_address": {
+      "street": "27 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "387 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-001",
+        "quantity": "15",
+        "unit_price": "404.28",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "303.21",
+        "total": "6367.41"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-002",
+        "quantity": "3",
+        "unit_price": "260.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "39.00",
+        "total": "819.06"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-003",
+        "quantity": "12",
+        "unit_price": "554.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "332.82",
+        "total": "6989.22"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-004",
+        "quantity": "10",
+        "unit_price": "222.94",
+        "discount": {
+          "amount": "111.47",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "105.90",
+        "total": "2223.83"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-005",
+        "quantity": "14",
+        "unit_price": "336.54",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "235.58",
+        "total": "4947.14"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-006",
+        "quantity": "8",
+        "unit_price": "466.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "186.79",
+        "total": "3922.55"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "2.5",
+        "taxable_base": "24065.91",
+        "amount": "601.66"
+      },
+      {
+        "name": "SGST",
+        "rate": "2.5",
+        "taxable_base": "24065.91",
+        "amount": "601.64"
+      }
+    ],
+    "subtotal": "24065.91",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "14.56",
+    "total_tax": "1203.30",
+    "grand_total": "25283.77",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00058",
+      "invoice_date": "2024-11-02",
+      "due_date": "2024-12-17",
+      "purchase_order": "PO-2857"
+    },
+    "vendor": {
+      "name": "Synthetic PowderBlue Supply 58",
+      "address": {
+        "street": "845 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0058"
+    },
+    "customer": {
+      "name": "Example Moore Trading 58",
+      "address": {
+        "street": "27 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0058"
+    },
+    "billing_address": {
+      "street": "27 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "387 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-001",
+        "quantity": "15",
+        "unit_price": "404.28",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "303.21",
+        "total": "6367.41"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-002",
+        "quantity": "3",
+        "unit_price": "260.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "39.00",
+        "total": "819.06"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-003",
+        "quantity": "12",
+        "unit_price": "554.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "332.82",
+        "total": "6989.22"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-004",
+        "quantity": "10",
+        "unit_price": "222.94",
+        "discount": {
+          "amount": "111.47",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "105.90",
+        "total": "2223.83"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-005",
+        "quantity": "14",
+        "unit_price": "336.54",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "235.58",
+        "total": "4947.14"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-006",
+        "quantity": "8",
+        "unit_price": "466.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "186.79",
+        "total": "3922.55"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "2.5",
+        "taxable_base": "24065.91",
+        "amount": "601.66"
+      },
+      {
+        "name": "SGST",
+        "rate": "2.5",
+        "taxable_base": "24065.91",
+        "amount": "601.64"
+      }
+    ],
+    "subtotal": "24065.91",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "14.56",
+    "total_tax": "1203.30",
+    "grand_total": "25283.77",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

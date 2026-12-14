@@ -1,0 +1,392 @@
+{
+  "document_id": "doc-0121",
+  "document_path": "documents/doc-0121.pdf",
+  "annotation_path": "annotations/doc-0121.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0121",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3094,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic Teal Supply 121 Example Miller Trading 121 No. IQ-00121\n17 Sample Avenue 533 Example Road Issued 2025-08-21\nDemo City Sample Town Due 2025-08-21\nUnited Kingdom United Kingdom Order PO-2920\nDEMO-V-0121 DEMO-C-0121\nShip to\n688 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-00-001 Desk organizer 15 89.21 66.91 5 63.56 1334.80\nIQ-00-002 Archive box 10 527.35 0.00 5 263.68 5537.18\nIQ-00-003 Cable tray 4 167.90 0.00 5 33.58 705.18\nIQ-00-004 Packing rolls 13 202.68 0.00 5 131.74 2766.58\nIQ-00-005 Packing rolls 7 249.22 87.23 5 82.87 1740.18\nIQ-00-006 Desk organizer 8 167.64 0.00 5 67.06 1408.18\nIQ-00-007 Cable tray 8 200.51 0.00 5 80.20 1684.28\nIQ-00-008 Label cartridges 14 411.18 0.00 5 287.83 6044.35\nSubtotal (excl. tax) 20210.21\nInvoice discount 808.41\nShipping 35.54\nVAT 5% on 20210.21 1010.52\nTotal tax 1010.52\nGrand total 20447.86\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00121",
+      "invoice_date": "2025-08-21",
+      "due_date": "2025-08-21",
+      "purchase_order": "PO-2920"
+    },
+    "vendor": {
+      "name": "Synthetic Teal Supply 121",
+      "address": {
+        "street": "17 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0121"
+    },
+    "customer": {
+      "name": "Example Miller Trading 121",
+      "address": {
+        "street": "533 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0121"
+    },
+    "billing_address": {
+      "street": "533 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "688 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-001",
+        "quantity": "15",
+        "unit_price": "89.21",
+        "discount": {
+          "amount": "66.91",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "63.56",
+        "total": "1334.80"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-002",
+        "quantity": "10",
+        "unit_price": "527.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "263.68",
+        "total": "5537.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-003",
+        "quantity": "4",
+        "unit_price": "167.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "33.58",
+        "total": "705.18"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-004",
+        "quantity": "13",
+        "unit_price": "202.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "131.74",
+        "total": "2766.58"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-005",
+        "quantity": "7",
+        "unit_price": "249.22",
+        "discount": {
+          "amount": "87.23",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "82.87",
+        "total": "1740.18"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-006",
+        "quantity": "8",
+        "unit_price": "167.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "67.06",
+        "total": "1408.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-007",
+        "quantity": "8",
+        "unit_price": "200.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "80.20",
+        "total": "1684.28"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-008",
+        "quantity": "14",
+        "unit_price": "411.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "287.83",
+        "total": "6044.35"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "20210.21",
+        "amount": "1010.52"
+      }
+    ],
+    "subtotal": "20210.21",
+    "discount": {
+      "amount": "808.41",
+      "rate": null
+    },
+    "shipping": "35.54",
+    "total_tax": "1010.52",
+    "grand_total": "20447.86",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00121",
+      "invoice_date": "2025-08-21",
+      "due_date": "2025-08-21",
+      "purchase_order": "PO-2920"
+    },
+    "vendor": {
+      "name": "Synthetic Teal Supply 121",
+      "address": {
+        "street": "17 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0121"
+    },
+    "customer": {
+      "name": "Example Miller Trading 121",
+      "address": {
+        "street": "533 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0121"
+    },
+    "billing_address": {
+      "street": "533 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "688 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-001",
+        "quantity": "15",
+        "unit_price": "89.21",
+        "discount": {
+          "amount": "66.91",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "63.56",
+        "total": "1334.80"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-002",
+        "quantity": "10",
+        "unit_price": "527.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "263.68",
+        "total": "5537.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-003",
+        "quantity": "4",
+        "unit_price": "167.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "33.58",
+        "total": "705.18"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-004",
+        "quantity": "13",
+        "unit_price": "202.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "131.74",
+        "total": "2766.58"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-005",
+        "quantity": "7",
+        "unit_price": "249.22",
+        "discount": {
+          "amount": "87.23",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "82.87",
+        "total": "1740.18"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-006",
+        "quantity": "8",
+        "unit_price": "167.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "67.06",
+        "total": "1408.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-007",
+        "quantity": "8",
+        "unit_price": "200.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "80.20",
+        "total": "1684.28"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-008",
+        "quantity": "14",
+        "unit_price": "411.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "287.83",
+        "total": "6044.35"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "20210.21",
+        "amount": "1010.52"
+      }
+    ],
+    "subtotal": "20210.21",
+    "discount": {
+      "amount": "808.41",
+      "rate": null
+    },
+    "shipping": "35.54",
+    "total_tax": "1010.52",
+    "grand_total": "20447.86",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

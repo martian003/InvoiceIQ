@@ -1,0 +1,222 @@
+{
+  "document_id": "doc-0127",
+  "document_path": "documents/doc-0127.pdf",
+  "annotation_path": "annotations/doc-0127.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0127",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2621,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nBill to Document Supplier\nExample Sandoval Trading 127 No. IQ-00127 Synthetic PeachPuff Supply 127\n464 Example Road Issued 2024-02-19 436 Sample Avenue\nSample Town Due 2024-02-19 Demo City\nIndia Order PO-2926 India\nDEMO-C-0127 DEMO-V-0127\nShip to\n399 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nArchive box 11 73.35 IQ-06-001 0.00 123.08 18 806.85\nSubtotal (excl. tax) 683.77\nInvoice discount 27.35\nShipping 6.06\nCGST 9% on 683.77 61.54\nSGST 9% on 683.77 61.54\nTotal tax 123.08\nGrand total 785.56\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00127",
+      "invoice_date": "2024-02-19",
+      "due_date": "2024-02-19",
+      "purchase_order": "PO-2926"
+    },
+    "vendor": {
+      "name": "Synthetic PeachPuff Supply 127",
+      "address": {
+        "street": "436 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0127"
+    },
+    "customer": {
+      "name": "Example Sandoval Trading 127",
+      "address": {
+        "street": "464 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0127"
+    },
+    "billing_address": {
+      "street": "464 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "399 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-001",
+        "quantity": "11",
+        "unit_price": "73.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "123.08",
+        "total": "806.85"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "683.77",
+        "amount": "61.54"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "683.77",
+        "amount": "61.54"
+      }
+    ],
+    "subtotal": "683.77",
+    "discount": {
+      "amount": "27.35",
+      "rate": null
+    },
+    "shipping": "6.06",
+    "total_tax": "123.08",
+    "grand_total": "785.56",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00127",
+      "invoice_date": "2024-02-19",
+      "due_date": "2024-02-19",
+      "purchase_order": "PO-2926"
+    },
+    "vendor": {
+      "name": "Synthetic PeachPuff Supply 127",
+      "address": {
+        "street": "436 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0127"
+    },
+    "customer": {
+      "name": "Example Sandoval Trading 127",
+      "address": {
+        "street": "464 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0127"
+    },
+    "billing_address": {
+      "street": "464 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "399 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-001",
+        "quantity": "11",
+        "unit_price": "73.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "123.08",
+        "total": "806.85"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "683.77",
+        "amount": "61.54"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "683.77",
+        "amount": "61.54"
+      }
+    ],
+    "subtotal": "683.77",
+    "discount": {
+      "amount": "27.35",
+      "rate": null
+    },
+    "shipping": "6.06",
+    "total_tax": "123.08",
+    "grand_total": "785.56",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

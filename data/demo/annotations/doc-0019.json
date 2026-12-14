@@ -1,0 +1,274 @@
+{
+  "document_id": "doc-0019",
+  "document_path": "documents/doc-0019.pdf",
+  "annotation_path": "annotations/doc-0019.json",
+  "format": "scanned_pdf",
+  "category": "indian_gst",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0019",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 68448,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Bill to Document\nSynthetic WhiteSmoke Supply 19 Example Martinez Trading 19 No. IQ-00019\n328 Sample Avenue 574 Example Road Issued 2024-09-02\nDemo City Sample Town Due 2024-09-17\nIndia India Order PO-2818\nDEMO-V-0019 DEMO-C-0019\nShip to\n24 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nLabel cartridges 15 IQ-18-001 191.26 0.00 18 516.40 3385.30\nLabel cartridges 15 IQ-18-002 460.10 0.00 18 1242.27 8143.77\nCable tray 2 IQ-18-003 21.41 2.14 18 7.32 48.00\nPayment Subtotal (excl. tax) 9811.08\nNet 15 / Card\nInvoice discount 392.44\nShipping 23.62\nCGST 9% on 9811.08 883.00\nSGST 9% on 9811.08 882.99\nTotal tax 1765.99\nGrand total 11208.25\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00019",
+      "invoice_date": "2024-09-02",
+      "due_date": "2024-09-17",
+      "purchase_order": "PO-2818"
+    },
+    "vendor": {
+      "name": "Synthetic WhiteSmoke Supply 19",
+      "address": {
+        "street": "328 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0019"
+    },
+    "customer": {
+      "name": "Example Martinez Trading 19",
+      "address": {
+        "street": "574 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0019"
+    },
+    "billing_address": {
+      "street": "574 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "24 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-001",
+        "quantity": "15",
+        "unit_price": "191.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "516.40",
+        "total": "3385.30"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-002",
+        "quantity": "15",
+        "unit_price": "460.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1242.27",
+        "total": "8143.77"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-003",
+        "quantity": "2",
+        "unit_price": "21.41",
+        "discount": {
+          "amount": "2.14",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "7.32",
+        "total": "48.00"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "9811.08",
+        "amount": "883.00"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "9811.08",
+        "amount": "882.99"
+      }
+    ],
+    "subtotal": "9811.08",
+    "discount": {
+      "amount": "392.44",
+      "rate": null
+    },
+    "shipping": "23.62",
+    "total_tax": "1765.99",
+    "grand_total": "11208.25",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00019",
+      "invoice_date": "2024-09-02",
+      "due_date": "2024-09-17",
+      "purchase_order": "PO-2818"
+    },
+    "vendor": {
+      "name": "Synthetic WhiteSmoke Supply 19",
+      "address": {
+        "street": "328 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0019"
+    },
+    "customer": {
+      "name": "Example Martinez Trading 19",
+      "address": {
+        "street": "574 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0019"
+    },
+    "billing_address": {
+      "street": "574 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "24 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-001",
+        "quantity": "15",
+        "unit_price": "191.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "516.40",
+        "total": "3385.30"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-002",
+        "quantity": "15",
+        "unit_price": "460.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1242.27",
+        "total": "8143.77"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-003",
+        "quantity": "2",
+        "unit_price": "21.41",
+        "discount": {
+          "amount": "2.14",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "7.32",
+        "total": "48.00"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "9811.08",
+        "amount": "883.00"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "9811.08",
+        "amount": "882.99"
+      }
+    ],
+    "subtotal": "9811.08",
+    "discount": {
+      "amount": "392.44",
+      "rate": null
+    },
+    "shipping": "23.62",
+    "total_tax": "1765.99",
+    "grand_total": "11208.25",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

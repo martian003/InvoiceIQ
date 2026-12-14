@@ -1,0 +1,363 @@
+{
+  "document_id": "doc-0163",
+  "document_path": "documents/doc-0163.jpg",
+  "annotation_path": "annotations/doc-0163.json",
+  "format": "jpeg",
+  "category": "indian_gst",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0163",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 88405,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Bill to Document\nSynthetic BlueViolet Supply 163 Example Nolan Trading 163 No. IQ-00163\n384 Sample Avenue 198 Example Road Issued 2025-09-19\nDemo City Sample Town Due 2025-10-19\nIndia India Order PO-2962\nDEMO-V-0163 DEMO-C-0163\nShip to\n520 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nArchive box 12 IQ-02-001 8.01 0.00 12 11.53 107.65\nLabel cartridges 11 IQ-02-002 140.61 0.00 12 185.61 1732.32\nPacking rolls 10 IQ-02-003 68.52 34.26 12 78.11 729.05\nPacking rolls 6 IQ-02-004 404.09 0.00 12 290.94 2715.48\nPacking rolls 3 IQ-02-005 362.00 0.00 12 130.32 1216.32\nLabel cartridges 4 IQ-02-006 179.05 0.00 12 85.94 802.14\nPayment Subtotal (excl. tax) 6527.51\nNet 30 / Bank transfer\nInvoice discount 260.82\nShipping 18.36\nCGST 6% on 6520.51 391.24\nSGST 6% on 6520.51 391.21\nTotal tax 782.45\nGrand total 7060.50\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00163",
+      "invoice_date": "2025-09-19",
+      "due_date": "2025-10-19",
+      "purchase_order": "PO-2962"
+    },
+    "vendor": {
+      "name": "Synthetic BlueViolet Supply 163",
+      "address": {
+        "street": "384 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0163"
+    },
+    "customer": {
+      "name": "Example Nolan Trading 163",
+      "address": {
+        "street": "198 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0163"
+    },
+    "billing_address": {
+      "street": "198 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "520 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-02-001",
+        "quantity": "12",
+        "unit_price": "8.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "11.53",
+        "total": "107.65"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-002",
+        "quantity": "11",
+        "unit_price": "140.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "185.61",
+        "total": "1732.32"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-003",
+        "quantity": "10",
+        "unit_price": "68.52",
+        "discount": {
+          "amount": "34.26",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "78.11",
+        "total": "729.05"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-004",
+        "quantity": "6",
+        "unit_price": "404.09",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "290.94",
+        "total": "2715.48"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-005",
+        "quantity": "3",
+        "unit_price": "362.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "130.32",
+        "total": "1216.32"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-006",
+        "quantity": "4",
+        "unit_price": "179.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "85.94",
+        "total": "802.14"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "6520.51",
+        "amount": "391.24"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "6520.51",
+        "amount": "391.21"
+      }
+    ],
+    "subtotal": "6520.51",
+    "discount": {
+      "amount": "260.82",
+      "rate": null
+    },
+    "shipping": "18.36",
+    "total_tax": "782.45",
+    "grand_total": "7060.50",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00163",
+      "invoice_date": "2025-09-19",
+      "due_date": "2025-10-19",
+      "purchase_order": "PO-2962"
+    },
+    "vendor": {
+      "name": "Synthetic BlueViolet Supply 163",
+      "address": {
+        "street": "384 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0163"
+    },
+    "customer": {
+      "name": "Example Nolan Trading 163",
+      "address": {
+        "street": "198 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0163"
+    },
+    "billing_address": {
+      "street": "198 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "520 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-02-001",
+        "quantity": "12",
+        "unit_price": "8.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "11.53",
+        "total": "107.65"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-002",
+        "quantity": "11",
+        "unit_price": "140.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "185.61",
+        "total": "1732.32"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-003",
+        "quantity": "10",
+        "unit_price": "68.52",
+        "discount": {
+          "amount": "34.26",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "78.11",
+        "total": "729.05"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-004",
+        "quantity": "6",
+        "unit_price": "404.09",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "290.94",
+        "total": "2715.48"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-005",
+        "quantity": "3",
+        "unit_price": "362.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "130.32",
+        "total": "1216.32"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-006",
+        "quantity": "4",
+        "unit_price": "179.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "85.94",
+        "total": "802.14"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "6520.51",
+        "amount": "391.24"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "6520.51",
+        "amount": "391.21"
+      }
+    ],
+    "subtotal": "6527.51",
+    "discount": {
+      "amount": "260.82",
+      "rate": null
+    },
+    "shipping": "18.36",
+    "total_tax": "782.45",
+    "grand_total": "7060.50",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "subtotal",
+      "intended": "6520.51",
+      "displayed": "6527.51"
+    }
+  ],
+  "image_degradations": [
+    {
+      "name": "skew",
+      "value": 3
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "subtotal",
+      "message": null
+    }
+  ]
+}

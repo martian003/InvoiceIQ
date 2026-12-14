@@ -1,0 +1,496 @@
+{
+  "document_id": "doc-0048",
+  "document_path": "documents/doc-0048.jpg",
+  "annotation_path": "annotations/doc-0048.json",
+  "format": "jpeg",
+  "category": "service",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0048",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 100764,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nDocument Supplier Bill to\nNo. IQ-00048 Synthetic DarkGoldenRod Supply 48 Example Campos Trading 48\nIssued 2025-09-21 291 Sample Avenue 664 Example Road\nDue 2025-11-05 Demo City Sample Town\nOrder PO-2847 India India\nDEMO-V-0048 DEMO-C-0048\nShip to\n820 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-07-001 8 Catalog updates 255.89 12 245.65 0.00 2292.77\nIQ-07-002 3 Support hours 327.69 12 112.07 49.15 1045.99\nIQ-07-003 6 Catalog updates 525.01 12 378.01 0.00 3528.07\nIQ-07-004 13 Support hours 56.64 12 88.36 0.00 824.68\nIQ-07-005 2 Equipment inspection 284.70 12 68.33 0.00 637.73\nIQ-07-006 9 Catalog updates 195.02 12 200.09 87.76 1867.51\nIQ-07-007 2 Catalog updates 54.97 12 13.19 0.00 123.13\nIQ-07-008 11 Catalog updates 196.25 12 259.05 0.00 2417.80\nIQ-07-009 8 Support hours 397.43 12 381.53 0.00 3560.97\nIQ-07-010 3 Support hours 454.54 12 155.45 68.18 1450.89\nIQ-07-011 6 Data preparation 295.53 12 212.78 0.00 1985.96\nIQ-07-012 12 Catalog updates 572.68 12 824.66 0.00 7696.82\nSubtotal (excl. tax) 24493.15 Payment\nNet 45 / Bank transfer\nInvoice discount 0.00\nShipping 0.00\nGST 12% on 24493.15 2939.17\nTotal tax 2939.17\nGrand total 27432.32\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00048",
+      "invoice_date": "2025-09-21",
+      "due_date": "2025-11-05",
+      "purchase_order": "PO-2847"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGoldenRod Supply 48",
+      "address": {
+        "street": "291 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0048"
+    },
+    "customer": {
+      "name": "Example Campos Trading 48",
+      "address": {
+        "street": "664 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0048"
+    },
+    "billing_address": {
+      "street": "664 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "820 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-001",
+        "quantity": "8",
+        "unit_price": "255.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "245.65",
+        "total": "2292.77"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-07-002",
+        "quantity": "3",
+        "unit_price": "327.69",
+        "discount": {
+          "amount": "49.15",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "112.07",
+        "total": "1045.99"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-003",
+        "quantity": "6",
+        "unit_price": "525.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "378.01",
+        "total": "3528.07"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-07-004",
+        "quantity": "13",
+        "unit_price": "56.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "88.36",
+        "total": "824.68"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-07-005",
+        "quantity": "2",
+        "unit_price": "284.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "68.33",
+        "total": "637.73"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-006",
+        "quantity": "9",
+        "unit_price": "195.02",
+        "discount": {
+          "amount": "87.76",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "200.09",
+        "total": "1867.51"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-007",
+        "quantity": "2",
+        "unit_price": "54.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "13.19",
+        "total": "123.13"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-008",
+        "quantity": "11",
+        "unit_price": "196.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "259.05",
+        "total": "2417.80"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-07-009",
+        "quantity": "8",
+        "unit_price": "397.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "381.53",
+        "total": "3560.97"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-07-010",
+        "quantity": "3",
+        "unit_price": "454.54",
+        "discount": {
+          "amount": "68.18",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "155.45",
+        "total": "1450.89"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-07-011",
+        "quantity": "6",
+        "unit_price": "295.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "212.78",
+        "total": "1985.96"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-012",
+        "quantity": "12",
+        "unit_price": "572.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "824.66",
+        "total": "7696.82"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "12",
+        "taxable_base": "24493.15",
+        "amount": "2939.17"
+      }
+    ],
+    "subtotal": "24493.15",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2939.17",
+    "grand_total": "27432.32",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00048",
+      "invoice_date": "2025-09-21",
+      "due_date": "2025-11-05",
+      "purchase_order": "PO-2847"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGoldenRod Supply 48",
+      "address": {
+        "street": "291 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0048"
+    },
+    "customer": {
+      "name": "Example Campos Trading 48",
+      "address": {
+        "street": "664 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0048"
+    },
+    "billing_address": {
+      "street": "664 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "820 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-001",
+        "quantity": "8",
+        "unit_price": "255.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "245.65",
+        "total": "2292.77"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-07-002",
+        "quantity": "3",
+        "unit_price": "327.69",
+        "discount": {
+          "amount": "49.15",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "112.07",
+        "total": "1045.99"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-003",
+        "quantity": "6",
+        "unit_price": "525.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "378.01",
+        "total": "3528.07"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-07-004",
+        "quantity": "13",
+        "unit_price": "56.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "88.36",
+        "total": "824.68"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-07-005",
+        "quantity": "2",
+        "unit_price": "284.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "68.33",
+        "total": "637.73"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-006",
+        "quantity": "9",
+        "unit_price": "195.02",
+        "discount": {
+          "amount": "87.76",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "200.09",
+        "total": "1867.51"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-007",
+        "quantity": "2",
+        "unit_price": "54.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "13.19",
+        "total": "123.13"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-008",
+        "quantity": "11",
+        "unit_price": "196.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "259.05",
+        "total": "2417.80"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-07-009",
+        "quantity": "8",
+        "unit_price": "397.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "381.53",
+        "total": "3560.97"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-07-010",
+        "quantity": "3",
+        "unit_price": "454.54",
+        "discount": {
+          "amount": "68.18",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "155.45",
+        "total": "1450.89"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-07-011",
+        "quantity": "6",
+        "unit_price": "295.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "212.78",
+        "total": "1985.96"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-07-012",
+        "quantity": "12",
+        "unit_price": "572.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "824.66",
+        "total": "7696.82"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "12",
+        "taxable_base": "24493.15",
+        "amount": "2939.17"
+      }
+    ],
+    "subtotal": "24493.15",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2939.17",
+    "grand_total": "27432.32",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

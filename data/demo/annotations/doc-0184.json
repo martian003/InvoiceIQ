@@ -1,0 +1,196 @@
+{
+  "document_id": "doc-0184",
+  "document_path": "documents/doc-0184.pdf",
+  "annotation_path": "annotations/doc-0184.json",
+  "format": "scanned_pdf",
+  "category": "product_purchase",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0184",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 51011,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nDocument Supplier Bill to\nNo. IQ-00184 Synthetic Black Supply 184 Example Wilson Trading 184\nIssued 2024-03-28 523 Sample Avenue 454 Example Road\nDue 2024-05-12 Demo City Sample Town\nOrder PO-2983 United States United States\nShip to\n802 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-03-001 9 Packing rolls 264.11 0 0.00 0.00 2376.99\nSubtotal (excl. tax) 2376.99 Payment\nNet 45 / Bank transfer\nInvoice discount 0.00\nShipping 29.58\nTotal tax 0.00\nGrand total 2406.57\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00184",
+      "invoice_date": "2024-03-28",
+      "due_date": "2024-05-12",
+      "purchase_order": "PO-2983"
+    },
+    "vendor": {
+      "name": "Synthetic Black Supply 184",
+      "address": {
+        "street": "523 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Wilson Trading 184",
+      "address": {
+        "street": "454 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "454 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "802 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-001",
+        "quantity": "9",
+        "unit_price": "264.11",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2376.99"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "2376.99",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "29.58",
+    "total_tax": "0.00",
+    "grand_total": "2406.57",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00184",
+      "invoice_date": "2024-03-28",
+      "due_date": "2024-05-12",
+      "purchase_order": "PO-2983"
+    },
+    "vendor": {
+      "name": "Synthetic Black Supply 184",
+      "address": {
+        "street": "523 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Wilson Trading 184",
+      "address": {
+        "street": "454 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "454 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "802 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-001",
+        "quantity": "9",
+        "unit_price": "264.11",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2376.99"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "2376.99",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "29.58",
+    "total_tax": "0.00",
+    "grand_total": "2406.57",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

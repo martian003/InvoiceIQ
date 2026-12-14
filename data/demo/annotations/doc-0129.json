@@ -1,0 +1,314 @@
+{
+  "document_id": "doc-0129",
+  "document_path": "documents/doc-0129.pdf",
+  "annotation_path": "annotations/doc-0129.json",
+  "format": "scanned_pdf",
+  "category": "service",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0129",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 75886,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Bill to Document\nSynthetic LightGoldenRodYellow Supply 129 Example Harris Trading 129 No. IQ-00129\n942 Sample Avenue 222 Example Road Issued 2025-07-15\nDemo City Sample Town Due 2025-08-29\nIndia India Order PO-2928\nDEMO-V-0129 DEMO-C-0129\nShip to\n714 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-08-001 Data preparation 2 516.80 51.68 5 49.10 1031.02\nIQ-08-002 Equipment inspection 8 132.68 0.00 5 53.07 1114.51\nIQ-08-003 Equipment inspection 13 174.85 0.00 5 113.65 2386.70\nIQ-08-004 Support hours 6 463.50 0.00 5 139.05 2920.05\nIQ-08-005 Data preparation 5 107.60 26.90 5 25.56 536.66\nSubtotal (excl. tax) 7608.51\nInvoice discount 0.00\nShipping 0.00\nGST 5% on 7608.51 380.43\nTotal tax 380.43\nGrand total 7988.94\nPayment\nNet 45 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00129",
+      "invoice_date": "2025-07-15",
+      "due_date": "2025-08-29",
+      "purchase_order": "PO-2928"
+    },
+    "vendor": {
+      "name": "Synthetic LightGoldenRodYellow Supply 129",
+      "address": {
+        "street": "942 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0129"
+    },
+    "customer": {
+      "name": "Example Harris Trading 129",
+      "address": {
+        "street": "222 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0129"
+    },
+    "billing_address": {
+      "street": "222 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "714 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Data preparation",
+        "sku": "IQ-08-001",
+        "quantity": "2",
+        "unit_price": "516.80",
+        "discount": {
+          "amount": "51.68",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "49.10",
+        "total": "1031.02"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-08-002",
+        "quantity": "8",
+        "unit_price": "132.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "53.07",
+        "total": "1114.51"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-08-003",
+        "quantity": "13",
+        "unit_price": "174.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "113.65",
+        "total": "2386.70"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-08-004",
+        "quantity": "6",
+        "unit_price": "463.50",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "139.05",
+        "total": "2920.05"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-08-005",
+        "quantity": "5",
+        "unit_price": "107.60",
+        "discount": {
+          "amount": "26.90",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "25.56",
+        "total": "536.66"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "5",
+        "taxable_base": "7608.51",
+        "amount": "380.43"
+      }
+    ],
+    "subtotal": "7608.51",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "380.43",
+    "grand_total": "7988.94",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00129",
+      "invoice_date": "2025-07-15",
+      "due_date": "2025-08-29",
+      "purchase_order": "PO-2928"
+    },
+    "vendor": {
+      "name": "Synthetic LightGoldenRodYellow Supply 129",
+      "address": {
+        "street": "942 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0129"
+    },
+    "customer": {
+      "name": "Example Harris Trading 129",
+      "address": {
+        "street": "222 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0129"
+    },
+    "billing_address": {
+      "street": "222 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "714 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Data preparation",
+        "sku": "IQ-08-001",
+        "quantity": "2",
+        "unit_price": "516.80",
+        "discount": {
+          "amount": "51.68",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "49.10",
+        "total": "1031.02"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-08-002",
+        "quantity": "8",
+        "unit_price": "132.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "53.07",
+        "total": "1114.51"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-08-003",
+        "quantity": "13",
+        "unit_price": "174.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "113.65",
+        "total": "2386.70"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-08-004",
+        "quantity": "6",
+        "unit_price": "463.50",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "139.05",
+        "total": "2920.05"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-08-005",
+        "quantity": "5",
+        "unit_price": "107.60",
+        "discount": {
+          "amount": "26.90",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "25.56",
+        "total": "536.66"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "5",
+        "taxable_base": "7608.51",
+        "amount": "380.43"
+      }
+    ],
+    "subtotal": "7608.51",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "380.43",
+    "grand_total": "7988.94",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

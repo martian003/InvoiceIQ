@@ -1,0 +1,496 @@
+{
+  "document_id": "doc-0164",
+  "document_path": "documents/doc-0164.pdf",
+  "annotation_path": "annotations/doc-0164.json",
+  "format": "scanned_pdf",
+  "category": "international_commercial",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0164",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 104428,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nSupplier Document Bill to\nSynthetic HoneyDew Supply 164 No. IQ-00164 Example Fleming Trading 164\n266 Sample Avenue Issued 2025-05-13 585 Example Road\nDemo City Due 2025-06-12 Sample Town\nUnited Kingdom Order PO-2963 United Kingdom\nDEMO-V-0164 DEMO-C-0164\nShip to\n889 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n13 IQ-03-001 Packing rolls 246.49 0.00 320.44 10 3524.81\n14 IQ-03-002 Packing rolls 265.03 185.52 352.49 10 3877.39\n8 IQ-03-003 Cable tray 120.39 0.00 96.31 10 1059.43\n3 IQ-03-004 Desk organizer 379.91 0.00 113.97 10 1253.70\n14 IQ-03-005 Packing rolls 67.95 0.00 95.13 10 1046.43\n13 IQ-03-006 Cable tray 157.03 102.07 193.93 10 2133.25\n7 IQ-03-007 Label cartridges 563.69 0.00 394.58 10 4340.41\n4 IQ-03-008 Desk organizer 98.08 0.00 39.23 10 431.55\n8 IQ-03-009 Archive box 530.50 0.00 424.40 10 4668.40\n3 IQ-03-010 Label cartridges 278.74 41.81 79.44 10 873.85\n3 IQ-03-011 Cable tray 559.15 0.00 167.75 10 1845.20\n9 IQ-03-012 Packing rolls 474.72 0.00 427.25 10 4699.73\nSubtotal (excl. tax) 27049.23\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 27049.23 2704.92\nTotal tax 2704.92\nGrand total 29754.15\nPayment\nNet 30 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00164",
+      "invoice_date": "2025-05-13",
+      "due_date": "2025-06-12",
+      "purchase_order": "PO-2963"
+    },
+    "vendor": {
+      "name": "Synthetic HoneyDew Supply 164",
+      "address": {
+        "street": "266 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0164"
+    },
+    "customer": {
+      "name": "Example Fleming Trading 164",
+      "address": {
+        "street": "585 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0164"
+    },
+    "billing_address": {
+      "street": "585 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "889 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-001",
+        "quantity": "13",
+        "unit_price": "246.49",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "320.44",
+        "total": "3524.81"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-002",
+        "quantity": "14",
+        "unit_price": "265.03",
+        "discount": {
+          "amount": "185.52",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "352.49",
+        "total": "3877.39"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-003",
+        "quantity": "8",
+        "unit_price": "120.39",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "96.31",
+        "total": "1059.43"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-004",
+        "quantity": "3",
+        "unit_price": "379.91",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "113.97",
+        "total": "1253.70"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-005",
+        "quantity": "14",
+        "unit_price": "67.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "95.13",
+        "total": "1046.43"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-006",
+        "quantity": "13",
+        "unit_price": "157.03",
+        "discount": {
+          "amount": "102.07",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "193.93",
+        "total": "2133.25"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-007",
+        "quantity": "7",
+        "unit_price": "563.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "394.58",
+        "total": "4340.41"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-008",
+        "quantity": "4",
+        "unit_price": "98.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "39.23",
+        "total": "431.55"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-009",
+        "quantity": "8",
+        "unit_price": "530.50",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "424.40",
+        "total": "4668.40"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-010",
+        "quantity": "3",
+        "unit_price": "278.74",
+        "discount": {
+          "amount": "41.81",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "79.44",
+        "total": "873.85"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-011",
+        "quantity": "3",
+        "unit_price": "559.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "167.75",
+        "total": "1845.20"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-012",
+        "quantity": "9",
+        "unit_price": "474.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "427.25",
+        "total": "4699.73"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "27049.23",
+        "amount": "2704.92"
+      }
+    ],
+    "subtotal": "27049.23",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2704.92",
+    "grand_total": "29754.15",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00164",
+      "invoice_date": "2025-05-13",
+      "due_date": "2025-06-12",
+      "purchase_order": "PO-2963"
+    },
+    "vendor": {
+      "name": "Synthetic HoneyDew Supply 164",
+      "address": {
+        "street": "266 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0164"
+    },
+    "customer": {
+      "name": "Example Fleming Trading 164",
+      "address": {
+        "street": "585 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0164"
+    },
+    "billing_address": {
+      "street": "585 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "889 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-001",
+        "quantity": "13",
+        "unit_price": "246.49",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "320.44",
+        "total": "3524.81"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-002",
+        "quantity": "14",
+        "unit_price": "265.03",
+        "discount": {
+          "amount": "185.52",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "352.49",
+        "total": "3877.39"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-003",
+        "quantity": "8",
+        "unit_price": "120.39",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "96.31",
+        "total": "1059.43"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-004",
+        "quantity": "3",
+        "unit_price": "379.91",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "113.97",
+        "total": "1253.70"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-005",
+        "quantity": "14",
+        "unit_price": "67.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "95.13",
+        "total": "1046.43"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-006",
+        "quantity": "13",
+        "unit_price": "157.03",
+        "discount": {
+          "amount": "102.07",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "193.93",
+        "total": "2133.25"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-007",
+        "quantity": "7",
+        "unit_price": "563.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "394.58",
+        "total": "4340.41"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-008",
+        "quantity": "4",
+        "unit_price": "98.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "39.23",
+        "total": "431.55"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-009",
+        "quantity": "8",
+        "unit_price": "530.50",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "424.40",
+        "total": "4668.40"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-010",
+        "quantity": "3",
+        "unit_price": "278.74",
+        "discount": {
+          "amount": "41.81",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "79.44",
+        "total": "873.85"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-011",
+        "quantity": "3",
+        "unit_price": "559.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "167.75",
+        "total": "1845.20"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-012",
+        "quantity": "9",
+        "unit_price": "474.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "427.25",
+        "total": "4699.73"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "27049.23",
+        "amount": "2704.92"
+      }
+    ],
+    "subtotal": "27049.23",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2704.92",
+    "grand_total": "29754.15",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

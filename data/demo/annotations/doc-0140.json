@@ -1,0 +1,476 @@
+{
+  "document_id": "doc-0140",
+  "document_path": "documents/doc-0140.pdf",
+  "annotation_path": "annotations/doc-0140.json",
+  "format": "digital_pdf",
+  "category": "wholesale",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0140",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 4233,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nSupplier Document Bill to\nSynthetic LimeGreen Supply 140 No. IQ-00140 Example Carr Trading 140\n191 Sample Avenue Issued 2024-10-28 709 Example Road\nDemo City Due 2024-12-12 Sample Town\nIndia Order PO-2939 India\nDEMO-V-0140 DEMO-C-0140\nShip to\n86 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n83 IQ-19-001 Desk organizer 569.28 0.00 8505.04 18 55755.28\n94 IQ-19-002 Label cartridges 370.33 1740.55 5952.68 18 39023.15\n42 IQ-19-003 Packing rolls 337.33 0.00 2550.21 18 16718.07\n18 IQ-19-004 Label cartridges 252.57 0.00 818.33 18 5364.59\n65 IQ-19-005 Packing rolls 518.99 0.00 6072.18 18 39806.53\n82 IQ-19-006 Archive box 37.75 154.78 529.33 18 3470.05\n44 IQ-19-007 Cable tray 135.59 0.00 1073.87 18 7039.83\n68 IQ-19-008 Desk organizer 546.43 0.00 6688.30 18 43845.54\n93 IQ-19-009 Packing rolls 464.28 0.00 7772.05 18 50950.09\n87 IQ-19-010 Cable tray 360.72 1569.13 5366.43 18 35179.94\n37 IQ-19-011 Desk organizer 511.15 0.00 3404.26 18 22316.81\nSubtotal (excl. tax) 270744.20\nInvoice discount 0.00\nShipping 0.00\nIGST 18% on 270737.20 48732.68\nTotal tax 48732.68\nGrand total 319469.88\nPayment\nNet 45 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00140",
+      "invoice_date": "2024-10-28",
+      "due_date": "2024-12-12",
+      "purchase_order": "PO-2939"
+    },
+    "vendor": {
+      "name": "Synthetic LimeGreen Supply 140",
+      "address": {
+        "street": "191 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0140"
+    },
+    "customer": {
+      "name": "Example Carr Trading 140",
+      "address": {
+        "street": "709 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0140"
+    },
+    "billing_address": {
+      "street": "709 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "86 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-19-001",
+        "quantity": "83",
+        "unit_price": "569.28",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "8505.04",
+        "total": "55755.28"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-002",
+        "quantity": "94",
+        "unit_price": "370.33",
+        "discount": {
+          "amount": "1740.55",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "5952.68",
+        "total": "39023.15"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-003",
+        "quantity": "42",
+        "unit_price": "337.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "2550.21",
+        "total": "16718.07"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-004",
+        "quantity": "18",
+        "unit_price": "252.57",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "818.33",
+        "total": "5364.59"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-005",
+        "quantity": "65",
+        "unit_price": "518.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "6072.18",
+        "total": "39806.53"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-19-006",
+        "quantity": "82",
+        "unit_price": "37.75",
+        "discount": {
+          "amount": "154.78",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "529.33",
+        "total": "3470.05"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-007",
+        "quantity": "44",
+        "unit_price": "135.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1073.87",
+        "total": "7039.83"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-19-008",
+        "quantity": "68",
+        "unit_price": "546.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "6688.30",
+        "total": "43845.54"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-009",
+        "quantity": "93",
+        "unit_price": "464.28",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "7772.05",
+        "total": "50950.09"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-010",
+        "quantity": "87",
+        "unit_price": "360.72",
+        "discount": {
+          "amount": "1569.13",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "5366.43",
+        "total": "35179.94"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-19-011",
+        "quantity": "37",
+        "unit_price": "511.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "3404.26",
+        "total": "22316.81"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "18",
+        "taxable_base": "270737.20",
+        "amount": "48732.68"
+      }
+    ],
+    "subtotal": "270737.20",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "48732.68",
+    "grand_total": "319469.88",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00140",
+      "invoice_date": "2024-10-28",
+      "due_date": "2024-12-12",
+      "purchase_order": "PO-2939"
+    },
+    "vendor": {
+      "name": "Synthetic LimeGreen Supply 140",
+      "address": {
+        "street": "191 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0140"
+    },
+    "customer": {
+      "name": "Example Carr Trading 140",
+      "address": {
+        "street": "709 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0140"
+    },
+    "billing_address": {
+      "street": "709 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "86 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-19-001",
+        "quantity": "83",
+        "unit_price": "569.28",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "8505.04",
+        "total": "55755.28"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-002",
+        "quantity": "94",
+        "unit_price": "370.33",
+        "discount": {
+          "amount": "1740.55",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "5952.68",
+        "total": "39023.15"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-003",
+        "quantity": "42",
+        "unit_price": "337.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "2550.21",
+        "total": "16718.07"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-004",
+        "quantity": "18",
+        "unit_price": "252.57",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "818.33",
+        "total": "5364.59"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-005",
+        "quantity": "65",
+        "unit_price": "518.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "6072.18",
+        "total": "39806.53"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-19-006",
+        "quantity": "82",
+        "unit_price": "37.75",
+        "discount": {
+          "amount": "154.78",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "529.33",
+        "total": "3470.05"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-007",
+        "quantity": "44",
+        "unit_price": "135.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1073.87",
+        "total": "7039.83"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-19-008",
+        "quantity": "68",
+        "unit_price": "546.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "6688.30",
+        "total": "43845.54"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-009",
+        "quantity": "93",
+        "unit_price": "464.28",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "7772.05",
+        "total": "50950.09"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-010",
+        "quantity": "87",
+        "unit_price": "360.72",
+        "discount": {
+          "amount": "1569.13",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "5366.43",
+        "total": "35179.94"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-19-011",
+        "quantity": "37",
+        "unit_price": "511.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "3404.26",
+        "total": "22316.81"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "18",
+        "taxable_base": "270737.20",
+        "amount": "48732.68"
+      }
+    ],
+    "subtotal": "270744.20",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "48732.68",
+    "grand_total": "319469.88",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "subtotal",
+      "intended": "270737.20",
+      "displayed": "270744.20"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "subtotal",
+      "message": null
+    }
+  ]
+}

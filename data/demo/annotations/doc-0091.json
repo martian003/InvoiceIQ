@@ -1,0 +1,222 @@
+{
+  "document_id": "doc-0091",
+  "document_path": "documents/doc-0091.pdf",
+  "annotation_path": "annotations/doc-0091.json",
+  "format": "scanned_pdf",
+  "category": "indian_gst",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0091",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 61159,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Bill to Document\nSynthetic HotPink Supply 91 Example Ryan Trading 91 No. IQ-00091\n880 Sample Avenue 74 Example Road Issued 2025-04-14\nDemo City Sample Town Due 2025-05-14\nIndia India Order PO-2890\nDEMO-V-0091 DEMO-C-0091\nShip to\n824 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nArchive box 14 IQ-10-001 509.83 0.00 18 1284.77 8422.39\nPayment Subtotal (excl. tax) 7137.62\nNet 30 / Card\nInvoice discount 285.50\nShipping 22.89\nCGST 9% on 7137.62 642.39\nSGST 9% on 7137.62 642.38\nTotal tax 1284.77\nGrand total 8159.78\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00091",
+      "invoice_date": "2025-04-14",
+      "due_date": "2025-05-14",
+      "purchase_order": "PO-2890"
+    },
+    "vendor": {
+      "name": "Synthetic HotPink Supply 91",
+      "address": {
+        "street": "880 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0091"
+    },
+    "customer": {
+      "name": "Example Ryan Trading 91",
+      "address": {
+        "street": "74 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0091"
+    },
+    "billing_address": {
+      "street": "74 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "824 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-001",
+        "quantity": "14",
+        "unit_price": "509.83",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1284.77",
+        "total": "8422.39"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "7137.62",
+        "amount": "642.39"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "7137.62",
+        "amount": "642.38"
+      }
+    ],
+    "subtotal": "7137.62",
+    "discount": {
+      "amount": "285.50",
+      "rate": null
+    },
+    "shipping": "22.89",
+    "total_tax": "1284.77",
+    "grand_total": "8159.78",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00091",
+      "invoice_date": "2025-04-14",
+      "due_date": "2025-05-14",
+      "purchase_order": "PO-2890"
+    },
+    "vendor": {
+      "name": "Synthetic HotPink Supply 91",
+      "address": {
+        "street": "880 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0091"
+    },
+    "customer": {
+      "name": "Example Ryan Trading 91",
+      "address": {
+        "street": "74 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0091"
+    },
+    "billing_address": {
+      "street": "74 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "824 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-001",
+        "quantity": "14",
+        "unit_price": "509.83",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1284.77",
+        "total": "8422.39"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "7137.62",
+        "amount": "642.39"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "7137.62",
+        "amount": "642.38"
+      }
+    ],
+    "subtotal": "7137.62",
+    "discount": {
+      "amount": "285.50",
+      "rate": null
+    },
+    "shipping": "22.89",
+    "total_tax": "1284.77",
+    "grand_total": "8159.78",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

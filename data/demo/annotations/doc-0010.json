@@ -1,0 +1,248 @@
+{
+  "document_id": "doc-0010",
+  "document_path": "documents/doc-0010.pdf",
+  "annotation_path": "annotations/doc-0010.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0010",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2771,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nBill to Supplier Document\nExample Lawrence Trading 10 Synthetic RosyBrown Supply 10 No. IQ-00010\n676 Example Road 998 Sample Avenue Issued 2024-06-29\nSample Town Demo City Due 2024-08-28\nIndia India Order PO-2809\nDEMO-C-0010 DEMO-V-0010\nShip to\n286 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nLabel cartridges IQ-09-001 7 239.86 12 201.48 0.00 1880.50\nLabel cartridges IQ-09-002 12 102.76 12 147.97 0.00 1381.09\nSubtotal (excl. tax) 2912.14 Payment\nNet 60 / Direct debit\nInvoice discount 0.00\nShipping 26.22\nCGST 6% on 2912.14 174.73\nSGST 6% on 2912.14 174.72\nTotal tax 349.45\nGrand total 3287.81\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00010",
+      "invoice_date": "2024-06-29",
+      "due_date": "2024-08-28",
+      "purchase_order": "PO-2809"
+    },
+    "vendor": {
+      "name": "Synthetic RosyBrown Supply 10",
+      "address": {
+        "street": "998 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0010"
+    },
+    "customer": {
+      "name": "Example Lawrence Trading 10",
+      "address": {
+        "street": "676 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0010"
+    },
+    "billing_address": {
+      "street": "676 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "286 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-001",
+        "quantity": "7",
+        "unit_price": "239.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "201.48",
+        "total": "1880.50"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-002",
+        "quantity": "12",
+        "unit_price": "102.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "147.97",
+        "total": "1381.09"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "2912.14",
+        "amount": "174.73"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "2912.14",
+        "amount": "174.72"
+      }
+    ],
+    "subtotal": "2912.14",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "26.22",
+    "total_tax": "349.45",
+    "grand_total": "3287.81",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00010",
+      "invoice_date": "2024-06-29",
+      "due_date": "2024-08-28",
+      "purchase_order": "PO-2809"
+    },
+    "vendor": {
+      "name": "Synthetic RosyBrown Supply 10",
+      "address": {
+        "street": "998 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0010"
+    },
+    "customer": {
+      "name": "Example Lawrence Trading 10",
+      "address": {
+        "street": "676 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0010"
+    },
+    "billing_address": {
+      "street": "676 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "286 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-001",
+        "quantity": "7",
+        "unit_price": "239.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "201.48",
+        "total": "1880.50"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-002",
+        "quantity": "12",
+        "unit_price": "102.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "147.97",
+        "total": "1381.09"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "2912.14",
+        "amount": "174.73"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "2912.14",
+        "amount": "174.72"
+      }
+    ],
+    "subtotal": "2912.14",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "26.22",
+    "total_tax": "349.45",
+    "grand_total": "3287.81",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

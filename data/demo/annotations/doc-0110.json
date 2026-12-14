@@ -1,0 +1,346 @@
+{
+  "document_id": "doc-0110",
+  "document_path": "documents/doc-0110.pdf",
+  "annotation_path": "annotations/doc-0110.json",
+  "format": "digital_pdf",
+  "category": "international_commercial",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0110",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3113,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nDocument Supplier Bill to\nNo. IQ-00110 Synthetic PaleGoldenRod Supply 110 Example Barrera Trading 110\nIssued 2025-01-08 392 Sample Avenue 731 Example Road\nDue 2025-01-08 Demo City Sample Town\nOrder PO-2909 Ireland Ireland\nDEMO-V-0110 DEMO-C-0110\nShip to\n974 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-09-001 Desk organizer 404.97 15 5 0.00 303.73 6378.28\nIQ-09-002 Packing rolls 88.01 13 5 0.00 57.21 1201.34\nIQ-09-003 Packing rolls 118.80 12 5 0.00 71.28 1496.88\nIQ-09-004 Desk organizer 16.86 1 5 0.84 0.80 16.82\nIQ-09-005 Desk organizer 464.32 10 5 0.00 232.16 4875.36\nIQ-09-006 Cable tray 75.19 13 5 0.00 48.87 1026.34\nSubtotal (excl. tax) 14280.97 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nVAT 5% on 14280.97 714.05\nTotal tax 714.05\nGrand total 15002.02\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00110",
+      "invoice_date": "2025-01-08",
+      "due_date": "2025-01-08",
+      "purchase_order": "PO-2909"
+    },
+    "vendor": {
+      "name": "Synthetic PaleGoldenRod Supply 110",
+      "address": {
+        "street": "392 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0110"
+    },
+    "customer": {
+      "name": "Example Barrera Trading 110",
+      "address": {
+        "street": "731 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0110"
+    },
+    "billing_address": {
+      "street": "731 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "974 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-001",
+        "quantity": "15",
+        "unit_price": "404.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "303.73",
+        "total": "6378.28"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-09-002",
+        "quantity": "13",
+        "unit_price": "88.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "57.21",
+        "total": "1201.34"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-09-003",
+        "quantity": "12",
+        "unit_price": "118.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "71.28",
+        "total": "1496.88"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-004",
+        "quantity": "1",
+        "unit_price": "16.86",
+        "discount": {
+          "amount": "0.84",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "0.80",
+        "total": "16.82"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-005",
+        "quantity": "10",
+        "unit_price": "464.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "232.16",
+        "total": "4875.36"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-006",
+        "quantity": "13",
+        "unit_price": "75.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "48.87",
+        "total": "1026.34"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "14280.97",
+        "amount": "714.05"
+      }
+    ],
+    "subtotal": "14280.97",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "714.05",
+    "grand_total": "14995.02",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00110",
+      "invoice_date": "2025-01-08",
+      "due_date": "2025-01-08",
+      "purchase_order": "PO-2909"
+    },
+    "vendor": {
+      "name": "Synthetic PaleGoldenRod Supply 110",
+      "address": {
+        "street": "392 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0110"
+    },
+    "customer": {
+      "name": "Example Barrera Trading 110",
+      "address": {
+        "street": "731 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0110"
+    },
+    "billing_address": {
+      "street": "731 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "974 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-001",
+        "quantity": "15",
+        "unit_price": "404.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "303.73",
+        "total": "6378.28"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-09-002",
+        "quantity": "13",
+        "unit_price": "88.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "57.21",
+        "total": "1201.34"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-09-003",
+        "quantity": "12",
+        "unit_price": "118.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "71.28",
+        "total": "1496.88"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-004",
+        "quantity": "1",
+        "unit_price": "16.86",
+        "discount": {
+          "amount": "0.84",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "0.80",
+        "total": "16.82"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-005",
+        "quantity": "10",
+        "unit_price": "464.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "232.16",
+        "total": "4875.36"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-006",
+        "quantity": "13",
+        "unit_price": "75.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "48.87",
+        "total": "1026.34"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "14280.97",
+        "amount": "714.05"
+      }
+    ],
+    "subtotal": "14280.97",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "714.05",
+    "grand_total": "15002.02",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "grand_total",
+      "intended": "14995.02",
+      "displayed": "15002.02"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "grand_total",
+      "message": null
+    }
+  ]
+}

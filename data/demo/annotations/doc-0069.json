@@ -1,0 +1,389 @@
+{
+  "document_id": "doc-0069",
+  "document_path": "documents/doc-0069.jpg",
+  "annotation_path": "annotations/doc-0069.json",
+  "format": "jpeg",
+  "category": "retail_receipt",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0069",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 77428,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nBill to Document\nExample Hickman Trading 69 No. IQ-00069\n562 Example Road Issued 2025-02-15\nSample Town Due 2025-02-15\nIndia Order PO-2868\nDEMO-C-0069\nShip to\n232 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nPacking rolls IQ-08-001 6 104.16 31.25 5 28.27 593.71\nArchive box IQ-08-002 4 576.07 0.00 5 109.73 2304.28\nLabel cartridges IQ-08-003 1 532.99 0.00 5 25.38 532.99\nArchive box IQ-08-004 10 504.54 0.00 5 240.26 5045.40\nArchive box IQ-08-005 4 137.55 27.51 5 24.89 522.69\nArchive box IQ-08-006 2 391.74 0.00 5 37.31 783.48\nArchive box IQ-08-007 8 394.26 0.00 5 150.19 3154.08\nArchive box IQ-08-008 4 487.82 0.00 5 92.92 1951.28\nSubtotal (excl. tax) 14178.96\nInvoice discount 0.00\nShipping 0.00\nGST 5% on 14178.96 708.95\nTotal tax 708.95\nGrand total 14887.91\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00069",
+      "invoice_date": "2025-02-15",
+      "due_date": "2025-02-15",
+      "purchase_order": "PO-2868"
+    },
+    "vendor": {
+      "name": "Synthetic DarkOliveGreen Supply 69",
+      "address": {
+        "street": "249 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0069"
+    },
+    "customer": {
+      "name": "Example Hickman Trading 69",
+      "address": {
+        "street": "562 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0069"
+    },
+    "billing_address": {
+      "street": "562 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "232 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-001",
+        "quantity": "6",
+        "unit_price": "104.16",
+        "discount": {
+          "amount": "31.25",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "28.27",
+        "total": "593.71"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-002",
+        "quantity": "4",
+        "unit_price": "576.07",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "109.73",
+        "total": "2304.28"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-003",
+        "quantity": "1",
+        "unit_price": "532.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "25.38",
+        "total": "532.99"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-004",
+        "quantity": "10",
+        "unit_price": "504.54",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "240.26",
+        "total": "5045.40"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-005",
+        "quantity": "4",
+        "unit_price": "137.55",
+        "discount": {
+          "amount": "27.51",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "24.89",
+        "total": "522.69"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-006",
+        "quantity": "2",
+        "unit_price": "391.74",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "37.31",
+        "total": "783.48"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-007",
+        "quantity": "8",
+        "unit_price": "394.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "150.19",
+        "total": "3154.08"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-008",
+        "quantity": "4",
+        "unit_price": "487.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "92.92",
+        "total": "1951.28"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "5",
+        "taxable_base": "14178.96",
+        "amount": "708.95"
+      }
+    ],
+    "subtotal": "14178.96",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "708.95",
+    "grand_total": "14887.91",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00069",
+      "invoice_date": "2025-02-15",
+      "due_date": "2025-02-15",
+      "purchase_order": "PO-2868"
+    },
+    "vendor": null,
+    "customer": {
+      "name": "Example Hickman Trading 69",
+      "address": {
+        "street": "562 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0069"
+    },
+    "billing_address": {
+      "street": "562 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "232 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-001",
+        "quantity": "6",
+        "unit_price": "104.16",
+        "discount": {
+          "amount": "31.25",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "28.27",
+        "total": "593.71"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-002",
+        "quantity": "4",
+        "unit_price": "576.07",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "109.73",
+        "total": "2304.28"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-003",
+        "quantity": "1",
+        "unit_price": "532.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "25.38",
+        "total": "532.99"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-004",
+        "quantity": "10",
+        "unit_price": "504.54",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "240.26",
+        "total": "5045.40"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-005",
+        "quantity": "4",
+        "unit_price": "137.55",
+        "discount": {
+          "amount": "27.51",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "24.89",
+        "total": "522.69"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-006",
+        "quantity": "2",
+        "unit_price": "391.74",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "37.31",
+        "total": "783.48"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-007",
+        "quantity": "8",
+        "unit_price": "394.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "150.19",
+        "total": "3154.08"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-008",
+        "quantity": "4",
+        "unit_price": "487.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "92.92",
+        "total": "1951.28"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "5",
+        "taxable_base": "14178.96",
+        "amount": "708.95"
+      }
+    ],
+    "subtotal": "14178.96",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "708.95",
+    "grand_total": "14887.91",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "vendor"
+  ],
+  "corruptions": [],
+  "image_degradations": [
+    {
+      "name": "rotation",
+      "value": 90
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "vendor",
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "document_id": "doc-0142",
+  "document_path": "documents/doc-0142.pdf",
+  "annotation_path": "annotations/doc-0142.json",
+  "format": "digital_pdf",
+  "category": "tax_exempt",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0142",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2610,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nDocument Supplier Bill to\nNo. IQ-00142 Synthetic Lime Supply 142 Example Huynh Trading 142\nIssued 2024-02-10 960 Sample Avenue 340 Example Road\nDue 2024-02-25 Demo City Sample Town\nOrder PO-2941 Ireland Ireland\nShip to\n621 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-01-001 Desk organizer 308.11 6 0 0.00 0.00 1848.66\nSubtotal (excl. tax) 1848.66 Payment\nNet 15 / Direct debit\nInvoice discount 0.00\nShipping 3.08\nTotal tax 0.00\nGrand total 1851.74\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00142",
+      "invoice_date": "2024-02-10",
+      "due_date": "2024-02-25",
+      "purchase_order": "PO-2941"
+    },
+    "vendor": {
+      "name": "Synthetic Lime Supply 142",
+      "address": {
+        "street": "960 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Huynh Trading 142",
+      "address": {
+        "street": "340 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "340 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "621 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-01-001",
+        "quantity": "6",
+        "unit_price": "308.11",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1848.66"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "1848.66",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "3.08",
+    "total_tax": "0.00",
+    "grand_total": "1851.74",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00142",
+      "invoice_date": "2024-02-10",
+      "due_date": "2024-02-25",
+      "purchase_order": "PO-2941"
+    },
+    "vendor": {
+      "name": "Synthetic Lime Supply 142",
+      "address": {
+        "street": "960 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Huynh Trading 142",
+      "address": {
+        "street": "340 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "340 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "621 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-01-001",
+        "quantity": "6",
+        "unit_price": "308.11",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1848.66"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "1848.66",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "3.08",
+    "total_tax": "0.00",
+    "grand_total": "1851.74",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

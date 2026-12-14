@@ -1,0 +1,314 @@
+{
+  "document_id": "doc-0195",
+  "document_path": "documents/doc-0195.jpg",
+  "annotation_path": "annotations/doc-0195.json",
+  "format": "jpeg",
+  "category": "service",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0003",
+    "source_id": "doc-0003",
+    "relationship": "exact"
+  },
+  "size_bytes": 81768,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Bill to Document\nSynthetic DarkSlateGray Supply 03 Example Doyle Trading 03 No. IQ-00003\n318 Sample Avenue 425 Example Road Issued 2025-09-22\nDemo City Sample Town Due 2025-11-21\nIreland Ireland Order PO-2802\nDEMO-V-0003 DEMO-C-0003\nShip to\n571 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nCatalog updates 11 IQ-02-001 270.14 0.00 20 594.31 3565.85\nCatalog updates 7 IQ-02-002 459.42 0.00 20 643.19 3859.13\nEquipment inspection 9 IQ-02-003 85.91 38.66 20 146.91 881.44\nSupport hours 7 IQ-02-004 438.26 0.00 20 613.56 3681.38\nEquipment inspection 11 IQ-02-005 492.79 0.00 20 1084.14 6504.83\nPayment Subtotal (excl. tax) 15410.52\nNet 60 / Bank transfer\nInvoice discount 0.00\nShipping 0.00\nVAT 20% on 15410.52 3082.11\nTotal tax 3082.11\nGrand total 18492.63\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00003",
+      "invoice_date": "2025-09-22",
+      "due_date": "2025-11-21",
+      "purchase_order": "PO-2802"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSlateGray Supply 03",
+      "address": {
+        "street": "318 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0003"
+    },
+    "customer": {
+      "name": "Example Doyle Trading 03",
+      "address": {
+        "street": "425 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0003"
+    },
+    "billing_address": {
+      "street": "425 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "571 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-02-001",
+        "quantity": "11",
+        "unit_price": "270.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "594.31",
+        "total": "3565.85"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-02-002",
+        "quantity": "7",
+        "unit_price": "459.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "643.19",
+        "total": "3859.13"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-02-003",
+        "quantity": "9",
+        "unit_price": "85.91",
+        "discount": {
+          "amount": "38.66",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "146.91",
+        "total": "881.44"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-02-004",
+        "quantity": "7",
+        "unit_price": "438.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "613.56",
+        "total": "3681.38"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-02-005",
+        "quantity": "11",
+        "unit_price": "492.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1084.14",
+        "total": "6504.83"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "15410.52",
+        "amount": "3082.11"
+      }
+    ],
+    "subtotal": "15410.52",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3082.11",
+    "grand_total": "18492.63",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00003",
+      "invoice_date": "2025-09-22",
+      "due_date": "2025-11-21",
+      "purchase_order": "PO-2802"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSlateGray Supply 03",
+      "address": {
+        "street": "318 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0003"
+    },
+    "customer": {
+      "name": "Example Doyle Trading 03",
+      "address": {
+        "street": "425 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0003"
+    },
+    "billing_address": {
+      "street": "425 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "571 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-02-001",
+        "quantity": "11",
+        "unit_price": "270.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "594.31",
+        "total": "3565.85"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-02-002",
+        "quantity": "7",
+        "unit_price": "459.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "643.19",
+        "total": "3859.13"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-02-003",
+        "quantity": "9",
+        "unit_price": "85.91",
+        "discount": {
+          "amount": "38.66",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "146.91",
+        "total": "881.44"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-02-004",
+        "quantity": "7",
+        "unit_price": "438.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "613.56",
+        "total": "3681.38"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-02-005",
+        "quantity": "11",
+        "unit_price": "492.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1084.14",
+        "total": "6504.83"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "15410.52",
+        "amount": "3082.11"
+      }
+    ],
+    "subtotal": "15410.52",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3082.11",
+    "grand_total": "18492.63",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "exact_duplicate",
+      "outcome": "warning",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "document_id": "doc-0097",
+  "document_path": "documents/doc-0097.pdf",
+  "annotation_path": "annotations/doc-0097.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0097",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 64271,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nSupplier Bill to Document\nSynthetic CadetBlue Supply 97 Example Nunez Trading 97 No. IQ-00097\n878 Sample Avenue 877 Example Road Issued 2024-10-18\nDemo City Sample Town Due 2024-10-18\nIndia India Order PO-2896\nShip to\n684 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-16-001 Archive box 4 184.01 36.80 0 0.00 699.24\nIQ-16-002 Cable tray 4 365.17 0.00 0 0.00 1460.68\nIQ-16-003 Cable tray 10 475.13 0.00 0 0.00 4751.30\nSubtotal (excl. tax) 6911.22\nInvoice discount 276.45\nShipping 36.87\nTotal tax 0.00\nGrand total 6671.64\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00097",
+      "invoice_date": "2024-10-18",
+      "due_date": "2024-10-18",
+      "purchase_order": "PO-2896"
+    },
+    "vendor": {
+      "name": "Synthetic CadetBlue Supply 97",
+      "address": {
+        "street": "878 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Nunez Trading 97",
+      "address": {
+        "street": "877 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "877 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "684 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-001",
+        "quantity": "4",
+        "unit_price": "184.01",
+        "discount": {
+          "amount": "36.80",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "699.24"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-002",
+        "quantity": "4",
+        "unit_price": "365.17",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1460.68"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-003",
+        "quantity": "10",
+        "unit_price": "475.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4751.30"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "6911.22",
+    "discount": {
+      "amount": "276.45",
+      "rate": null
+    },
+    "shipping": "36.87",
+    "total_tax": "0.00",
+    "grand_total": "6671.64",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00097",
+      "invoice_date": "2024-10-18",
+      "due_date": "2024-10-18",
+      "purchase_order": "PO-2896"
+    },
+    "vendor": {
+      "name": "Synthetic CadetBlue Supply 97",
+      "address": {
+        "street": "878 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Nunez Trading 97",
+      "address": {
+        "street": "877 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "877 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "684 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-001",
+        "quantity": "4",
+        "unit_price": "184.01",
+        "discount": {
+          "amount": "36.80",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "699.24"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-002",
+        "quantity": "4",
+        "unit_price": "365.17",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1460.68"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-003",
+        "quantity": "10",
+        "unit_price": "475.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4751.30"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "6911.22",
+    "discount": {
+      "amount": "276.45",
+      "rate": null
+    },
+    "shipping": "36.87",
+    "total_tax": "0.00",
+    "grand_total": "6671.64",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

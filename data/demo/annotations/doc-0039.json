@@ -1,0 +1,470 @@
+{
+  "document_id": "doc-0039",
+  "document_path": "documents/doc-0039.pdf",
+  "annotation_path": "annotations/doc-0039.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0039",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3993,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nBill to Document Supplier\nExample Gentry Trading 39 No. IQ-00039 Synthetic HotPink Supply 39\n202 Example Road Issued 2025-04-05 677 Sample Avenue\nSample Town Due 2025-06-04 Demo City\nIreland Order PO-2838 Ireland\nDEMO-C-0039 DEMO-V-0039\nShip to\n339 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nCatalog updates 10 214.31 IQ-18-001 0.00 428.62 20 2571.72\nData preparation 3 290.70 IQ-18-002 0.00 174.42 20 1046.52\nCatalog updates 8 292.30 IQ-18-003 116.92 444.30 20 2665.78\nData preparation 13 182.51 IQ-18-004 0.00 474.53 20 2847.16\nData preparation 6 334.98 IQ-18-005 0.00 401.98 20 2411.86\nSupport hours 5 305.10 IQ-18-006 0.00 305.10 20 1830.60\nCatalog updates 1 39.78 IQ-18-007 1.99 7.56 20 45.35\nData preparation 14 190.63 IQ-18-008 0.00 533.76 20 3202.58\nData preparation 11 568.89 IQ-18-009 0.00 1251.56 20 7509.35\nSupport hours 10 391.83 IQ-18-010 0.00 783.66 20 4701.96\nData preparation 8 382.82 IQ-18-011 153.13 581.89 20 3491.32\nSubtotal (excl. tax) 26936.82\nInvoice discount 0.00\nShipping 0.00\nVAT 20% on 26936.82 5387.38\nTotal tax 5387.38\nGrand total 32324.20\nPayment\nNet 60 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00039",
+      "invoice_date": "2025-04-05",
+      "due_date": "2025-06-04",
+      "purchase_order": "PO-2838"
+    },
+    "vendor": {
+      "name": "Synthetic HotPink Supply 39",
+      "address": {
+        "street": "677 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0039"
+    },
+    "customer": {
+      "name": "Example Gentry Trading 39",
+      "address": {
+        "street": "202 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0039"
+    },
+    "billing_address": {
+      "street": "202 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "339 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-18-001",
+        "quantity": "10",
+        "unit_price": "214.31",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "428.62",
+        "total": "2571.72"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-002",
+        "quantity": "3",
+        "unit_price": "290.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "174.42",
+        "total": "1046.52"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-18-003",
+        "quantity": "8",
+        "unit_price": "292.30",
+        "discount": {
+          "amount": "116.92",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "444.30",
+        "total": "2665.78"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-004",
+        "quantity": "13",
+        "unit_price": "182.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "474.53",
+        "total": "2847.16"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-005",
+        "quantity": "6",
+        "unit_price": "334.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "401.98",
+        "total": "2411.86"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-18-006",
+        "quantity": "5",
+        "unit_price": "305.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "305.10",
+        "total": "1830.60"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-18-007",
+        "quantity": "1",
+        "unit_price": "39.78",
+        "discount": {
+          "amount": "1.99",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "7.56",
+        "total": "45.35"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-008",
+        "quantity": "14",
+        "unit_price": "190.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "533.76",
+        "total": "3202.58"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-009",
+        "quantity": "11",
+        "unit_price": "568.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1251.56",
+        "total": "7509.35"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-18-010",
+        "quantity": "10",
+        "unit_price": "391.83",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "783.66",
+        "total": "4701.96"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-011",
+        "quantity": "8",
+        "unit_price": "382.82",
+        "discount": {
+          "amount": "153.13",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "581.89",
+        "total": "3491.32"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "26936.82",
+        "amount": "5387.38"
+      }
+    ],
+    "subtotal": "26936.82",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "5387.38",
+    "grand_total": "32324.20",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00039",
+      "invoice_date": "2025-04-05",
+      "due_date": "2025-06-04",
+      "purchase_order": "PO-2838"
+    },
+    "vendor": {
+      "name": "Synthetic HotPink Supply 39",
+      "address": {
+        "street": "677 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0039"
+    },
+    "customer": {
+      "name": "Example Gentry Trading 39",
+      "address": {
+        "street": "202 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0039"
+    },
+    "billing_address": {
+      "street": "202 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "339 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-18-001",
+        "quantity": "10",
+        "unit_price": "214.31",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "428.62",
+        "total": "2571.72"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-002",
+        "quantity": "3",
+        "unit_price": "290.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "174.42",
+        "total": "1046.52"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-18-003",
+        "quantity": "8",
+        "unit_price": "292.30",
+        "discount": {
+          "amount": "116.92",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "444.30",
+        "total": "2665.78"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-004",
+        "quantity": "13",
+        "unit_price": "182.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "474.53",
+        "total": "2847.16"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-005",
+        "quantity": "6",
+        "unit_price": "334.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "401.98",
+        "total": "2411.86"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-18-006",
+        "quantity": "5",
+        "unit_price": "305.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "305.10",
+        "total": "1830.60"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-18-007",
+        "quantity": "1",
+        "unit_price": "39.78",
+        "discount": {
+          "amount": "1.99",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "7.56",
+        "total": "45.35"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-008",
+        "quantity": "14",
+        "unit_price": "190.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "533.76",
+        "total": "3202.58"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-009",
+        "quantity": "11",
+        "unit_price": "568.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1251.56",
+        "total": "7509.35"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-18-010",
+        "quantity": "10",
+        "unit_price": "391.83",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "783.66",
+        "total": "4701.96"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-18-011",
+        "quantity": "8",
+        "unit_price": "382.82",
+        "discount": {
+          "amount": "153.13",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "581.89",
+        "total": "3491.32"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "26936.82",
+        "amount": "5387.38"
+      }
+    ],
+    "subtotal": "26936.82",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "5387.38",
+    "grand_total": "32324.20",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

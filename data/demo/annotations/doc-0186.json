@@ -1,0 +1,262 @@
+{
+  "document_id": "doc-0186",
+  "document_path": "documents/doc-0186.pdf",
+  "annotation_path": "annotations/doc-0186.json",
+  "format": "digital_pdf",
+  "category": "retail_receipt",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0186",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2836,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nBill to Supplier Document\nExample Johnson Trading 186 Synthetic LightGray Supply 186 No. IQ-00186\n785 Example Road 169 Sample Avenue Issued 2024-07-23\nSample Town Demo City Due 2024-07-23\nIndia India Order PO-2985\nDEMO-C-0186 DEMO-V-0186\nShip to\n755 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nLabel cartridges IQ-05-001 6 406.34 12 261.22 0.00 2438.04\nLabel cartridges IQ-05-002 10 98.06 12 105.06 0.00 980.60\nDesk organizer IQ-05-003 1 538.69 12 57.72 0.00 538.69\nSubtotal (excl. tax) 3533.33 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nGST 12% on 3533.33 424.00\nTotal tax 424.00\nGrand total 3957.33\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00186",
+      "invoice_date": "2024-07-23",
+      "due_date": "2024-07-23",
+      "purchase_order": "PO-2985"
+    },
+    "vendor": {
+      "name": "Synthetic LightGray Supply 186",
+      "address": {
+        "street": "169 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0186"
+    },
+    "customer": {
+      "name": "Example Johnson Trading 186",
+      "address": {
+        "street": "785 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0186"
+    },
+    "billing_address": {
+      "street": "785 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "755 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-001",
+        "quantity": "6",
+        "unit_price": "406.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "261.22",
+        "total": "2438.04"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-002",
+        "quantity": "10",
+        "unit_price": "98.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "105.06",
+        "total": "980.60"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-003",
+        "quantity": "1",
+        "unit_price": "538.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "57.72",
+        "total": "538.69"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "12",
+        "taxable_base": "3533.33",
+        "amount": "424.00"
+      }
+    ],
+    "subtotal": "3533.33",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "424.00",
+    "grand_total": "3957.33",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00186",
+      "invoice_date": "2024-07-23",
+      "due_date": "2024-07-23",
+      "purchase_order": "PO-2985"
+    },
+    "vendor": {
+      "name": "Synthetic LightGray Supply 186",
+      "address": {
+        "street": "169 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0186"
+    },
+    "customer": {
+      "name": "Example Johnson Trading 186",
+      "address": {
+        "street": "785 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0186"
+    },
+    "billing_address": {
+      "street": "785 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "755 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-001",
+        "quantity": "6",
+        "unit_price": "406.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "261.22",
+        "total": "2438.04"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-002",
+        "quantity": "10",
+        "unit_price": "98.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "105.06",
+        "total": "980.60"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-003",
+        "quantity": "1",
+        "unit_price": "538.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "57.72",
+        "total": "538.69"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "12",
+        "taxable_base": "3533.33",
+        "amount": "424.00"
+      }
+    ],
+    "subtotal": "3533.33",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "424.00",
+    "grand_total": "3957.33",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

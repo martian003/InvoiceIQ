@@ -1,0 +1,482 @@
+{
+  "document_id": "doc-0061",
+  "document_path": "documents/doc-0061.pdf",
+  "annotation_path": "annotations/doc-0061.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0061",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 86568,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nSupplier Bill to Document\nSynthetic Fuchsia Supply 61 Example Romero Trading 61 No. IQ-00061\n581 Sample Avenue 315 Example Road Issued 2024-09-09\nDemo City Sample Town Due 2024-10-09\nUnited Kingdom United Kingdom Order PO-2860\nShip to\n240 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nArchive box IQ-00-001 2 127.53 12.75 0 0.00 242.31\nLabel cartridges IQ-00-002 8 208.08 0.00 0 0.00 1664.64\nDesk organizer IQ-00-003 3 273.13 0.00 0 0.00 819.39\nCable tray IQ-00-004 7 331.37 0.00 0 0.00 2319.59\nArchive box IQ-00-005 15 311.57 233.68 0 0.00 4439.87\nCable tray IQ-00-006 12 92.99 0.00 0 0.00 1115.88\nPacking rolls IQ-00-007 4 370.08 0.00 0 0.00 1480.32\nCable tray IQ-00-008 11 316.00 0.00 0 0.00 3476.00\nDesk organizer IQ-00-009 7 208.12 72.84 0 0.00 1384.00\nPacking rolls IQ-00-010 8 351.89 0.00 0 0.00 2815.12\nPacking rolls IQ-00-011 9 234.68 0.00 0 0.00 2112.12\nDesk organizer IQ-00-012 10 319.81 0.00 0 0.00 3198.10\nSubtotal (excl. tax) 25067.34\nInvoice discount 1002.69\nShipping 39.56\nTotal tax 0.00\nGrand total 24104.21\nPayment\nNet 30 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00061",
+      "invoice_date": "2024-09-09",
+      "due_date": "2024-10-09",
+      "purchase_order": "PO-2860"
+    },
+    "vendor": {
+      "name": "Synthetic Fuchsia Supply 61",
+      "address": {
+        "street": "581 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Romero Trading 61",
+      "address": {
+        "street": "315 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "315 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "240 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-001",
+        "quantity": "2",
+        "unit_price": "127.53",
+        "discount": {
+          "amount": "12.75",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "242.31"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-002",
+        "quantity": "8",
+        "unit_price": "208.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1664.64"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-003",
+        "quantity": "3",
+        "unit_price": "273.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "819.39"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-004",
+        "quantity": "7",
+        "unit_price": "331.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2319.59"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-005",
+        "quantity": "15",
+        "unit_price": "311.57",
+        "discount": {
+          "amount": "233.68",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4439.87"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-006",
+        "quantity": "12",
+        "unit_price": "92.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1115.88"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-007",
+        "quantity": "4",
+        "unit_price": "370.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1480.32"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-008",
+        "quantity": "11",
+        "unit_price": "316.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3476.00"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-009",
+        "quantity": "7",
+        "unit_price": "208.12",
+        "discount": {
+          "amount": "72.84",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1384.00"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-010",
+        "quantity": "8",
+        "unit_price": "351.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2815.12"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-011",
+        "quantity": "9",
+        "unit_price": "234.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2112.12"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-012",
+        "quantity": "10",
+        "unit_price": "319.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3198.10"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "25067.34",
+    "discount": {
+      "amount": "1002.69",
+      "rate": null
+    },
+    "shipping": "39.56",
+    "total_tax": "0.00",
+    "grand_total": "24104.21",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00061",
+      "invoice_date": "2024-09-09",
+      "due_date": "2024-10-09",
+      "purchase_order": "PO-2860"
+    },
+    "vendor": {
+      "name": "Synthetic Fuchsia Supply 61",
+      "address": {
+        "street": "581 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Romero Trading 61",
+      "address": {
+        "street": "315 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "315 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "240 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-001",
+        "quantity": "2",
+        "unit_price": "127.53",
+        "discount": {
+          "amount": "12.75",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "242.31"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-002",
+        "quantity": "8",
+        "unit_price": "208.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1664.64"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-003",
+        "quantity": "3",
+        "unit_price": "273.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "819.39"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-004",
+        "quantity": "7",
+        "unit_price": "331.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2319.59"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-005",
+        "quantity": "15",
+        "unit_price": "311.57",
+        "discount": {
+          "amount": "233.68",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4439.87"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-006",
+        "quantity": "12",
+        "unit_price": "92.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1115.88"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-007",
+        "quantity": "4",
+        "unit_price": "370.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1480.32"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-008",
+        "quantity": "11",
+        "unit_price": "316.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3476.00"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-009",
+        "quantity": "7",
+        "unit_price": "208.12",
+        "discount": {
+          "amount": "72.84",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1384.00"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-010",
+        "quantity": "8",
+        "unit_price": "351.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2815.12"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-011",
+        "quantity": "9",
+        "unit_price": "234.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2112.12"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-012",
+        "quantity": "10",
+        "unit_price": "319.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3198.10"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "25067.34",
+    "discount": {
+      "amount": "1002.69",
+      "rate": null
+    },
+    "shipping": "39.56",
+    "total_tax": "0.00",
+    "grand_total": "24104.21",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "document_id": "doc-0029",
+  "document_path": "documents/doc-0029.png",
+  "annotation_path": "annotations/doc-0029.json",
+  "format": "png",
+  "category": "international_commercial",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0029",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 78530,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nSupplier Bill to Document\nSynthetic MidnightBlue Supply 29 Example Clark Trading 29 No. IQ-00029\n292 Sample Avenue 204 Example Road Issued 2024-03-03\nDemo City Sample Town Due 2024-04-17\nUnited Kingdom United Kingdom Order PO-2828\nDEMO-V-0029 DEMO-C-0029\nShip to\n135 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-inclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nCable tray IQ-08-001 11 243.23 133.78 10 231.07 2541.75\nPacking rolls IQ-08-002 15 425.09 0.00 10 579.67 6376.35\nSubtotal (excl. tax) 8107.36\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 8107.36 810.74\nTotal tax 810.74\nGrand total 8918.10\nPayment\nNet 45 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00029",
+      "invoice_date": "2024-03-03",
+      "due_date": "2024-04-17",
+      "purchase_order": "PO-2828"
+    },
+    "vendor": {
+      "name": "Synthetic MidnightBlue Supply 29",
+      "address": {
+        "street": "292 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0029"
+    },
+    "customer": {
+      "name": "Example Clark Trading 29",
+      "address": {
+        "street": "204 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0029"
+    },
+    "billing_address": {
+      "street": "204 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "135 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-001",
+        "quantity": "11",
+        "unit_price": "243.23",
+        "discount": {
+          "amount": "133.78",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "231.07",
+        "total": "2541.75"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-002",
+        "quantity": "15",
+        "unit_price": "425.09",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "579.67",
+        "total": "6376.35"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "8107.36",
+        "amount": "810.74"
+      }
+    ],
+    "subtotal": "8107.36",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "810.74",
+    "grand_total": "8918.10",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00029",
+      "invoice_date": "2024-03-03",
+      "due_date": "2024-04-17",
+      "purchase_order": "PO-2828"
+    },
+    "vendor": {
+      "name": "Synthetic MidnightBlue Supply 29",
+      "address": {
+        "street": "292 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0029"
+    },
+    "customer": {
+      "name": "Example Clark Trading 29",
+      "address": {
+        "street": "204 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0029"
+    },
+    "billing_address": {
+      "street": "204 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "135 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-001",
+        "quantity": "11",
+        "unit_price": "243.23",
+        "discount": {
+          "amount": "133.78",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "231.07",
+        "total": "2541.75"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-002",
+        "quantity": "15",
+        "unit_price": "425.09",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "579.67",
+        "total": "6376.35"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "8107.36",
+        "amount": "810.74"
+      }
+    ],
+    "subtotal": "8107.36",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "810.74",
+    "grand_total": "8918.10",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

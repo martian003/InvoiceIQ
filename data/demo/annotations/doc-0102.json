@@ -1,0 +1,430 @@
+{
+  "document_id": "doc-0102",
+  "document_path": "documents/doc-0102.pdf",
+  "annotation_path": "annotations/doc-0102.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0102",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3313,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nDocument Supplier Bill to\nNo. IQ-00102 Synthetic DarkSlateGray Supply 102 Example Henderson Trading 102\nIssued 2024-05-25 105 Sample Avenue 54 Example Road\nDue 2024-06-24 Demo City Sample Town\nOrder PO-2901 United States United States\nShip to\n953 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-01-001 Catalog updates 306.53 4 0 0.00 0.00 1226.12\nIQ-01-002 Equipment inspection 325.82 10 0 0.00 0.00 3258.20\nIQ-01-003 Equipment inspection 360.69 12 0 0.00 0.00 4328.28\nIQ-01-004 Support hours 6.67 3 0 1.00 0.00 19.01\nIQ-01-005 Catalog updates 155.19 1 0 0.00 0.00 155.19\nIQ-01-006 Data preparation 552.72 11 0 0.00 0.00 6079.92\nIQ-01-007 Support hours 3.45 6 0 0.00 0.00 20.70\nIQ-01-008 Catalog updates 486.20 14 0 340.34 0.00 6466.46\nIQ-01-009 Equipment inspection 136.97 2 0 0.00 0.00 273.94\nIQ-01-010 Data preparation 324.95 7 0 0.00 0.00 2274.65\nSubtotal (excl. tax) 24102.47 Payment\nNet 30 / Bank transfer\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 24102.47\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00102",
+      "invoice_date": "2024-05-25",
+      "due_date": "2024-06-24",
+      "purchase_order": "PO-2901"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSlateGray Supply 102",
+      "address": {
+        "street": "105 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Henderson Trading 102",
+      "address": {
+        "street": "54 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "54 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "953 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-01-001",
+        "quantity": "4",
+        "unit_price": "306.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1226.12"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-01-002",
+        "quantity": "10",
+        "unit_price": "325.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3258.20"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-01-003",
+        "quantity": "12",
+        "unit_price": "360.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4328.28"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-01-004",
+        "quantity": "3",
+        "unit_price": "6.67",
+        "discount": {
+          "amount": "1.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "19.01"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-01-005",
+        "quantity": "1",
+        "unit_price": "155.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "155.19"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-01-006",
+        "quantity": "11",
+        "unit_price": "552.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6079.92"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-01-007",
+        "quantity": "6",
+        "unit_price": "3.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "20.70"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-01-008",
+        "quantity": "14",
+        "unit_price": "486.20",
+        "discount": {
+          "amount": "340.34",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6466.46"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-01-009",
+        "quantity": "2",
+        "unit_price": "136.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "273.94"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-01-010",
+        "quantity": "7",
+        "unit_price": "324.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2274.65"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "24102.47",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "24102.47",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00102",
+      "invoice_date": "2024-05-25",
+      "due_date": "2024-06-24",
+      "purchase_order": "PO-2901"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSlateGray Supply 102",
+      "address": {
+        "street": "105 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Henderson Trading 102",
+      "address": {
+        "street": "54 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "54 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "953 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-01-001",
+        "quantity": "4",
+        "unit_price": "306.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1226.12"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-01-002",
+        "quantity": "10",
+        "unit_price": "325.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3258.20"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-01-003",
+        "quantity": "12",
+        "unit_price": "360.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4328.28"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-01-004",
+        "quantity": "3",
+        "unit_price": "6.67",
+        "discount": {
+          "amount": "1.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "19.01"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-01-005",
+        "quantity": "1",
+        "unit_price": "155.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "155.19"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-01-006",
+        "quantity": "11",
+        "unit_price": "552.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6079.92"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-01-007",
+        "quantity": "6",
+        "unit_price": "3.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "20.70"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-01-008",
+        "quantity": "14",
+        "unit_price": "486.20",
+        "discount": {
+          "amount": "340.34",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6466.46"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-01-009",
+        "quantity": "2",
+        "unit_price": "136.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "273.94"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-01-010",
+        "quantity": "7",
+        "unit_price": "324.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2274.65"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "24102.47",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "24102.47",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

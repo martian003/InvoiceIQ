@@ -1,0 +1,470 @@
+{
+  "document_id": "doc-0030",
+  "document_path": "documents/doc-0030.pdf",
+  "annotation_path": "annotations/doc-0030.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0030",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3465,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nDocument Supplier Bill to\nNo. IQ-00030 Synthetic LightGreen Supply 30 Example Miles Trading 30\nIssued 2024-05-14 376 Sample Avenue 818 Example Road\nDue 2024-05-14 Demo City Sample Town\nOrder PO-2829 India India\nDEMO-V-0030 DEMO-C-0030\nShip to\n817 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-09-001 Data preparation 423.04 4 5 0.00 84.61 1776.77\nIQ-09-002 Catalog updates 518.13 1 5 0.00 25.91 544.04\nIQ-09-003 Equipment inspection 85.02 4 5 0.00 17.00 357.08\nIQ-09-004 Equipment inspection 546.32 2 5 54.63 51.90 1089.91\nIQ-09-005 Equipment inspection 144.02 10 5 0.00 72.01 1512.21\nIQ-09-006 Equipment inspection 509.99 6 5 0.00 153.00 3212.94\nIQ-09-007 Data preparation 393.08 13 5 0.00 255.50 5365.54\nIQ-09-008 Equipment inspection 565.06 5 5 141.27 134.20 2818.23\nIQ-09-009 Catalog updates 356.53 3 5 0.00 53.48 1123.07\nIQ-09-010 Data preparation 116.85 13 5 0.00 75.95 1595.00\nIQ-09-011 Data preparation 570.33 11 5 0.00 313.68 6587.31\nSubtotal (excl. tax) 24744.86 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nGST 5% on 24744.86 1237.24\nTotal tax 1237.24\nGrand total 25982.10\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00030",
+      "invoice_date": "2024-05-14",
+      "due_date": "2024-05-14",
+      "purchase_order": "PO-2829"
+    },
+    "vendor": {
+      "name": "Synthetic LightGreen Supply 30",
+      "address": {
+        "street": "376 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0030"
+    },
+    "customer": {
+      "name": "Example Miles Trading 30",
+      "address": {
+        "street": "818 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0030"
+    },
+    "billing_address": {
+      "street": "818 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "817 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Data preparation",
+        "sku": "IQ-09-001",
+        "quantity": "4",
+        "unit_price": "423.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "84.61",
+        "total": "1776.77"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-09-002",
+        "quantity": "1",
+        "unit_price": "518.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "25.91",
+        "total": "544.04"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-003",
+        "quantity": "4",
+        "unit_price": "85.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "17.00",
+        "total": "357.08"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-004",
+        "quantity": "2",
+        "unit_price": "546.32",
+        "discount": {
+          "amount": "54.63",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "51.90",
+        "total": "1089.91"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-005",
+        "quantity": "10",
+        "unit_price": "144.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "72.01",
+        "total": "1512.21"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-006",
+        "quantity": "6",
+        "unit_price": "509.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "153.00",
+        "total": "3212.94"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-09-007",
+        "quantity": "13",
+        "unit_price": "393.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "255.50",
+        "total": "5365.54"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-008",
+        "quantity": "5",
+        "unit_price": "565.06",
+        "discount": {
+          "amount": "141.27",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "134.20",
+        "total": "2818.23"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-09-009",
+        "quantity": "3",
+        "unit_price": "356.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "53.48",
+        "total": "1123.07"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-09-010",
+        "quantity": "13",
+        "unit_price": "116.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "75.95",
+        "total": "1595.00"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-09-011",
+        "quantity": "11",
+        "unit_price": "570.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "313.68",
+        "total": "6587.31"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "5",
+        "taxable_base": "24744.86",
+        "amount": "1237.24"
+      }
+    ],
+    "subtotal": "24744.86",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1237.24",
+    "grand_total": "25982.10",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00030",
+      "invoice_date": "2024-05-14",
+      "due_date": "2024-05-14",
+      "purchase_order": "PO-2829"
+    },
+    "vendor": {
+      "name": "Synthetic LightGreen Supply 30",
+      "address": {
+        "street": "376 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0030"
+    },
+    "customer": {
+      "name": "Example Miles Trading 30",
+      "address": {
+        "street": "818 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0030"
+    },
+    "billing_address": {
+      "street": "818 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "817 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Data preparation",
+        "sku": "IQ-09-001",
+        "quantity": "4",
+        "unit_price": "423.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "84.61",
+        "total": "1776.77"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-09-002",
+        "quantity": "1",
+        "unit_price": "518.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "25.91",
+        "total": "544.04"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-003",
+        "quantity": "4",
+        "unit_price": "85.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "17.00",
+        "total": "357.08"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-004",
+        "quantity": "2",
+        "unit_price": "546.32",
+        "discount": {
+          "amount": "54.63",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "51.90",
+        "total": "1089.91"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-005",
+        "quantity": "10",
+        "unit_price": "144.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "72.01",
+        "total": "1512.21"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-006",
+        "quantity": "6",
+        "unit_price": "509.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "153.00",
+        "total": "3212.94"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-09-007",
+        "quantity": "13",
+        "unit_price": "393.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "255.50",
+        "total": "5365.54"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-09-008",
+        "quantity": "5",
+        "unit_price": "565.06",
+        "discount": {
+          "amount": "141.27",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "134.20",
+        "total": "2818.23"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-09-009",
+        "quantity": "3",
+        "unit_price": "356.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "53.48",
+        "total": "1123.07"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-09-010",
+        "quantity": "13",
+        "unit_price": "116.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "75.95",
+        "total": "1595.00"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-09-011",
+        "quantity": "11",
+        "unit_price": "570.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "313.68",
+        "total": "6587.31"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "5",
+        "taxable_base": "24744.86",
+        "amount": "1237.24"
+      }
+    ],
+    "subtotal": "24744.86",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1237.24",
+    "grand_total": "25982.10",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

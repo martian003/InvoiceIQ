@@ -1,0 +1,222 @@
+{
+  "document_id": "doc-0084",
+  "document_path": "documents/doc-0084.pdf",
+  "annotation_path": "annotations/doc-0084.json",
+  "format": "scanned_pdf",
+  "category": "service",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0084",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 60758,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Document Bill to\nSynthetic MediumSlateBlue Supply 84 No. IQ-00084 Example Smith Trading 84\n33 Sample Avenue Issued 2024-02-15 879 Example Road\nDemo City Due 2024-02-15 Sample Town\nUnited States Order PO-2883 United States\nShip to\n361 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n8 IQ-03-001 Support hours 475.66 0.00 0.00 0 3805.28\n6 IQ-03-002 Catalog updates 46.52 13.96 0.00 0 265.16\nSubtotal (excl. tax) 4070.44\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 4070.44\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00084",
+      "invoice_date": "2024-02-15",
+      "due_date": "2024-02-15",
+      "purchase_order": "PO-2883"
+    },
+    "vendor": {
+      "name": "Synthetic MediumSlateBlue Supply 84",
+      "address": {
+        "street": "33 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Smith Trading 84",
+      "address": {
+        "street": "879 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "879 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "361 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Support hours",
+        "sku": "IQ-03-001",
+        "quantity": "8",
+        "unit_price": "475.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3805.28"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-03-002",
+        "quantity": "6",
+        "unit_price": "46.52",
+        "discount": {
+          "amount": "13.96",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "265.16"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "4070.44",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "4070.44",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00084",
+      "invoice_date": "2024-02-15",
+      "due_date": "2024-02-15",
+      "purchase_order": "PO-2883"
+    },
+    "vendor": {
+      "name": "Synthetic MediumSlateBlue Supply 84",
+      "address": {
+        "street": "33 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Smith Trading 84",
+      "address": {
+        "street": "879 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "879 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "361 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Support hours",
+        "sku": "IQ-03-001",
+        "quantity": "8",
+        "unit_price": "475.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3805.28"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-03-002",
+        "quantity": "6",
+        "unit_price": "46.52",
+        "discount": {
+          "amount": "13.96",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "265.16"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "4070.44",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "4070.44",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

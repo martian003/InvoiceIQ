@@ -1,0 +1,300 @@
+{
+  "document_id": "doc-0056",
+  "document_path": "documents/doc-0056.pdf",
+  "annotation_path": "annotations/doc-0056.json",
+  "format": "digital_pdf",
+  "category": "international_commercial",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0056",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2911,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nDocument Supplier Bill to\nNo. IQ-00056 Synthetic WhiteSmoke Supply 56 Example Potter Trading 56\nIssued 2024-02-16 62 Sample Avenue 593 Example Road\nDue 2024-04-01 Demo City Sample Town\nOrder PO-2855 United States United States\nShip to\n585 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-15-001 8 Label cartridges 394.08 0 0.00 0.00 3152.64\nIQ-15-002 5 Archive box 354.22 0 0.00 88.56 1682.54\nIQ-15-003 14 Label cartridges 72.94 0 0.00 0.00 1021.16\nIQ-15-004 3 Packing rolls 175.82 0 0.00 0.00 527.46\nIQ-15-005 13 Packing rolls 266.77 0 0.00 0.00 3468.01\nSubtotal (excl. tax) 9851.81 Payment\nNet 45 / Bank transfer\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 9851.81\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00056",
+      "invoice_date": "2024-02-16",
+      "due_date": "2024-04-01",
+      "purchase_order": "PO-2855"
+    },
+    "vendor": {
+      "name": "Synthetic WhiteSmoke Supply 56",
+      "address": {
+        "street": "62 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Potter Trading 56",
+      "address": {
+        "street": "593 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "593 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "585 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-001",
+        "quantity": "8",
+        "unit_price": "394.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3152.64"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-002",
+        "quantity": "5",
+        "unit_price": "354.22",
+        "discount": {
+          "amount": "88.56",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1682.54"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-003",
+        "quantity": "14",
+        "unit_price": "72.94",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1021.16"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-004",
+        "quantity": "3",
+        "unit_price": "175.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "527.46"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-005",
+        "quantity": "13",
+        "unit_price": "266.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3468.01"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "9851.81",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "9851.81",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00056",
+      "invoice_date": "2024-02-16",
+      "due_date": "2024-04-01",
+      "purchase_order": "PO-2855"
+    },
+    "vendor": {
+      "name": "Synthetic WhiteSmoke Supply 56",
+      "address": {
+        "street": "62 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Potter Trading 56",
+      "address": {
+        "street": "593 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "593 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "585 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-001",
+        "quantity": "8",
+        "unit_price": "394.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3152.64"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-002",
+        "quantity": "5",
+        "unit_price": "354.22",
+        "discount": {
+          "amount": "88.56",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1682.54"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-003",
+        "quantity": "14",
+        "unit_price": "72.94",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1021.16"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-004",
+        "quantity": "3",
+        "unit_price": "175.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "527.46"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-005",
+        "quantity": "13",
+        "unit_price": "266.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3468.01"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "9851.81",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "9851.81",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

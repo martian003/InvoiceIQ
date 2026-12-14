@@ -1,0 +1,481 @@
+{
+  "document_id": "doc-0149",
+  "document_path": "documents/doc-0149.pdf",
+  "annotation_path": "annotations/doc-0149.json",
+  "format": "scanned_pdf",
+  "category": "wholesale",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0149",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 86466,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nSupplier Bill to Document\nSynthetic LightGray Supply 149 Example Wagner Trading 149 No. IQ-00149\n523 Sample Avenue 532 Example Road Issued 2024-05-17\nDemo City Sample Town Due 2024-07-01\nIreland Ireland Order PO-2948\nDEMO-V-0149 DEMO-C-0149\nShip to\n102 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nPacking rolls IQ-08-001 89 56.22 250.18 5 237.67 4991.07\nDesk organizer IQ-08-002 29 355.48 0.00 5 515.45 10824.37\nArchive box IQ-08-003 45 483.23 0.00 5 1087.27 22832.62\nCable tray IQ-08-004 21 14.70 0.00 5 15.44 324.14\nCable tray IQ-08-005 92 22.94 105.52 5 100.25 2105.21\nCable tray IQ-08-006 86 268.00 0.00 5 1152.40 24200.40\nCable tray IQ-08-007 39 26.52 0.00 5 51.71 1085.99\nCable tray IQ-08-008 45 358.66 0.00 5 806.99 16946.69\nDesk organizer IQ-08-009 72 431.04 1551.74 5 1474.16 30957.30\nDesk organizer IQ-08-010 58 259.72 0.00 5 753.19 15816.95\nPacking rolls IQ-08-011 87 483.02 0.00 5 2101.14 44123.88\nSubtotal (excl. tax) 165919.95\nInvoice discount 0.00\nShipping 0.00\nVAT 5% on 165912.95 8295.67\nTotal tax 8295.67\nGrand total 174208.62\nPayment\nNet 45 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00149",
+      "invoice_date": "2024-05-17",
+      "due_date": "2024-07-01",
+      "purchase_order": "PO-2948"
+    },
+    "vendor": {
+      "name": "Synthetic LightGray Supply 149",
+      "address": {
+        "street": "523 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0149"
+    },
+    "customer": {
+      "name": "Example Wagner Trading 149",
+      "address": {
+        "street": "532 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0149"
+    },
+    "billing_address": {
+      "street": "532 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "102 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-001",
+        "quantity": "89",
+        "unit_price": "56.22",
+        "discount": {
+          "amount": "250.18",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "237.67",
+        "total": "4991.07"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-002",
+        "quantity": "29",
+        "unit_price": "355.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "515.45",
+        "total": "10824.37"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-003",
+        "quantity": "45",
+        "unit_price": "483.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "1087.27",
+        "total": "22832.62"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-004",
+        "quantity": "21",
+        "unit_price": "14.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "15.44",
+        "total": "324.14"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-005",
+        "quantity": "92",
+        "unit_price": "22.94",
+        "discount": {
+          "amount": "105.52",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "100.25",
+        "total": "2105.21"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-006",
+        "quantity": "86",
+        "unit_price": "268.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "1152.40",
+        "total": "24200.40"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-007",
+        "quantity": "39",
+        "unit_price": "26.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "51.71",
+        "total": "1085.99"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-008",
+        "quantity": "45",
+        "unit_price": "358.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "806.99",
+        "total": "16946.69"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-009",
+        "quantity": "72",
+        "unit_price": "431.04",
+        "discount": {
+          "amount": "1551.74",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "1474.16",
+        "total": "30957.30"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-010",
+        "quantity": "58",
+        "unit_price": "259.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "753.19",
+        "total": "15816.95"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-011",
+        "quantity": "87",
+        "unit_price": "483.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "2101.14",
+        "total": "44123.88"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "165912.95",
+        "amount": "8295.67"
+      }
+    ],
+    "subtotal": "165912.95",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "8295.67",
+    "grand_total": "174208.62",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00149",
+      "invoice_date": "2024-05-17",
+      "due_date": "2024-07-01",
+      "purchase_order": "PO-2948"
+    },
+    "vendor": {
+      "name": "Synthetic LightGray Supply 149",
+      "address": {
+        "street": "523 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0149"
+    },
+    "customer": {
+      "name": "Example Wagner Trading 149",
+      "address": {
+        "street": "532 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0149"
+    },
+    "billing_address": {
+      "street": "532 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "102 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-001",
+        "quantity": "89",
+        "unit_price": "56.22",
+        "discount": {
+          "amount": "250.18",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "237.67",
+        "total": "4991.07"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-002",
+        "quantity": "29",
+        "unit_price": "355.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "515.45",
+        "total": "10824.37"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-08-003",
+        "quantity": "45",
+        "unit_price": "483.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "1087.27",
+        "total": "22832.62"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-004",
+        "quantity": "21",
+        "unit_price": "14.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "15.44",
+        "total": "324.14"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-005",
+        "quantity": "92",
+        "unit_price": "22.94",
+        "discount": {
+          "amount": "105.52",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "100.25",
+        "total": "2105.21"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-006",
+        "quantity": "86",
+        "unit_price": "268.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "1152.40",
+        "total": "24200.40"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-007",
+        "quantity": "39",
+        "unit_price": "26.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "51.71",
+        "total": "1085.99"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-008",
+        "quantity": "45",
+        "unit_price": "358.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "806.99",
+        "total": "16946.69"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-009",
+        "quantity": "72",
+        "unit_price": "431.04",
+        "discount": {
+          "amount": "1551.74",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "1474.16",
+        "total": "30957.30"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-010",
+        "quantity": "58",
+        "unit_price": "259.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "753.19",
+        "total": "15816.95"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-08-011",
+        "quantity": "87",
+        "unit_price": "483.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "2101.14",
+        "total": "44123.88"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "165912.95",
+        "amount": "8295.67"
+      }
+    ],
+    "subtotal": "165919.95",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "8295.67",
+    "grand_total": "174208.62",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "subtotal",
+      "intended": "165912.95",
+      "displayed": "165919.95"
+    }
+  ],
+  "image_degradations": [
+    {
+      "name": "uneven_brightness",
+      "value": 135
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "subtotal",
+      "message": null
+    }
+  ]
+}

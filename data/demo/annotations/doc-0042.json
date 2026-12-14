@@ -1,0 +1,467 @@
+{
+  "document_id": "doc-0042",
+  "document_path": "documents/doc-0042.pdf",
+  "annotation_path": "annotations/doc-0042.json",
+  "format": "scanned_pdf",
+  "category": "retail_receipt",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0042",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 109301,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nBill to Document\nExample Thomas Trading 42 No. IQ-00042\n874 Example Road Issued 2024-06-07\nSample Town Due 2024-06-07\nIreland Order PO-2841\nDEMO-C-0042\nShip to\n817 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nPacking rolls IQ-01-001 3 231.75 20 115.87 0.00 695.25\nLabel cartridges IQ-01-002 11 460.25 20 843.79 0.00 5062.75\nArchive box IQ-01-003 3 392.46 20 196.23 0.00 1177.38\nLabel cartridges IQ-01-004 5 368.79 20 291.96 92.20 1751.75\nPacking rolls IQ-01-005 11 521.32 20 955.75 0.00 5734.52\nCable tray IQ-01-006 14 86.25 20 201.25 0.00 1207.50\nLabel cartridges IQ-01-007 2 425.87 20 141.96 0.00 851.74\nArchive box IQ-01-008 9 239.62 20 341.46 107.83 2048.75\nDesk organizer IQ-01-009 6 204.91 20 204.91 0.00 1229.46\nLabel cartridges IQ-01-010 4 226.45 20 150.97 0.00 905.80\nDesk organizer IQ-01-011 4 150.96 20 100.64 0.00 603.84\nSubtotal (excl. tax) 17723.95 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nVAT 20% on 17723.95 3544.79\nTotal tax 3544.79\nGrand total 21268.74\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00042",
+      "invoice_date": "2024-06-07",
+      "due_date": "2024-06-07",
+      "purchase_order": "PO-2841"
+    },
+    "vendor": {
+      "name": "Synthetic Salmon Supply 42",
+      "address": {
+        "street": "312 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0042"
+    },
+    "customer": {
+      "name": "Example Thomas Trading 42",
+      "address": {
+        "street": "874 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0042"
+    },
+    "billing_address": {
+      "street": "874 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "817 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-01-001",
+        "quantity": "3",
+        "unit_price": "231.75",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "115.87",
+        "total": "695.25"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-002",
+        "quantity": "11",
+        "unit_price": "460.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "843.79",
+        "total": "5062.75"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-01-003",
+        "quantity": "3",
+        "unit_price": "392.46",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "196.23",
+        "total": "1177.38"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-004",
+        "quantity": "5",
+        "unit_price": "368.79",
+        "discount": {
+          "amount": "92.20",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "291.96",
+        "total": "1751.75"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-01-005",
+        "quantity": "11",
+        "unit_price": "521.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "955.75",
+        "total": "5734.52"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-01-006",
+        "quantity": "14",
+        "unit_price": "86.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "201.25",
+        "total": "1207.50"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-007",
+        "quantity": "2",
+        "unit_price": "425.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "141.96",
+        "total": "851.74"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-01-008",
+        "quantity": "9",
+        "unit_price": "239.62",
+        "discount": {
+          "amount": "107.83",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "341.46",
+        "total": "2048.75"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-01-009",
+        "quantity": "6",
+        "unit_price": "204.91",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "204.91",
+        "total": "1229.46"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-010",
+        "quantity": "4",
+        "unit_price": "226.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "150.97",
+        "total": "905.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-01-011",
+        "quantity": "4",
+        "unit_price": "150.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "100.64",
+        "total": "603.84"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "17723.95",
+        "amount": "3544.79"
+      }
+    ],
+    "subtotal": "17723.95",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3544.79",
+    "grand_total": "21268.74",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00042",
+      "invoice_date": "2024-06-07",
+      "due_date": "2024-06-07",
+      "purchase_order": "PO-2841"
+    },
+    "vendor": null,
+    "customer": {
+      "name": "Example Thomas Trading 42",
+      "address": {
+        "street": "874 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0042"
+    },
+    "billing_address": {
+      "street": "874 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "817 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-01-001",
+        "quantity": "3",
+        "unit_price": "231.75",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "115.87",
+        "total": "695.25"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-002",
+        "quantity": "11",
+        "unit_price": "460.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "843.79",
+        "total": "5062.75"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-01-003",
+        "quantity": "3",
+        "unit_price": "392.46",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "196.23",
+        "total": "1177.38"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-004",
+        "quantity": "5",
+        "unit_price": "368.79",
+        "discount": {
+          "amount": "92.20",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "291.96",
+        "total": "1751.75"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-01-005",
+        "quantity": "11",
+        "unit_price": "521.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "955.75",
+        "total": "5734.52"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-01-006",
+        "quantity": "14",
+        "unit_price": "86.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "201.25",
+        "total": "1207.50"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-007",
+        "quantity": "2",
+        "unit_price": "425.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "141.96",
+        "total": "851.74"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-01-008",
+        "quantity": "9",
+        "unit_price": "239.62",
+        "discount": {
+          "amount": "107.83",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "341.46",
+        "total": "2048.75"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-01-009",
+        "quantity": "6",
+        "unit_price": "204.91",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "204.91",
+        "total": "1229.46"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-01-010",
+        "quantity": "4",
+        "unit_price": "226.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "150.97",
+        "total": "905.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-01-011",
+        "quantity": "4",
+        "unit_price": "150.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "100.64",
+        "total": "603.84"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "17723.95",
+        "amount": "3544.79"
+      }
+    ],
+    "subtotal": "17723.95",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3544.79",
+    "grand_total": "21268.74",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "vendor"
+  ],
+  "corruptions": [],
+  "image_degradations": [
+    {
+      "name": "background_noise",
+      "value": 0.005
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "vendor",
+      "message": null
+    }
+  ]
+}

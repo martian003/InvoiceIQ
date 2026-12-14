@@ -1,0 +1,352 @@
+{
+  "document_id": "doc-0123",
+  "document_path": "documents/doc-0123.pdf",
+  "annotation_path": "annotations/doc-0123.json",
+  "format": "digital_pdf",
+  "category": "retail_receipt",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0123",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2890,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nSupplier Bill to Document\nSynthetic CornflowerBlue Supply 123 Example Leonard Trading 123 No. IQ-00123\n195 Sample Avenue 310 Example Road Issued 2025-11-04\nDemo City Sample Town Due 2025-11-04\nUnited States United States Order PO-2922\nShip to\n109 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nArchive box 7 IQ-02-001 485.32 0.00 0 0.00 3397.24\nCable tray 10 IQ-02-002 466.54 0.00 0 0.00 4665.40\nPacking rolls 14 IQ-02-003 126.96 88.87 0 0.00 1688.57\nDesk organizer 12 IQ-02-004 470.01 0.00 0 0.00 5640.12\nLabel cartridges 11 IQ-02-005 352.87 0.00 0 0.00 3881.57\nPacking rolls 15 IQ-02-006 442.81 0.00 0 0.00 6642.15\nDesk organizer 9 IQ-02-007 199.23 89.65 0 0.00 1703.42\nPayment Subtotal (excl. tax) 27618.47\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 27618.47\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00123",
+      "invoice_date": "2025-11-04",
+      "due_date": "2025-11-04",
+      "purchase_order": "PO-2922"
+    },
+    "vendor": {
+      "name": "Synthetic CornflowerBlue Supply 123",
+      "address": {
+        "street": "195 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Leonard Trading 123",
+      "address": {
+        "street": "310 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "310 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "109 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-02-001",
+        "quantity": "7",
+        "unit_price": "485.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3397.24"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-002",
+        "quantity": "10",
+        "unit_price": "466.54",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4665.40"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-003",
+        "quantity": "14",
+        "unit_price": "126.96",
+        "discount": {
+          "amount": "88.87",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1688.57"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-004",
+        "quantity": "12",
+        "unit_price": "470.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5640.12"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-005",
+        "quantity": "11",
+        "unit_price": "352.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3881.57"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-006",
+        "quantity": "15",
+        "unit_price": "442.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6642.15"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-007",
+        "quantity": "9",
+        "unit_price": "199.23",
+        "discount": {
+          "amount": "89.65",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1703.42"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "27618.47",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "27618.47",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00123",
+      "invoice_date": "2025-11-04",
+      "due_date": "2025-11-04",
+      "purchase_order": "PO-2922"
+    },
+    "vendor": {
+      "name": "Synthetic CornflowerBlue Supply 123",
+      "address": {
+        "street": "195 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Leonard Trading 123",
+      "address": {
+        "street": "310 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "310 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "109 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-02-001",
+        "quantity": "7",
+        "unit_price": "485.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3397.24"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-002",
+        "quantity": "10",
+        "unit_price": "466.54",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4665.40"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-003",
+        "quantity": "14",
+        "unit_price": "126.96",
+        "discount": {
+          "amount": "88.87",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1688.57"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-004",
+        "quantity": "12",
+        "unit_price": "470.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5640.12"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-005",
+        "quantity": "11",
+        "unit_price": "352.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3881.57"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-006",
+        "quantity": "15",
+        "unit_price": "442.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6642.15"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-007",
+        "quantity": "9",
+        "unit_price": "199.23",
+        "discount": {
+          "amount": "89.65",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1703.42"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "27618.47",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "27618.47",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

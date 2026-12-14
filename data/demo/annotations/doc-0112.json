@@ -1,0 +1,514 @@
+{
+  "document_id": "doc-0112",
+  "document_path": "documents/doc-0112.pdf",
+  "annotation_path": "annotations/doc-0112.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0112",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3505,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nDocument Supplier Bill to\nNo. IQ-00112 Synthetic Orange Supply 112 Example Baker Trading 112\nIssued 2024-12-24 815 Sample Avenue 120 Example Road\nDue 2025-01-23 Demo City Sample Town\nOrder PO-2911 India India\nDEMO-V-0112 DEMO-C-0112\nShip to\n747 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-11-001 1 Cable tray 462.56 5.0 23.13 0.00 485.69\nIQ-11-002 7 Cable tray 560.05 5.0 186.22 196.02 3910.55\nIQ-11-003 1 Cable tray 121.82 5.0 6.09 0.00 127.91\nIQ-11-004 6 Cable tray 532.55 5.0 159.77 0.00 3355.07\nIQ-11-005 4 Cable tray 421.69 5.0 84.34 0.00 1771.10\nIQ-11-006 2 Desk organizer 327.67 5.0 31.13 32.77 653.70\nIQ-11-007 6 Archive box 490.96 5.0 147.29 0.00 3093.05\nIQ-11-008 4 Packing rolls 229.78 5.0 45.96 0.00 965.08\nIQ-11-009 3 Archive box 419.43 5.0 62.91 0.00 1321.20\nIQ-11-010 14 Packing rolls 467.12 5.0 310.64 326.98 6523.34\nIQ-11-011 8 Packing rolls 9.96 5.0 3.98 0.00 83.66\nIQ-11-012 4 Archive box 166.03 5.0 33.21 0.00 697.33\nSubtotal (excl. tax) 21900.01 Payment\nNet 30 / Bank transfer\nInvoice discount 0.00\nShipping 1.05\nCGST 2.5% on 21893.01 547.37\nSGST 2.5% on 21893.01 547.30\nTotal tax 1094.67\nGrand total 22988.73\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00112",
+      "invoice_date": "2024-12-24",
+      "due_date": "2025-01-23",
+      "purchase_order": "PO-2911"
+    },
+    "vendor": {
+      "name": "Synthetic Orange Supply 112",
+      "address": {
+        "street": "815 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0112"
+    },
+    "customer": {
+      "name": "Example Baker Trading 112",
+      "address": {
+        "street": "120 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0112"
+    },
+    "billing_address": {
+      "street": "120 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "747 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-001",
+        "quantity": "1",
+        "unit_price": "462.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "23.13",
+        "total": "485.69"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-002",
+        "quantity": "7",
+        "unit_price": "560.05",
+        "discount": {
+          "amount": "196.02",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "186.22",
+        "total": "3910.55"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-003",
+        "quantity": "1",
+        "unit_price": "121.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "6.09",
+        "total": "127.91"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-004",
+        "quantity": "6",
+        "unit_price": "532.55",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "159.77",
+        "total": "3355.07"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-005",
+        "quantity": "4",
+        "unit_price": "421.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "84.34",
+        "total": "1771.10"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-006",
+        "quantity": "2",
+        "unit_price": "327.67",
+        "discount": {
+          "amount": "32.77",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "31.13",
+        "total": "653.70"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-007",
+        "quantity": "6",
+        "unit_price": "490.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "147.29",
+        "total": "3093.05"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-008",
+        "quantity": "4",
+        "unit_price": "229.78",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "45.96",
+        "total": "965.08"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-009",
+        "quantity": "3",
+        "unit_price": "419.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "62.91",
+        "total": "1321.20"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-010",
+        "quantity": "14",
+        "unit_price": "467.12",
+        "discount": {
+          "amount": "326.98",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "310.64",
+        "total": "6523.34"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-011",
+        "quantity": "8",
+        "unit_price": "9.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "3.98",
+        "total": "83.66"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-012",
+        "quantity": "4",
+        "unit_price": "166.03",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "33.21",
+        "total": "697.33"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "2.5",
+        "taxable_base": "21893.01",
+        "amount": "547.37"
+      },
+      {
+        "name": "SGST",
+        "rate": "2.5",
+        "taxable_base": "21893.01",
+        "amount": "547.30"
+      }
+    ],
+    "subtotal": "21893.01",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "1.05",
+    "total_tax": "1094.67",
+    "grand_total": "22988.73",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00112",
+      "invoice_date": "2024-12-24",
+      "due_date": "2025-01-23",
+      "purchase_order": "PO-2911"
+    },
+    "vendor": {
+      "name": "Synthetic Orange Supply 112",
+      "address": {
+        "street": "815 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0112"
+    },
+    "customer": {
+      "name": "Example Baker Trading 112",
+      "address": {
+        "street": "120 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0112"
+    },
+    "billing_address": {
+      "street": "120 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "747 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-001",
+        "quantity": "1",
+        "unit_price": "462.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "23.13",
+        "total": "485.69"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-002",
+        "quantity": "7",
+        "unit_price": "560.05",
+        "discount": {
+          "amount": "196.02",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "186.22",
+        "total": "3910.55"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-003",
+        "quantity": "1",
+        "unit_price": "121.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "6.09",
+        "total": "127.91"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-004",
+        "quantity": "6",
+        "unit_price": "532.55",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "159.77",
+        "total": "3355.07"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-005",
+        "quantity": "4",
+        "unit_price": "421.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "84.34",
+        "total": "1771.10"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-006",
+        "quantity": "2",
+        "unit_price": "327.67",
+        "discount": {
+          "amount": "32.77",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "31.13",
+        "total": "653.70"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-007",
+        "quantity": "6",
+        "unit_price": "490.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "147.29",
+        "total": "3093.05"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-008",
+        "quantity": "4",
+        "unit_price": "229.78",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "45.96",
+        "total": "965.08"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-009",
+        "quantity": "3",
+        "unit_price": "419.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "62.91",
+        "total": "1321.20"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-010",
+        "quantity": "14",
+        "unit_price": "467.12",
+        "discount": {
+          "amount": "326.98",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "310.64",
+        "total": "6523.34"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-011",
+        "quantity": "8",
+        "unit_price": "9.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "3.98",
+        "total": "83.66"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-012",
+        "quantity": "4",
+        "unit_price": "166.03",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5.0",
+        "tax_amount": "33.21",
+        "total": "697.33"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "2.5",
+        "taxable_base": "21893.01",
+        "amount": "547.37"
+      },
+      {
+        "name": "SGST",
+        "rate": "2.5",
+        "taxable_base": "21893.01",
+        "amount": "547.30"
+      }
+    ],
+    "subtotal": "21900.01",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "1.05",
+    "total_tax": "1094.67",
+    "grand_total": "22988.73",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "subtotal",
+      "intended": "21893.01",
+      "displayed": "21900.01"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "subtotal",
+      "message": null
+    }
+  ]
+}

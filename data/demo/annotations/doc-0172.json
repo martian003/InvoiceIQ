@@ -1,0 +1,306 @@
+{
+  "document_id": "doc-0172",
+  "document_path": "documents/doc-0172.pdf",
+  "annotation_path": "annotations/doc-0172.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0172",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3260,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Document Bill to\nSynthetic PaleVioletRed Supply 172 No. IQ-00172 Example Pham Trading 172\n502 Sample Avenue Issued 2024-05-05 663 Example Road\nDemo City Due 2024-06-04 Sample Town\nIndia Order PO-2971 India\nDEMO-V-0172 DEMO-C-0172\nShip to\n315 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n8 IQ-11-001 Packing rolls 257.51 0.00 370.81 18 2430.89\n15 IQ-11-002 Desk organizer 214.22 160.67 549.47 18 3602.10\n11 IQ-11-003 Archive box 479.75 0.00 949.91 18 6227.16\n12 IQ-11-004 Cable tray 362.67 0.00 783.37 18 5135.41\nSubtotal (excl. tax) 14749.00\nInvoice discount 0.00\nShipping 9.13\nCGST 9% on 14742.00 1326.80\nSGST 9% on 14742.00 1326.76\nTotal tax 2653.56\nGrand total 17404.69\nPayment\nNet 30 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00172",
+      "invoice_date": "2024-05-05",
+      "due_date": "2024-06-04",
+      "purchase_order": "PO-2971"
+    },
+    "vendor": {
+      "name": "Synthetic PaleVioletRed Supply 172",
+      "address": {
+        "street": "502 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0172"
+    },
+    "customer": {
+      "name": "Example Pham Trading 172",
+      "address": {
+        "street": "663 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0172"
+    },
+    "billing_address": {
+      "street": "663 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "315 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-001",
+        "quantity": "8",
+        "unit_price": "257.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "370.81",
+        "total": "2430.89"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-002",
+        "quantity": "15",
+        "unit_price": "214.22",
+        "discount": {
+          "amount": "160.67",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "549.47",
+        "total": "3602.10"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-003",
+        "quantity": "11",
+        "unit_price": "479.75",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "949.91",
+        "total": "6227.16"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-004",
+        "quantity": "12",
+        "unit_price": "362.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "783.37",
+        "total": "5135.41"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "14742.00",
+        "amount": "1326.80"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "14742.00",
+        "amount": "1326.76"
+      }
+    ],
+    "subtotal": "14742.00",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "9.13",
+    "total_tax": "2653.56",
+    "grand_total": "17404.69",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00172",
+      "invoice_date": "2024-05-05",
+      "due_date": "2024-06-04",
+      "purchase_order": "PO-2971"
+    },
+    "vendor": {
+      "name": "Synthetic PaleVioletRed Supply 172",
+      "address": {
+        "street": "502 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0172"
+    },
+    "customer": {
+      "name": "Example Pham Trading 172",
+      "address": {
+        "street": "663 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0172"
+    },
+    "billing_address": {
+      "street": "663 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "315 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-001",
+        "quantity": "8",
+        "unit_price": "257.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "370.81",
+        "total": "2430.89"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-002",
+        "quantity": "15",
+        "unit_price": "214.22",
+        "discount": {
+          "amount": "160.67",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "549.47",
+        "total": "3602.10"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-003",
+        "quantity": "11",
+        "unit_price": "479.75",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "949.91",
+        "total": "6227.16"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-004",
+        "quantity": "12",
+        "unit_price": "362.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "783.37",
+        "total": "5135.41"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "14742.00",
+        "amount": "1326.80"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "14742.00",
+        "amount": "1326.76"
+      }
+    ],
+    "subtotal": "14749.00",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "9.13",
+    "total_tax": "2653.56",
+    "grand_total": "17404.69",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "subtotal",
+      "intended": "14742.00",
+      "displayed": "14749.00"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "subtotal",
+      "message": null
+    }
+  ]
+}

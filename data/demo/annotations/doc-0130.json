@@ -1,0 +1,326 @@
+{
+  "document_id": "doc-0130",
+  "document_path": "documents/doc-0130.png",
+  "annotation_path": "annotations/doc-0130.json",
+  "format": "png",
+  "category": "product_purchase",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0130",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 100089,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nBill to Supplier Document\nExample Allen Trading 130 Synthetic Maroon Supply 130 No. IQ-00130\n485 Example Road 280 Sample Avenue Issued 2025-04-12\nSample Town Demo City Due 2025-05-12\nUnited States United States Order PO-2929\nShip to\n61 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nArchive box IQ-09-001 4 4.29 0 0.00 0.00 17.16\nArchive box IQ-09-002 11 60.82 0 0.00 0.00 669.02\nLabel cartridges IQ-09-003 14 378.77 0 0.00 0.00 5302.78\nCable tray IQ-09-004 3 61.53 0 0.00 9.23 175.36\nArchive box IQ-09-005 2 476.69 0 0.00 0.00 953.38\nDesk organizer IQ-09-006 15 170.20 0 0.00 0.00 2553.00\nSubtotal (excl. tax) 9670.70 Payment\nNet 30 / Bank transfer\nInvoice discount 0.00\nShipping 5.08\nTotal tax 0.00\nGrand total 9675.78\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00130",
+      "invoice_date": "2025-04-12",
+      "due_date": "2025-05-12",
+      "purchase_order": "PO-2929"
+    },
+    "vendor": {
+      "name": "Synthetic Maroon Supply 130",
+      "address": {
+        "street": "280 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Allen Trading 130",
+      "address": {
+        "street": "485 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "485 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "61 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-09-001",
+        "quantity": "4",
+        "unit_price": "4.29",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "17.16"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-09-002",
+        "quantity": "11",
+        "unit_price": "60.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "669.02"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-003",
+        "quantity": "14",
+        "unit_price": "378.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5302.78"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-004",
+        "quantity": "3",
+        "unit_price": "61.53",
+        "discount": {
+          "amount": "9.23",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "175.36"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-09-005",
+        "quantity": "2",
+        "unit_price": "476.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "953.38"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-006",
+        "quantity": "15",
+        "unit_price": "170.20",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2553.00"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "9670.70",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "5.08",
+    "total_tax": "0.00",
+    "grand_total": "9675.78",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00130",
+      "invoice_date": "2025-04-12",
+      "due_date": "2025-05-12",
+      "purchase_order": "PO-2929"
+    },
+    "vendor": {
+      "name": "Synthetic Maroon Supply 130",
+      "address": {
+        "street": "280 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Allen Trading 130",
+      "address": {
+        "street": "485 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "485 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "61 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-09-001",
+        "quantity": "4",
+        "unit_price": "4.29",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "17.16"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-09-002",
+        "quantity": "11",
+        "unit_price": "60.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "669.02"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-09-003",
+        "quantity": "14",
+        "unit_price": "378.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5302.78"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-09-004",
+        "quantity": "3",
+        "unit_price": "61.53",
+        "discount": {
+          "amount": "9.23",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "175.36"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-09-005",
+        "quantity": "2",
+        "unit_price": "476.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "953.38"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-09-006",
+        "quantity": "15",
+        "unit_price": "170.20",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2553.00"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "9670.70",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "5.08",
+    "total_tax": "0.00",
+    "grand_total": "9675.78",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

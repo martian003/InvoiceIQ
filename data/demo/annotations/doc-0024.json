@@ -1,0 +1,456 @@
+{
+  "document_id": "doc-0024",
+  "document_path": "documents/doc-0024.pdf",
+  "annotation_path": "annotations/doc-0024.json",
+  "format": "scanned_pdf",
+  "category": "retail_receipt",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0024",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 83544,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nDocument Supplier Bill to\nNo. IQ-00024 Synthetic Khaki Supply 24 Example Mejia Trading 24\nIssued 2025-03-17 260 Sample Avenue 553 Example Road\nDue 2025-03-17 Demo City Sample Town\nOrder PO-2823 United States United States\nShip to\n431 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-03-001 14 Label cartridges 352.21 0 0.00 0.00 4930.94\nIQ-03-002 6 Label cartridges 413.27 0 0.00 123.98 2355.64\nIQ-03-003 14 Archive box 357.06 0 0.00 0.00 4998.84\nIQ-03-004 10 Desk organizer 47.34 0 0.00 0.00 473.40\nIQ-03-005 11 Packing rolls 451.02 0 0.00 0.00 4961.22\nIQ-03-006 4 Archive box 491.90 0 0.00 98.38 1869.22\nIQ-03-007 7 Archive box 67.01 0 0.00 0.00 469.07\nIQ-03-008 8 Packing rolls 111.52 0 0.00 0.00 892.16\nIQ-03-009 15 Archive box 21.47 0 0.00 0.00 322.05\nIQ-03-010 6 Archive box 524.26 0 0.00 157.28 2988.28\nIQ-03-011 5 Packing rolls 237.42 0 0.00 0.00 1187.10\nSubtotal (excl. tax) 25447.92 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 25447.92\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00024",
+      "invoice_date": "2025-03-17",
+      "due_date": "2025-03-17",
+      "purchase_order": "PO-2823"
+    },
+    "vendor": {
+      "name": "Synthetic Khaki Supply 24",
+      "address": {
+        "street": "260 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Mejia Trading 24",
+      "address": {
+        "street": "553 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "553 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "431 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-001",
+        "quantity": "14",
+        "unit_price": "352.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4930.94"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-002",
+        "quantity": "6",
+        "unit_price": "413.27",
+        "discount": {
+          "amount": "123.98",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2355.64"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-003",
+        "quantity": "14",
+        "unit_price": "357.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4998.84"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-004",
+        "quantity": "10",
+        "unit_price": "47.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "473.40"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-005",
+        "quantity": "11",
+        "unit_price": "451.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4961.22"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-006",
+        "quantity": "4",
+        "unit_price": "491.90",
+        "discount": {
+          "amount": "98.38",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1869.22"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-007",
+        "quantity": "7",
+        "unit_price": "67.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "469.07"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-008",
+        "quantity": "8",
+        "unit_price": "111.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "892.16"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-009",
+        "quantity": "15",
+        "unit_price": "21.47",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "322.05"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-010",
+        "quantity": "6",
+        "unit_price": "524.26",
+        "discount": {
+          "amount": "157.28",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2988.28"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-011",
+        "quantity": "5",
+        "unit_price": "237.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1187.10"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "25447.92",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "25447.92",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00024",
+      "invoice_date": "2025-03-17",
+      "due_date": "2025-03-17",
+      "purchase_order": "PO-2823"
+    },
+    "vendor": {
+      "name": "Synthetic Khaki Supply 24",
+      "address": {
+        "street": "260 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Mejia Trading 24",
+      "address": {
+        "street": "553 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "553 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "431 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-001",
+        "quantity": "14",
+        "unit_price": "352.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4930.94"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-002",
+        "quantity": "6",
+        "unit_price": "413.27",
+        "discount": {
+          "amount": "123.98",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2355.64"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-003",
+        "quantity": "14",
+        "unit_price": "357.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4998.84"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-004",
+        "quantity": "10",
+        "unit_price": "47.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "473.40"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-005",
+        "quantity": "11",
+        "unit_price": "451.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4961.22"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-006",
+        "quantity": "4",
+        "unit_price": "491.90",
+        "discount": {
+          "amount": "98.38",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1869.22"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-007",
+        "quantity": "7",
+        "unit_price": "67.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "469.07"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-008",
+        "quantity": "8",
+        "unit_price": "111.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "892.16"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-009",
+        "quantity": "15",
+        "unit_price": "21.47",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "322.05"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-010",
+        "quantity": "6",
+        "unit_price": "524.26",
+        "discount": {
+          "amount": "157.28",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2988.28"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-011",
+        "quantity": "5",
+        "unit_price": "237.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1187.10"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "25447.92",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "25447.92",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

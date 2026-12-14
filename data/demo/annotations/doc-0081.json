@@ -1,0 +1,1588 @@
+{
+  "document_id": "doc-0081",
+  "document_path": "documents/doc-0081.pdf",
+  "annotation_path": "annotations/doc-0081.json",
+  "format": "digital_pdf",
+  "category": "multi_page",
+  "template_id": "ledger",
+  "page_count": 3,
+  "currency": "EUR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0081",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 6863,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic Navy Supply 81 Example Kim Trading 81 No. IQ-00081\n622 Sample Avenue 500 Example Road Issued 2024-03-16\nDemo City Sample Town Due 2024-04-30\nIreland Ireland Order PO-2880\nDEMO-V-0081 DEMO-C-0081\nShip to\n606 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-00-001 Desk organizer 10 344.01 172.01 3921.71\nIQ-00-002 Desk organizer 11 252.01 0.00 3326.53\nIQ-00-003 Packing rolls 3 178.73 0.00 643.43\nIQ-00-004 Desk organizer 5 325.67 0.00 1954.02\nIQ-00-005 Label cartridges 2 112.08 11.21 255.54\nIQ-00-006 Packing rolls 5 278.47 0.00 1670.82\nIQ-00-007 Archive box 8 515.42 0.00 4948.03\nIQ-00-008 Desk organizer 6 167.45 0.00 1205.64\nIQ-00-009 Label cartridges 12 412.12 247.27 5637.80\nIQ-00-010 Desk organizer 10 406.64 0.00 4879.68\nIQ-00-011 Desk organizer 8 72.60 0.00 696.96\nIQ-00-012 Label cartridges 5 6.93 0.00 41.58\nIQ-00-013 Cable tray 6 554.05 166.22 3789.70\nIQ-00-014 Packing rolls 7 529.45 0.00 4447.38\nItems continue on the next page\nInvoiceIQ / Synthetic sample 1 / 3",
+      "Invoice\nSupplier Bill to Document\nSynthetic Navy Supply 81 Example Kim Trading 81 No. IQ-00081\n622 Sample Avenue 500 Example Road Issued 2024-03-16\nDemo City Sample Town Due 2024-04-30\nIreland Ireland Order PO-2880\nDEMO-V-0081 DEMO-C-0081\nShip to\n606 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-00-015 Label cartridges 8 221.87 0.00 2129.95\nIQ-00-016 Cable tray 14 542.21 0.00 9109.13\nIQ-00-017 Packing rolls 3 199.39 29.91 681.91\nIQ-00-018 Desk organizer 10 458.16 0.00 5497.92\nIQ-00-019 Desk organizer 8 208.40 0.00 2000.64\nIQ-00-020 Packing rolls 7 211.65 0.00 1777.86\nIQ-00-021 Label cartridges 12 457.94 274.76 6264.62\nIQ-00-022 Desk organizer 10 514.97 0.00 6179.64\nIQ-00-023 Packing rolls 6 248.95 0.00 1792.44\nIQ-00-024 Label cartridges 14 517.52 0.00 8694.34\nIQ-00-025 Cable tray 6 77.13 23.14 527.57\nIQ-00-026 Cable tray 4 390.62 0.00 1874.98\nIQ-00-027 Cable tray 3 449.26 0.00 1617.34\nIQ-00-028 Label cartridges 1 479.08 0.00 574.90\nItems continue on the next page\nInvoiceIQ / Synthetic sample 2 / 3",
+      "Invoice\nSupplier Bill to Document\nSynthetic Navy Supply 81 Example Kim Trading 81 No. IQ-00081\n622 Sample Avenue 500 Example Road Issued 2024-03-16\nDemo City Sample Town Due 2024-04-30\nIreland Ireland Order PO-2880\nDEMO-V-0081 DEMO-C-0081\nShip to\n606 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-00-029 Label cartridges 12 139.89 83.93 1913.70\nIQ-00-030 Archive box 13 193.42 0.00 3017.35\nIQ-00-031 Label cartridges 14 558.10 0.00 9376.08\nIQ-00-032 Desk organizer 11 329.72 0.00 4352.30\nIQ-00-033 Desk organizer 11 200.96 110.53 2520.04\nIQ-00-034 Desk organizer 5 434.16 0.00 2604.96\nIQ-00-035 Label cartridges 12 279.80 0.00 4029.12\nSubtotal (excl. tax) 94963.00\nInvoice discount 0.00\nShipping 0.00\nGrand total 113955.61\nPayment\nNet 45 / Card\nInvoiceIQ / Synthetic sample 3 / 3"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00081",
+      "invoice_date": "2024-03-16",
+      "due_date": "2024-04-30",
+      "purchase_order": "PO-2880"
+    },
+    "vendor": {
+      "name": "Synthetic Navy Supply 81",
+      "address": {
+        "street": "622 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0081"
+    },
+    "customer": {
+      "name": "Example Kim Trading 81",
+      "address": {
+        "street": "500 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0081"
+    },
+    "billing_address": {
+      "street": "500 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "606 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-001",
+        "quantity": "10",
+        "unit_price": "344.01",
+        "discount": {
+          "amount": "172.01",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "653.62",
+        "total": "3921.71"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-002",
+        "quantity": "11",
+        "unit_price": "252.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "554.42",
+        "total": "3326.53"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-003",
+        "quantity": "3",
+        "unit_price": "178.73",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "107.24",
+        "total": "643.43"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-004",
+        "quantity": "5",
+        "unit_price": "325.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "325.67",
+        "total": "1954.02"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-005",
+        "quantity": "2",
+        "unit_price": "112.08",
+        "discount": {
+          "amount": "11.21",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "42.59",
+        "total": "255.54"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-006",
+        "quantity": "5",
+        "unit_price": "278.47",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "278.47",
+        "total": "1670.82"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-007",
+        "quantity": "8",
+        "unit_price": "515.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "824.67",
+        "total": "4948.03"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-008",
+        "quantity": "6",
+        "unit_price": "167.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "200.94",
+        "total": "1205.64"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-009",
+        "quantity": "12",
+        "unit_price": "412.12",
+        "discount": {
+          "amount": "247.27",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "939.63",
+        "total": "5637.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-010",
+        "quantity": "10",
+        "unit_price": "406.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "813.28",
+        "total": "4879.68"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-011",
+        "quantity": "8",
+        "unit_price": "72.60",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "116.16",
+        "total": "696.96"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-012",
+        "quantity": "5",
+        "unit_price": "6.93",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "6.93",
+        "total": "41.58"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-013",
+        "quantity": "6",
+        "unit_price": "554.05",
+        "discount": {
+          "amount": "166.22",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "631.62",
+        "total": "3789.70"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-014",
+        "quantity": "7",
+        "unit_price": "529.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "741.23",
+        "total": "4447.38"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-015",
+        "quantity": "8",
+        "unit_price": "221.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "354.99",
+        "total": "2129.95"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-016",
+        "quantity": "14",
+        "unit_price": "542.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1518.19",
+        "total": "9109.13"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-017",
+        "quantity": "3",
+        "unit_price": "199.39",
+        "discount": {
+          "amount": "29.91",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "113.65",
+        "total": "681.91"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-018",
+        "quantity": "10",
+        "unit_price": "458.16",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "916.32",
+        "total": "5497.92"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-019",
+        "quantity": "8",
+        "unit_price": "208.40",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "333.44",
+        "total": "2000.64"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-020",
+        "quantity": "7",
+        "unit_price": "211.65",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "296.31",
+        "total": "1777.86"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-021",
+        "quantity": "12",
+        "unit_price": "457.94",
+        "discount": {
+          "amount": "274.76",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1044.10",
+        "total": "6264.62"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-022",
+        "quantity": "10",
+        "unit_price": "514.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1029.94",
+        "total": "6179.64"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-023",
+        "quantity": "6",
+        "unit_price": "248.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "298.74",
+        "total": "1792.44"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-024",
+        "quantity": "14",
+        "unit_price": "517.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1449.06",
+        "total": "8694.34"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-025",
+        "quantity": "6",
+        "unit_price": "77.13",
+        "discount": {
+          "amount": "23.14",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "87.93",
+        "total": "527.57"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-026",
+        "quantity": "4",
+        "unit_price": "390.62",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "312.50",
+        "total": "1874.98"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-027",
+        "quantity": "3",
+        "unit_price": "449.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "269.56",
+        "total": "1617.34"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-028",
+        "quantity": "1",
+        "unit_price": "479.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "95.82",
+        "total": "574.90"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-029",
+        "quantity": "12",
+        "unit_price": "139.89",
+        "discount": {
+          "amount": "83.93",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "318.95",
+        "total": "1913.70"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-030",
+        "quantity": "13",
+        "unit_price": "193.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "502.89",
+        "total": "3017.35"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-031",
+        "quantity": "14",
+        "unit_price": "558.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1562.68",
+        "total": "9376.08"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-032",
+        "quantity": "11",
+        "unit_price": "329.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "725.38",
+        "total": "4352.30"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-033",
+        "quantity": "11",
+        "unit_price": "200.96",
+        "discount": {
+          "amount": "110.53",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "420.01",
+        "total": "2520.04"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-034",
+        "quantity": "5",
+        "unit_price": "434.16",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "434.16",
+        "total": "2604.96"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-035",
+        "quantity": "12",
+        "unit_price": "279.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "671.52",
+        "total": "4029.12"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "94963.00",
+        "amount": "18992.61"
+      }
+    ],
+    "subtotal": "94963.00",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "18992.61",
+    "grand_total": "113955.61",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00081",
+      "invoice_date": "2024-03-16",
+      "due_date": "2024-04-30",
+      "purchase_order": "PO-2880"
+    },
+    "vendor": {
+      "name": "Synthetic Navy Supply 81",
+      "address": {
+        "street": "622 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0081"
+    },
+    "customer": {
+      "name": "Example Kim Trading 81",
+      "address": {
+        "street": "500 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0081"
+    },
+    "billing_address": {
+      "street": "500 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "606 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-001",
+        "quantity": "10",
+        "unit_price": "344.01",
+        "discount": {
+          "amount": "172.01",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "3921.71"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-002",
+        "quantity": "11",
+        "unit_price": "252.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "3326.53"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-003",
+        "quantity": "3",
+        "unit_price": "178.73",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "643.43"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-004",
+        "quantity": "5",
+        "unit_price": "325.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1954.02"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-005",
+        "quantity": "2",
+        "unit_price": "112.08",
+        "discount": {
+          "amount": "11.21",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "255.54"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-006",
+        "quantity": "5",
+        "unit_price": "278.47",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1670.82"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-007",
+        "quantity": "8",
+        "unit_price": "515.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "4948.03"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-008",
+        "quantity": "6",
+        "unit_price": "167.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1205.64"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-009",
+        "quantity": "12",
+        "unit_price": "412.12",
+        "discount": {
+          "amount": "247.27",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "5637.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-010",
+        "quantity": "10",
+        "unit_price": "406.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "4879.68"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-011",
+        "quantity": "8",
+        "unit_price": "72.60",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "696.96"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-012",
+        "quantity": "5",
+        "unit_price": "6.93",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "41.58"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-013",
+        "quantity": "6",
+        "unit_price": "554.05",
+        "discount": {
+          "amount": "166.22",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "3789.70"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-014",
+        "quantity": "7",
+        "unit_price": "529.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "4447.38"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-015",
+        "quantity": "8",
+        "unit_price": "221.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2129.95"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-016",
+        "quantity": "14",
+        "unit_price": "542.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "9109.13"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-017",
+        "quantity": "3",
+        "unit_price": "199.39",
+        "discount": {
+          "amount": "29.91",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "681.91"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-018",
+        "quantity": "10",
+        "unit_price": "458.16",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "5497.92"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-019",
+        "quantity": "8",
+        "unit_price": "208.40",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2000.64"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-020",
+        "quantity": "7",
+        "unit_price": "211.65",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1777.86"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-021",
+        "quantity": "12",
+        "unit_price": "457.94",
+        "discount": {
+          "amount": "274.76",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "6264.62"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-022",
+        "quantity": "10",
+        "unit_price": "514.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "6179.64"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-00-023",
+        "quantity": "6",
+        "unit_price": "248.95",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1792.44"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-024",
+        "quantity": "14",
+        "unit_price": "517.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "8694.34"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-025",
+        "quantity": "6",
+        "unit_price": "77.13",
+        "discount": {
+          "amount": "23.14",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "527.57"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-026",
+        "quantity": "4",
+        "unit_price": "390.62",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1874.98"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-00-027",
+        "quantity": "3",
+        "unit_price": "449.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1617.34"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-028",
+        "quantity": "1",
+        "unit_price": "479.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "574.90"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-029",
+        "quantity": "12",
+        "unit_price": "139.89",
+        "discount": {
+          "amount": "83.93",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1913.70"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-00-030",
+        "quantity": "13",
+        "unit_price": "193.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "3017.35"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-031",
+        "quantity": "14",
+        "unit_price": "558.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "9376.08"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-032",
+        "quantity": "11",
+        "unit_price": "329.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "4352.30"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-033",
+        "quantity": "11",
+        "unit_price": "200.96",
+        "discount": {
+          "amount": "110.53",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2520.04"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-00-034",
+        "quantity": "5",
+        "unit_price": "434.16",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2604.96"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-00-035",
+        "quantity": "12",
+        "unit_price": "279.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "4029.12"
+      }
+    ],
+    "taxes": null,
+    "subtotal": "94963.00",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": null,
+    "grand_total": "113955.61",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "taxes",
+    "total_tax",
+    "line_items.0.tax_amount",
+    "line_items.0.tax_rate",
+    "line_items.1.tax_amount",
+    "line_items.1.tax_rate",
+    "line_items.2.tax_amount",
+    "line_items.2.tax_rate",
+    "line_items.3.tax_amount",
+    "line_items.3.tax_rate",
+    "line_items.4.tax_amount",
+    "line_items.4.tax_rate",
+    "line_items.5.tax_amount",
+    "line_items.5.tax_rate",
+    "line_items.6.tax_amount",
+    "line_items.6.tax_rate",
+    "line_items.7.tax_amount",
+    "line_items.7.tax_rate",
+    "line_items.8.tax_amount",
+    "line_items.8.tax_rate",
+    "line_items.9.tax_amount",
+    "line_items.9.tax_rate",
+    "line_items.10.tax_amount",
+    "line_items.10.tax_rate",
+    "line_items.11.tax_amount",
+    "line_items.11.tax_rate",
+    "line_items.12.tax_amount",
+    "line_items.12.tax_rate",
+    "line_items.13.tax_amount",
+    "line_items.13.tax_rate",
+    "line_items.14.tax_amount",
+    "line_items.14.tax_rate",
+    "line_items.15.tax_amount",
+    "line_items.15.tax_rate",
+    "line_items.16.tax_amount",
+    "line_items.16.tax_rate",
+    "line_items.17.tax_amount",
+    "line_items.17.tax_rate",
+    "line_items.18.tax_amount",
+    "line_items.18.tax_rate",
+    "line_items.19.tax_amount",
+    "line_items.19.tax_rate",
+    "line_items.20.tax_amount",
+    "line_items.20.tax_rate",
+    "line_items.21.tax_amount",
+    "line_items.21.tax_rate",
+    "line_items.22.tax_amount",
+    "line_items.22.tax_rate",
+    "line_items.23.tax_amount",
+    "line_items.23.tax_rate",
+    "line_items.24.tax_amount",
+    "line_items.24.tax_rate",
+    "line_items.25.tax_amount",
+    "line_items.25.tax_rate",
+    "line_items.26.tax_amount",
+    "line_items.26.tax_rate",
+    "line_items.27.tax_amount",
+    "line_items.27.tax_rate",
+    "line_items.28.tax_amount",
+    "line_items.28.tax_rate",
+    "line_items.29.tax_amount",
+    "line_items.29.tax_rate",
+    "line_items.30.tax_amount",
+    "line_items.30.tax_rate",
+    "line_items.31.tax_amount",
+    "line_items.31.tax_rate",
+    "line_items.32.tax_amount",
+    "line_items.32.tax_rate",
+    "line_items.33.tax_amount",
+    "line_items.33.tax_rate",
+    "line_items.34.tax_amount",
+    "line_items.34.tax_rate"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "taxes",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "total_tax",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.3.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.3.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.4.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.4.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.5.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.5.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.6.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.6.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.7.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.7.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.8.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.8.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.9.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.9.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.10.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.10.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.11.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.11.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.12.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.12.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.13.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.13.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.14.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.14.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.15.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.15.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.16.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.16.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.17.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.17.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.18.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.18.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.19.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.19.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.20.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.20.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.21.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.21.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.22.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.22.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.23.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.23.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.24.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.24.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.25.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.25.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.26.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.26.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.27.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.27.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.28.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.28.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.29.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.29.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.30.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.30.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.31.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.31.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.32.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.32.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.33.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.33.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.34.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.34.tax_rate",
+      "message": null
+    }
+  ]
+}

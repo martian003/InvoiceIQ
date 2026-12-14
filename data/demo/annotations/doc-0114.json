@@ -1,0 +1,236 @@
+{
+  "document_id": "doc-0114",
+  "document_path": "documents/doc-0114.png",
+  "annotation_path": "annotations/doc-0114.json",
+  "format": "png",
+  "category": "retail_receipt",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0114",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 89140,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nBill to Supplier Document\nExample Moore Trading 114 Synthetic SlateBlue Supply 114 No. IQ-00114\n975 Example Road 451 Sample Avenue Issued 2025-12-22\nSample Town Demo City Due 2025-12-22\nUnited Kingdom United Kingdom Order PO-2913\nDEMO-C-0114 DEMO-V-0114\nShip to\n679 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-inclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nPacking rolls IQ-13-001 9 63.51 20 95.26 0.00 571.59\nLabel cartridges IQ-13-002 10 404.65 20 674.42 0.00 4046.50\nSubtotal (excl. tax) 3848.41 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nVAT 20% on 3848.41 769.68\nTotal tax 769.68\nGrand total 4618.09\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00114",
+      "invoice_date": "2025-12-22",
+      "due_date": "2025-12-22",
+      "purchase_order": "PO-2913"
+    },
+    "vendor": {
+      "name": "Synthetic SlateBlue Supply 114",
+      "address": {
+        "street": "451 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0114"
+    },
+    "customer": {
+      "name": "Example Moore Trading 114",
+      "address": {
+        "street": "975 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0114"
+    },
+    "billing_address": {
+      "street": "975 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "679 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-001",
+        "quantity": "9",
+        "unit_price": "63.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "95.26",
+        "total": "571.59"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-002",
+        "quantity": "10",
+        "unit_price": "404.65",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "674.42",
+        "total": "4046.50"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "3848.41",
+        "amount": "769.68"
+      }
+    ],
+    "subtotal": "3848.41",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "769.68",
+    "grand_total": "4618.09",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00114",
+      "invoice_date": "2025-12-22",
+      "due_date": "2025-12-22",
+      "purchase_order": "PO-2913"
+    },
+    "vendor": {
+      "name": "Synthetic SlateBlue Supply 114",
+      "address": {
+        "street": "451 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0114"
+    },
+    "customer": {
+      "name": "Example Moore Trading 114",
+      "address": {
+        "street": "975 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0114"
+    },
+    "billing_address": {
+      "street": "975 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "679 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-001",
+        "quantity": "9",
+        "unit_price": "63.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "95.26",
+        "total": "571.59"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-002",
+        "quantity": "10",
+        "unit_price": "404.65",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "674.42",
+        "total": "4046.50"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "3848.41",
+        "amount": "769.68"
+      }
+    ],
+    "subtotal": "3848.41",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "769.68",
+    "grand_total": "4618.09",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

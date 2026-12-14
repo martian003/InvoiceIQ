@@ -1,0 +1,62 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local tooling and private material
+.uv-cache/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+uploads/
+private/
+data/*
+!data/demo/
+data/demo/*
+!data/demo/manifest.json
+!data/demo/documents/
+!data/demo/annotations/
+.invoiceiq-*/
+
+# Local OCR weights and benchmark reports
+.ocr-models/
+benchmark-output/
+
+# Local invoice databases, journals and backups
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Private report outputs. Retain the reproducible synthetic example.
+outputs/*
+!outputs/demo/
+outputs/demo/*
+!outputs/demo/invoiceiq-synthetic-report.xlsx
+
+# Local coverage, temporary data and backups
+.coverage
+.coverage.*
+htmlcov/
+tmp/
+temp/
+backups/
+*.bak
+*.log
+
+# Editor workspace and local key material
+.vscode/
+.idea/
+*.pem
+*.key

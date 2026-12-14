@@ -1,0 +1,216 @@
+{
+  "document_id": "doc-0075",
+  "document_path": "documents/doc-0075.pdf",
+  "annotation_path": "annotations/doc-0075.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0075",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2511,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Bill to Document\nSynthetic DarkSalmon Supply 75 Example Keller Trading 75 No. IQ-00075\n27 Sample Avenue 524 Example Road Issued 2025-07-02\nDemo City Sample Town Due 2025-08-01\nUnited Kingdom United Kingdom Order PO-2874\nDEMO-V-0075 DEMO-C-0075\nShip to\n842 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nCatalog updates 1 IQ-14-001 349.45 0.00 10 34.95 384.40\nPayment Subtotal (excl. tax) 356.45\nNet 30 / Direct debit\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 349.45 34.95\nTotal tax 34.95\nGrand total 384.40\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00075",
+      "invoice_date": "2025-07-02",
+      "due_date": "2025-08-01",
+      "purchase_order": "PO-2874"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSalmon Supply 75",
+      "address": {
+        "street": "27 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0075"
+    },
+    "customer": {
+      "name": "Example Keller Trading 75",
+      "address": {
+        "street": "524 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0075"
+    },
+    "billing_address": {
+      "street": "524 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "842 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-14-001",
+        "quantity": "1",
+        "unit_price": "349.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "34.95",
+        "total": "384.40"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "349.45",
+        "amount": "34.95"
+      }
+    ],
+    "subtotal": "349.45",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "34.95",
+    "grand_total": "384.40",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00075",
+      "invoice_date": "2025-07-02",
+      "due_date": "2025-08-01",
+      "purchase_order": "PO-2874"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSalmon Supply 75",
+      "address": {
+        "street": "27 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0075"
+    },
+    "customer": {
+      "name": "Example Keller Trading 75",
+      "address": {
+        "street": "524 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0075"
+    },
+    "billing_address": {
+      "street": "524 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "842 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-14-001",
+        "quantity": "1",
+        "unit_price": "349.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "34.95",
+        "total": "384.40"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "349.45",
+        "amount": "34.95"
+      }
+    ],
+    "subtotal": "356.45",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "34.95",
+    "grand_total": "384.40",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "subtotal",
+      "intended": "349.45",
+      "displayed": "356.45"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "subtotal",
+      "message": null
+    }
+  ]
+}

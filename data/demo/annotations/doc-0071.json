@@ -1,0 +1,288 @@
+{
+  "document_id": "doc-0071",
+  "document_path": "documents/doc-0071.pdf",
+  "annotation_path": "annotations/doc-0071.json",
+  "format": "digital_pdf",
+  "category": "discounted",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0071",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3049,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nBill to Document Supplier\nExample Humphrey Trading 71 No. IQ-00071 Synthetic LawnGreen Supply 71\n517 Example Road Issued 2024-06-28 579 Sample Avenue\nSample Town Due 2024-08-12 Demo City\nIreland Order PO-2870 Ireland\nDEMO-C-0071 DEMO-V-0071\nShip to\n58 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nDesk organizer 5 576.76 IQ-10-001 0.00 262.16 10 2883.80\nDesk organizer 11 344.10 IQ-10-002 0.00 344.10 10 3785.10\nPacking rolls 7 199.43 IQ-10-003 69.80 120.56 10 1326.21\nCable tray 1 367.35 IQ-10-004 0.00 33.40 10 367.35\nSubtotal (excl. tax) 7602.24\nInvoice discount 304.09\nShipping 0.00\nVAT 10% on 7602.24 760.22\nTotal tax 760.22\nGrand total 8058.37\nPayment\nNet 45 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00071",
+      "invoice_date": "2024-06-28",
+      "due_date": "2024-08-12",
+      "purchase_order": "PO-2870"
+    },
+    "vendor": {
+      "name": "Synthetic LawnGreen Supply 71",
+      "address": {
+        "street": "579 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0071"
+    },
+    "customer": {
+      "name": "Example Humphrey Trading 71",
+      "address": {
+        "street": "517 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0071"
+    },
+    "billing_address": {
+      "street": "517 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "58 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-10-001",
+        "quantity": "5",
+        "unit_price": "576.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "262.16",
+        "total": "2883.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-10-002",
+        "quantity": "11",
+        "unit_price": "344.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "344.10",
+        "total": "3785.10"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-003",
+        "quantity": "7",
+        "unit_price": "199.43",
+        "discount": {
+          "amount": "69.80",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "120.56",
+        "total": "1326.21"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-004",
+        "quantity": "1",
+        "unit_price": "367.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "33.40",
+        "total": "367.35"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "7602.24",
+        "amount": "760.22"
+      }
+    ],
+    "subtotal": "7602.24",
+    "discount": {
+      "amount": "304.09",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "760.22",
+    "grand_total": "8058.37",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00071",
+      "invoice_date": "2024-06-28",
+      "due_date": "2024-08-12",
+      "purchase_order": "PO-2870"
+    },
+    "vendor": {
+      "name": "Synthetic LawnGreen Supply 71",
+      "address": {
+        "street": "579 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0071"
+    },
+    "customer": {
+      "name": "Example Humphrey Trading 71",
+      "address": {
+        "street": "517 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0071"
+    },
+    "billing_address": {
+      "street": "517 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "58 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-10-001",
+        "quantity": "5",
+        "unit_price": "576.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "262.16",
+        "total": "2883.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-10-002",
+        "quantity": "11",
+        "unit_price": "344.10",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "344.10",
+        "total": "3785.10"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-10-003",
+        "quantity": "7",
+        "unit_price": "199.43",
+        "discount": {
+          "amount": "69.80",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "120.56",
+        "total": "1326.21"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-004",
+        "quantity": "1",
+        "unit_price": "367.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "33.40",
+        "total": "367.35"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "7602.24",
+        "amount": "760.22"
+      }
+    ],
+    "subtotal": "7602.24",
+    "discount": {
+      "amount": "304.09",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "760.22",
+    "grand_total": "8058.37",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

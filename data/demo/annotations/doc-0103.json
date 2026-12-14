@@ -1,0 +1,368 @@
+{
+  "document_id": "doc-0103",
+  "document_path": "documents/doc-0103.pdf",
+  "annotation_path": "annotations/doc-0103.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0103",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3460,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nBill to Document Supplier\nExample Ford Trading 103 No. IQ-00103 Synthetic LightSeaGreen Supply 103\n861 Example Road 727 Sample Avenue\nSample Town Due 2025-01-02 Demo City\nIreland Order PO-2902 Ireland\nDEMO-C-0103 DEMO-V-0103\nShip to\n763 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nLabel cartridges 12 246.61 IQ-02-001 0.00 591.86 20 3551.18\nCable tray 12 58.14 IQ-02-002 0.00 139.54 20 837.22\nDesk organizer 2 333.73 IQ-02-003 33.37 126.82 20 760.91\nLabel cartridges 11 539.87 IQ-02-004 0.00 1187.71 20 7126.28\nCable tray 2 390.40 IQ-02-005 0.00 156.16 20 936.96\nDesk organizer 1 287.57 IQ-02-006 0.00 57.51 20 345.08\nPacking rolls 4 193.65 IQ-02-007 38.73 147.17 20 883.04\nSubtotal (excl. tax) 12033.90\nInvoice discount 481.36\nShipping 14.36\nVAT 20% on 12033.90 2406.77\nTotal tax 2406.77\nGrand total 13973.67\nPayment\nNet 45 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00103",
+      "invoice_date": "2024-11-18",
+      "due_date": "2025-01-02",
+      "purchase_order": "PO-2902"
+    },
+    "vendor": {
+      "name": "Synthetic LightSeaGreen Supply 103",
+      "address": {
+        "street": "727 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0103"
+    },
+    "customer": {
+      "name": "Example Ford Trading 103",
+      "address": {
+        "street": "861 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0103"
+    },
+    "billing_address": {
+      "street": "861 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "763 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-001",
+        "quantity": "12",
+        "unit_price": "246.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "591.86",
+        "total": "3551.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-002",
+        "quantity": "12",
+        "unit_price": "58.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "139.54",
+        "total": "837.22"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-003",
+        "quantity": "2",
+        "unit_price": "333.73",
+        "discount": {
+          "amount": "33.37",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "126.82",
+        "total": "760.91"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-004",
+        "quantity": "11",
+        "unit_price": "539.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1187.71",
+        "total": "7126.28"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-005",
+        "quantity": "2",
+        "unit_price": "390.40",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "156.16",
+        "total": "936.96"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-006",
+        "quantity": "1",
+        "unit_price": "287.57",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "57.51",
+        "total": "345.08"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-007",
+        "quantity": "4",
+        "unit_price": "193.65",
+        "discount": {
+          "amount": "38.73",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "147.17",
+        "total": "883.04"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "12033.90",
+        "amount": "2406.77"
+      }
+    ],
+    "subtotal": "12033.90",
+    "discount": {
+      "amount": "481.36",
+      "rate": null
+    },
+    "shipping": "14.36",
+    "total_tax": "2406.77",
+    "grand_total": "13973.67",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00103",
+      "invoice_date": null,
+      "due_date": "2025-01-02",
+      "purchase_order": "PO-2902"
+    },
+    "vendor": {
+      "name": "Synthetic LightSeaGreen Supply 103",
+      "address": {
+        "street": "727 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0103"
+    },
+    "customer": {
+      "name": "Example Ford Trading 103",
+      "address": {
+        "street": "861 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0103"
+    },
+    "billing_address": {
+      "street": "861 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "763 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-001",
+        "quantity": "12",
+        "unit_price": "246.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "591.86",
+        "total": "3551.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-002",
+        "quantity": "12",
+        "unit_price": "58.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "139.54",
+        "total": "837.22"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-003",
+        "quantity": "2",
+        "unit_price": "333.73",
+        "discount": {
+          "amount": "33.37",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "126.82",
+        "total": "760.91"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-02-004",
+        "quantity": "11",
+        "unit_price": "539.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1187.71",
+        "total": "7126.28"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-005",
+        "quantity": "2",
+        "unit_price": "390.40",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "156.16",
+        "total": "936.96"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-006",
+        "quantity": "1",
+        "unit_price": "287.57",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "57.51",
+        "total": "345.08"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-007",
+        "quantity": "4",
+        "unit_price": "193.65",
+        "discount": {
+          "amount": "38.73",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "147.17",
+        "total": "883.04"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "12033.90",
+        "amount": "2406.77"
+      }
+    ],
+    "subtotal": "12033.90",
+    "discount": {
+      "amount": "481.36",
+      "rate": null
+    },
+    "shipping": "14.36",
+    "total_tax": "2406.77",
+    "grand_total": "13973.67",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.invoice_date"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.invoice_date",
+      "message": null
+    }
+  ]
+}

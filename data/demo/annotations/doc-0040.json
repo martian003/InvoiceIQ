@@ -1,0 +1,410 @@
+{
+  "document_id": "doc-0040",
+  "document_path": "documents/doc-0040.pdf",
+  "annotation_path": "annotations/doc-0040.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0040",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3215,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nDocument Bill to\nNo. IQ-00040 Example Lewis Trading 40\nIssued 2025-11-26 818 Example Road\nDue 2026-01-25 Sample Town\nOrder PO-2839 United Kingdom\nDEMO-C-0040\nShip to\n656 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-19-001 3 Label cartridges 43.04 10 12.91 0.00 142.03\nIQ-19-002 2 Packing rolls 533.97 10 101.45 53.40 1115.99\nIQ-19-003 12 Cable tray 57.76 10 69.31 0.00 762.43\nIQ-19-004 11 Archive box 115.58 10 127.14 0.00 1398.52\nIQ-19-005 4 Label cartridges 466.24 10 186.50 0.00 2051.46\nIQ-19-006 8 Cable tray 345.95 10 262.92 138.38 2892.14\nIQ-19-007 10 Packing rolls 106.53 10 106.53 0.00 1171.83\nIQ-19-008 6 Label cartridges 187.89 10 112.73 0.00 1240.07\nIQ-19-009 7 Packing rolls 510.05 10 357.04 0.00 3927.39\nSubtotal (excl. tax) 13365.33 Payment\nNet 60 / Card\nInvoice discount 0.00\nShipping 27.51\nVAT 10% on 13365.33 1336.53\nTotal tax 1336.53\nGrand total 14729.37\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00040",
+      "invoice_date": "2025-11-26",
+      "due_date": "2026-01-25",
+      "purchase_order": "PO-2839"
+    },
+    "vendor": {
+      "name": "Synthetic Maroon Supply 40",
+      "address": {
+        "street": "63 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0040"
+    },
+    "customer": {
+      "name": "Example Lewis Trading 40",
+      "address": {
+        "street": "818 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0040"
+    },
+    "billing_address": {
+      "street": "818 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "656 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-001",
+        "quantity": "3",
+        "unit_price": "43.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "12.91",
+        "total": "142.03"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-002",
+        "quantity": "2",
+        "unit_price": "533.97",
+        "discount": {
+          "amount": "53.40",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "101.45",
+        "total": "1115.99"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-003",
+        "quantity": "12",
+        "unit_price": "57.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "69.31",
+        "total": "762.43"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-19-004",
+        "quantity": "11",
+        "unit_price": "115.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "127.14",
+        "total": "1398.52"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-005",
+        "quantity": "4",
+        "unit_price": "466.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "186.50",
+        "total": "2051.46"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-006",
+        "quantity": "8",
+        "unit_price": "345.95",
+        "discount": {
+          "amount": "138.38",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "262.92",
+        "total": "2892.14"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-007",
+        "quantity": "10",
+        "unit_price": "106.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "106.53",
+        "total": "1171.83"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-008",
+        "quantity": "6",
+        "unit_price": "187.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "112.73",
+        "total": "1240.07"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-009",
+        "quantity": "7",
+        "unit_price": "510.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "357.04",
+        "total": "3927.39"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "13365.33",
+        "amount": "1336.53"
+      }
+    ],
+    "subtotal": "13365.33",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "27.51",
+    "total_tax": "1336.53",
+    "grand_total": "14729.37",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00040",
+      "invoice_date": "2025-11-26",
+      "due_date": "2026-01-25",
+      "purchase_order": "PO-2839"
+    },
+    "vendor": null,
+    "customer": {
+      "name": "Example Lewis Trading 40",
+      "address": {
+        "street": "818 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0040"
+    },
+    "billing_address": {
+      "street": "818 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "656 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-001",
+        "quantity": "3",
+        "unit_price": "43.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "12.91",
+        "total": "142.03"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-002",
+        "quantity": "2",
+        "unit_price": "533.97",
+        "discount": {
+          "amount": "53.40",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "101.45",
+        "total": "1115.99"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-003",
+        "quantity": "12",
+        "unit_price": "57.76",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "69.31",
+        "total": "762.43"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-19-004",
+        "quantity": "11",
+        "unit_price": "115.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "127.14",
+        "total": "1398.52"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-005",
+        "quantity": "4",
+        "unit_price": "466.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "186.50",
+        "total": "2051.46"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-19-006",
+        "quantity": "8",
+        "unit_price": "345.95",
+        "discount": {
+          "amount": "138.38",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "262.92",
+        "total": "2892.14"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-007",
+        "quantity": "10",
+        "unit_price": "106.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "106.53",
+        "total": "1171.83"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-19-008",
+        "quantity": "6",
+        "unit_price": "187.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "112.73",
+        "total": "1240.07"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-19-009",
+        "quantity": "7",
+        "unit_price": "510.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "357.04",
+        "total": "3927.39"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "13365.33",
+        "amount": "1336.53"
+      }
+    ],
+    "subtotal": "13365.33",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "27.51",
+    "total_tax": "1336.53",
+    "grand_total": "14729.37",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "vendor"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "vendor",
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "document_id": "doc-0182",
+  "document_path": "documents/doc-0182.pdf",
+  "annotation_path": "annotations/doc-0182.json",
+  "format": "digital_pdf",
+  "category": "international_commercial",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0182",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2690,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nDocument Supplier Bill to\nNo. IQ-00182 Synthetic Teal Supply 182 Example Ross Trading 182\nIssued 2024-11-22 588 Sample Avenue 163 Example Road\nDue 2025-01-21 Demo City Sample Town\nOrder PO-2981 United Kingdom United Kingdom\nDEMO-V-0182 DEMO-C-0182\nShip to\n344 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-01-001 Archive box 346.15 5 10 0.00 173.08 1903.83\nSubtotal (excl. tax) 1730.75 Payment\nNet 60 / Direct debit\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 1730.75 173.08\nTotal tax 173.08\nGrand total 1903.83\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00182",
+      "invoice_date": "2024-11-22",
+      "due_date": "2025-01-21",
+      "purchase_order": "PO-2981"
+    },
+    "vendor": {
+      "name": "Synthetic Teal Supply 182",
+      "address": {
+        "street": "588 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0182"
+    },
+    "customer": {
+      "name": "Example Ross Trading 182",
+      "address": {
+        "street": "163 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0182"
+    },
+    "billing_address": {
+      "street": "163 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "344 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-01-001",
+        "quantity": "5",
+        "unit_price": "346.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "173.08",
+        "total": "1903.83"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "1730.75",
+        "amount": "173.08"
+      }
+    ],
+    "subtotal": "1730.75",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "173.08",
+    "grand_total": "1903.83",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00182",
+      "invoice_date": "2024-11-22",
+      "due_date": "2025-01-21",
+      "purchase_order": "PO-2981"
+    },
+    "vendor": {
+      "name": "Synthetic Teal Supply 182",
+      "address": {
+        "street": "588 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0182"
+    },
+    "customer": {
+      "name": "Example Ross Trading 182",
+      "address": {
+        "street": "163 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0182"
+    },
+    "billing_address": {
+      "street": "163 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "344 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-01-001",
+        "quantity": "5",
+        "unit_price": "346.15",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "173.08",
+        "total": "1903.83"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "1730.75",
+        "amount": "173.08"
+      }
+    ],
+    "subtotal": "1730.75",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "173.08",
+    "grand_total": "1903.83",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "document_id": "doc-0031",
+  "document_path": "documents/doc-0031.pdf",
+  "annotation_path": "annotations/doc-0031.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0031",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2979,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nBill to Document Supplier\nExample Lynch Trading 31 No. IQ-00031 Synthetic Cornsilk Supply 31\n380 Example Road Issued 2025-05-02 806 Sample Avenue\nSample Town Due 2025-06-16 Demo City\nUnited States Order PO-2830 United States\nShip to\n535 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nArchive box 10 214.68 IQ-10-001 0.00 0.00 0 2146.80\nArchive box 3 176.41 IQ-10-002 0.00 0.00 0 529.23\nLabel cartridges 3 488.59 IQ-10-003 73.29 0.00 0 1392.48\nArchive box 9 76.98 IQ-10-004 0.00 0.00 0 692.82\nSubtotal (excl. tax) 4761.33\nInvoice discount 190.45\nShipping 25.31\nTotal tax 0.00\nGrand total 4596.19\nPayment\nNet 45 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00031",
+      "invoice_date": "2025-05-02",
+      "due_date": "2025-06-16",
+      "purchase_order": "PO-2830"
+    },
+    "vendor": {
+      "name": "Synthetic Cornsilk Supply 31",
+      "address": {
+        "street": "806 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Lynch Trading 31",
+      "address": {
+        "street": "380 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "380 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "535 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-001",
+        "quantity": "10",
+        "unit_price": "214.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2146.80"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-002",
+        "quantity": "3",
+        "unit_price": "176.41",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "529.23"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-003",
+        "quantity": "3",
+        "unit_price": "488.59",
+        "discount": {
+          "amount": "73.29",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1392.48"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-004",
+        "quantity": "9",
+        "unit_price": "76.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "692.82"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "4761.33",
+    "discount": {
+      "amount": "190.45",
+      "rate": null
+    },
+    "shipping": "25.31",
+    "total_tax": "0.00",
+    "grand_total": "4596.19",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00031",
+      "invoice_date": "2025-05-02",
+      "due_date": "2025-06-16",
+      "purchase_order": "PO-2830"
+    },
+    "vendor": {
+      "name": "Synthetic Cornsilk Supply 31",
+      "address": {
+        "street": "806 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Lynch Trading 31",
+      "address": {
+        "street": "380 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "380 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "535 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-001",
+        "quantity": "10",
+        "unit_price": "214.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2146.80"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-002",
+        "quantity": "3",
+        "unit_price": "176.41",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "529.23"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-003",
+        "quantity": "3",
+        "unit_price": "488.59",
+        "discount": {
+          "amount": "73.29",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1392.48"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-004",
+        "quantity": "9",
+        "unit_price": "76.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "692.82"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "4761.33",
+    "discount": {
+      "amount": "190.45",
+      "rate": null
+    },
+    "shipping": "25.31",
+    "total_tax": "0.00",
+    "grand_total": "4596.19",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

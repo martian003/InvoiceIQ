@@ -1,0 +1,314 @@
+{
+  "document_id": "doc-0017",
+  "document_path": "documents/doc-0017.png",
+  "annotation_path": "annotations/doc-0017.json",
+  "format": "png",
+  "category": "discounted",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0017",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 112837,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic MediumTurquoise Supply 17 Example Munoz Trading 17 No. IQ-00017\n940 Sample Avenue 282 Example Road Issued 2024-08-18\nDemo City Sample Town Due 2024-09-02\nIreland Ireland Order PO-2816\nDEMO-V-0017 DEMO-C-0017\nShip to\n856 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-16-001 Label cartridges 12 187.78 112.67 5 107.03 2247.72\nIQ-16-002 Desk organizer 2 452.98 0.00 5 45.30 951.26\nIQ-16-003 Cable tray 15 175.87 0.00 5 131.90 2769.95\nIQ-16-004 Desk organizer 11 529.34 0.00 5 291.14 6113.88\nIQ-16-005 Cable tray 7 77.71 27.20 5 25.84 542.61\nSubtotal (excl. tax) 12024.21\nInvoice discount 480.97\nShipping 0.00\nVAT 5% on 12024.21 601.21\nTotal tax 601.21\nGrand total 12144.45\nPayment\nNet 15 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00017",
+      "invoice_date": "2024-08-18",
+      "due_date": "2024-09-02",
+      "purchase_order": "PO-2816"
+    },
+    "vendor": {
+      "name": "Synthetic MediumTurquoise Supply 17",
+      "address": {
+        "street": "940 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0017"
+    },
+    "customer": {
+      "name": "Example Munoz Trading 17",
+      "address": {
+        "street": "282 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0017"
+    },
+    "billing_address": {
+      "street": "282 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "856 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-16-001",
+        "quantity": "12",
+        "unit_price": "187.78",
+        "discount": {
+          "amount": "112.67",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "107.03",
+        "total": "2247.72"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-002",
+        "quantity": "2",
+        "unit_price": "452.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "45.30",
+        "total": "951.26"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-003",
+        "quantity": "15",
+        "unit_price": "175.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "131.90",
+        "total": "2769.95"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-004",
+        "quantity": "11",
+        "unit_price": "529.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "291.14",
+        "total": "6113.88"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-005",
+        "quantity": "7",
+        "unit_price": "77.71",
+        "discount": {
+          "amount": "27.20",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "25.84",
+        "total": "542.61"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "12024.21",
+        "amount": "601.21"
+      }
+    ],
+    "subtotal": "12024.21",
+    "discount": {
+      "amount": "480.97",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "601.21",
+    "grand_total": "12144.45",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00017",
+      "invoice_date": "2024-08-18",
+      "due_date": "2024-09-02",
+      "purchase_order": "PO-2816"
+    },
+    "vendor": {
+      "name": "Synthetic MediumTurquoise Supply 17",
+      "address": {
+        "street": "940 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0017"
+    },
+    "customer": {
+      "name": "Example Munoz Trading 17",
+      "address": {
+        "street": "282 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0017"
+    },
+    "billing_address": {
+      "street": "282 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "856 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-16-001",
+        "quantity": "12",
+        "unit_price": "187.78",
+        "discount": {
+          "amount": "112.67",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "107.03",
+        "total": "2247.72"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-002",
+        "quantity": "2",
+        "unit_price": "452.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "45.30",
+        "total": "951.26"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-003",
+        "quantity": "15",
+        "unit_price": "175.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "131.90",
+        "total": "2769.95"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-004",
+        "quantity": "11",
+        "unit_price": "529.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "291.14",
+        "total": "6113.88"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-005",
+        "quantity": "7",
+        "unit_price": "77.71",
+        "discount": {
+          "amount": "27.20",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "25.84",
+        "total": "542.61"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "12024.21",
+        "amount": "601.21"
+      }
+    ],
+    "subtotal": "12024.21",
+    "discount": {
+      "amount": "480.97",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "601.21",
+    "grand_total": "12144.45",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

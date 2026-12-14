@@ -1,0 +1,378 @@
+{
+  "document_id": "doc-0124",
+  "document_path": "documents/doc-0124.pdf",
+  "annotation_path": "annotations/doc-0124.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0124",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 84182,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nSupplier Document Bill to\nSynthetic LavenderBlush Supply 124 No. IQ-00124 Example Powell Trading 124\n897 Sample Avenue Issued 2025-04-26 659 Example Road\nDemo City Due 2025-04-26 Sample Town\nIreland Order PO-2923 Ireland\nShip to\n607 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n3 IQ-03-001 Packing rolls 488.06 0.00 0.00 0 1464.18\n12 IQ-03-002 Cable tray 532.25 319.35 0.00 0 6067.65\n13 IQ-03-003 Packing rolls 122.47 0.00 0.00 0 1592.11\n11 IQ-03-004 Desk organizer 61.02 0.00 0.00 0 671.22\n6 IQ-03-005 Packing rolls 148.86 0.00 0.00 0 893.16\n7 IQ-03-006 Packing rolls 518.98 181.64 0.00 0 3451.22\n6 IQ-03-007 Cable tray 173.26 0.00 0.00 0 1039.56\n5 IQ-03-008 Archive box 306.43 0.00 0.00 0 1532.15\nSubtotal (excl. tax) 16711.25\nInvoice discount 0.00\nShipping 24.76\nTotal tax 0.00\nGrand total 16736.01\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00124",
+      "invoice_date": "2025-04-26",
+      "due_date": "2025-04-26",
+      "purchase_order": "PO-2923"
+    },
+    "vendor": {
+      "name": "Synthetic LavenderBlush Supply 124",
+      "address": {
+        "street": "897 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Powell Trading 124",
+      "address": {
+        "street": "659 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "659 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "607 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-001",
+        "quantity": "3",
+        "unit_price": "488.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1464.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-002",
+        "quantity": "12",
+        "unit_price": "532.25",
+        "discount": {
+          "amount": "319.35",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6067.65"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-003",
+        "quantity": "13",
+        "unit_price": "122.47",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1592.11"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-004",
+        "quantity": "11",
+        "unit_price": "61.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "671.22"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-005",
+        "quantity": "6",
+        "unit_price": "148.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "893.16"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-006",
+        "quantity": "7",
+        "unit_price": "518.98",
+        "discount": {
+          "amount": "181.64",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3451.22"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-007",
+        "quantity": "6",
+        "unit_price": "173.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1039.56"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-008",
+        "quantity": "5",
+        "unit_price": "306.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1532.15"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "16711.25",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "24.76",
+    "total_tax": "0.00",
+    "grand_total": "16736.01",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00124",
+      "invoice_date": "2025-04-26",
+      "due_date": "2025-04-26",
+      "purchase_order": "PO-2923"
+    },
+    "vendor": {
+      "name": "Synthetic LavenderBlush Supply 124",
+      "address": {
+        "street": "897 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Powell Trading 124",
+      "address": {
+        "street": "659 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "659 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "607 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-001",
+        "quantity": "3",
+        "unit_price": "488.06",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1464.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-002",
+        "quantity": "12",
+        "unit_price": "532.25",
+        "discount": {
+          "amount": "319.35",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6067.65"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-003",
+        "quantity": "13",
+        "unit_price": "122.47",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1592.11"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-03-004",
+        "quantity": "11",
+        "unit_price": "61.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "671.22"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-005",
+        "quantity": "6",
+        "unit_price": "148.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "893.16"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-006",
+        "quantity": "7",
+        "unit_price": "518.98",
+        "discount": {
+          "amount": "181.64",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3451.22"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-007",
+        "quantity": "6",
+        "unit_price": "173.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1039.56"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-008",
+        "quantity": "5",
+        "unit_price": "306.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1532.15"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "16711.25",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "24.76",
+    "total_tax": "0.00",
+    "grand_total": "16736.01",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

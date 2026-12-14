@@ -1,0 +1,456 @@
+{
+  "document_id": "doc-0034",
+  "document_path": "documents/doc-0034.jpg",
+  "annotation_path": "annotations/doc-0034.json",
+  "format": "jpeg",
+  "category": "tax_exempt",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0034",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 94372,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nBill to Supplier Document\nExample Nelson Trading 34 Synthetic Olive Supply 34 No. IQ-00034\n682 Example Road 168 Sample Avenue Issued 2025-06-03\nSample Town Demo City Due 2025-06-18\nUnited States United States Order PO-2833\nShip to\n503 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nArchive box IQ-13-001 15 313.31 0 0.00 0.00 4699.65\nArchive box IQ-13-002 2 547.61 0 0.00 0.00 1095.22\nArchive box IQ-13-003 2 285.53 0 0.00 0.00 571.06\nPacking rolls IQ-13-004 12 486.67 0 0.00 292.00 5548.04\nCable tray IQ-13-005 13 87.77 0 0.00 0.00 1141.01\nCable tray IQ-13-006 1 386.84 0 0.00 0.00 386.84\nArchive box IQ-13-007 9 218.53 0 0.00 0.00 1966.77\nLabel cartridges IQ-13-008 7 234.23 0 0.00 81.98 1557.63\nArchive box IQ-13-009 14 475.05 0 0.00 0.00 6650.70\nPacking rolls IQ-13-010 5 395.98 0 0.00 0.00 1979.90\nCable tray IQ-13-011 6 70.39 0 0.00 0.00 422.34\nSubtotal (excl. tax) 26019.16 Payment\nNet 15 / Bank transfer\nInvoice discount 0.00\nShipping 10.18\nTotal tax 0.00\nGrand total 26029.34\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00034",
+      "invoice_date": "2025-06-03",
+      "due_date": "2025-06-18",
+      "purchase_order": "PO-2833"
+    },
+    "vendor": {
+      "name": "Synthetic Olive Supply 34",
+      "address": {
+        "street": "168 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Nelson Trading 34",
+      "address": {
+        "street": "682 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "682 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "503 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-001",
+        "quantity": "15",
+        "unit_price": "313.31",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4699.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-002",
+        "quantity": "2",
+        "unit_price": "547.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1095.22"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-003",
+        "quantity": "2",
+        "unit_price": "285.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "571.06"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-004",
+        "quantity": "12",
+        "unit_price": "486.67",
+        "discount": {
+          "amount": "292.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5548.04"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-005",
+        "quantity": "13",
+        "unit_price": "87.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1141.01"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-006",
+        "quantity": "1",
+        "unit_price": "386.84",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "386.84"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-007",
+        "quantity": "9",
+        "unit_price": "218.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1966.77"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-008",
+        "quantity": "7",
+        "unit_price": "234.23",
+        "discount": {
+          "amount": "81.98",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1557.63"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-009",
+        "quantity": "14",
+        "unit_price": "475.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6650.70"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-010",
+        "quantity": "5",
+        "unit_price": "395.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1979.90"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-011",
+        "quantity": "6",
+        "unit_price": "70.39",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "422.34"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "26019.16",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "10.18",
+    "total_tax": "0.00",
+    "grand_total": "26029.34",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00034",
+      "invoice_date": "2025-06-03",
+      "due_date": "2025-06-18",
+      "purchase_order": "PO-2833"
+    },
+    "vendor": {
+      "name": "Synthetic Olive Supply 34",
+      "address": {
+        "street": "168 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Nelson Trading 34",
+      "address": {
+        "street": "682 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "682 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "503 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-001",
+        "quantity": "15",
+        "unit_price": "313.31",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4699.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-002",
+        "quantity": "2",
+        "unit_price": "547.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1095.22"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-003",
+        "quantity": "2",
+        "unit_price": "285.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "571.06"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-004",
+        "quantity": "12",
+        "unit_price": "486.67",
+        "discount": {
+          "amount": "292.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5548.04"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-005",
+        "quantity": "13",
+        "unit_price": "87.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1141.01"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-006",
+        "quantity": "1",
+        "unit_price": "386.84",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "386.84"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-007",
+        "quantity": "9",
+        "unit_price": "218.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1966.77"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-008",
+        "quantity": "7",
+        "unit_price": "234.23",
+        "discount": {
+          "amount": "81.98",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1557.63"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-009",
+        "quantity": "14",
+        "unit_price": "475.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6650.70"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-010",
+        "quantity": "5",
+        "unit_price": "395.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1979.90"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-011",
+        "quantity": "6",
+        "unit_price": "70.39",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "422.34"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "26019.16",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "10.18",
+    "total_tax": "0.00",
+    "grand_total": "26029.34",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

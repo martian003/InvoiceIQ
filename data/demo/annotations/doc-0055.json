@@ -1,0 +1,222 @@
+{
+  "document_id": "doc-0055",
+  "document_path": "documents/doc-0055.pdf",
+  "annotation_path": "annotations/doc-0055.json",
+  "format": "scanned_pdf",
+  "category": "indian_gst",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0055",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 62454,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nBill to Document Supplier\nExample Maldonado Trading 55 No. IQ-00055 Synthetic DarkOrange Supply 55\n607 Example Road Issued 2025-04-13 230 Sample Avenue\nSample Town Due 2025-04-28 Demo City\nIndia Order PO-2854 India\nDEMO-C-0055 DEMO-V-0055\nShip to\n371 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nCable tray 2 260.21 IQ-14-001 0.00 62.45 12 582.87\nSubtotal (excl. tax) 520.42\nInvoice discount 20.82\nShipping 2.99\nCGST 6% on 520.42 31.23\nSGST 6% on 520.42 31.22\nTotal tax 62.45\nGrand total 565.04\nPayment\nNet 15 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00055",
+      "invoice_date": "2025-04-13",
+      "due_date": "2025-04-28",
+      "purchase_order": "PO-2854"
+    },
+    "vendor": {
+      "name": "Synthetic DarkOrange Supply 55",
+      "address": {
+        "street": "230 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0055"
+    },
+    "customer": {
+      "name": "Example Maldonado Trading 55",
+      "address": {
+        "street": "607 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0055"
+    },
+    "billing_address": {
+      "street": "607 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "371 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-001",
+        "quantity": "2",
+        "unit_price": "260.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "62.45",
+        "total": "582.87"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "520.42",
+        "amount": "31.23"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "520.42",
+        "amount": "31.22"
+      }
+    ],
+    "subtotal": "520.42",
+    "discount": {
+      "amount": "20.82",
+      "rate": null
+    },
+    "shipping": "2.99",
+    "total_tax": "62.45",
+    "grand_total": "565.04",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00055",
+      "invoice_date": "2025-04-13",
+      "due_date": "2025-04-28",
+      "purchase_order": "PO-2854"
+    },
+    "vendor": {
+      "name": "Synthetic DarkOrange Supply 55",
+      "address": {
+        "street": "230 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0055"
+    },
+    "customer": {
+      "name": "Example Maldonado Trading 55",
+      "address": {
+        "street": "607 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0055"
+    },
+    "billing_address": {
+      "street": "607 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "371 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-001",
+        "quantity": "2",
+        "unit_price": "260.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "62.45",
+        "total": "582.87"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "520.42",
+        "amount": "31.23"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "520.42",
+        "amount": "31.22"
+      }
+    ],
+    "subtotal": "520.42",
+    "discount": {
+      "amount": "20.82",
+      "rate": null
+    },
+    "shipping": "2.99",
+    "total_tax": "62.45",
+    "grand_total": "565.04",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

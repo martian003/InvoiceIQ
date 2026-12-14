@@ -1,0 +1,507 @@
+{
+  "document_id": "doc-0047",
+  "document_path": "documents/doc-0047.pdf",
+  "annotation_path": "annotations/doc-0047.json",
+  "format": "scanned_pdf",
+  "category": "international_commercial",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0047",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 112981,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nBill to Document Supplier\nExample Hicks Trading 47 No. IQ-00047 Synthetic DarkSlateGray Supply 47\n386 Example Road Issued 2024-10-06 828 Sample Avenue\nSample Town Due 2024-10-06 Demo City\nUnited Kingdom Order PO-2846 United Kingdom\nDEMO-C-0047 DEMO-V-0047\nShip to\n457 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nDesk organizer 8 416.51 IQ-06-001 0.00 333.21 10 3665.29\nArchive box 13 90.87 IQ-06-002 0.00 118.13 10 1299.44\nLabel cartridges 12 511.18 IQ-06-003 306.71 582.75 10 6410.20\nDesk organizer 1 194.81 IQ-06-004 0.00 19.48 10 214.29\nDesk organizer 1 520.96 IQ-06-005 0.00 52.10 10 573.06\nPacking rolls 15 29.96 IQ-06-006 0.00 44.94 10 494.34\nCable tray 15 205.71 IQ-06-007 154.28 293.14 10 3224.51\nCable tray 7 536.88 IQ-06-008 0.00 375.82 10 4133.98\nArchive box 8 168.51 IQ-06-009 0.00 134.81 10 1482.89\nDesk organizer 13 426.45 IQ-06-010 0.00 554.39 10 6098.24\nArchive box 5 236.44 IQ-06-011 59.11 112.31 10 1235.40\nPacking rolls 14 432.24 IQ-06-012 0.00 605.14 10 6656.50\nSubtotal (excl. tax) 32268.92\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 32261.92 3226.22\nTotal tax 3226.22\nGrand total 35488.14\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00047",
+      "invoice_date": "2024-10-06",
+      "due_date": "2024-10-06",
+      "purchase_order": "PO-2846"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSlateGray Supply 47",
+      "address": {
+        "street": "828 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0047"
+    },
+    "customer": {
+      "name": "Example Hicks Trading 47",
+      "address": {
+        "street": "386 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0047"
+    },
+    "billing_address": {
+      "street": "386 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "457 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-001",
+        "quantity": "8",
+        "unit_price": "416.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "333.21",
+        "total": "3665.29"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-002",
+        "quantity": "13",
+        "unit_price": "90.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "118.13",
+        "total": "1299.44"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-003",
+        "quantity": "12",
+        "unit_price": "511.18",
+        "discount": {
+          "amount": "306.71",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "582.75",
+        "total": "6410.20"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-004",
+        "quantity": "1",
+        "unit_price": "194.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "19.48",
+        "total": "214.29"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-005",
+        "quantity": "1",
+        "unit_price": "520.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "52.10",
+        "total": "573.06"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-006",
+        "quantity": "15",
+        "unit_price": "29.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "44.94",
+        "total": "494.34"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-06-007",
+        "quantity": "15",
+        "unit_price": "205.71",
+        "discount": {
+          "amount": "154.28",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "293.14",
+        "total": "3224.51"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-06-008",
+        "quantity": "7",
+        "unit_price": "536.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "375.82",
+        "total": "4133.98"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-009",
+        "quantity": "8",
+        "unit_price": "168.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "134.81",
+        "total": "1482.89"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-010",
+        "quantity": "13",
+        "unit_price": "426.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "554.39",
+        "total": "6098.24"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-011",
+        "quantity": "5",
+        "unit_price": "236.44",
+        "discount": {
+          "amount": "59.11",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "112.31",
+        "total": "1235.40"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-012",
+        "quantity": "14",
+        "unit_price": "432.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "605.14",
+        "total": "6656.50"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "32261.92",
+        "amount": "3226.22"
+      }
+    ],
+    "subtotal": "32261.92",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3226.22",
+    "grand_total": "35488.14",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00047",
+      "invoice_date": "2024-10-06",
+      "due_date": "2024-10-06",
+      "purchase_order": "PO-2846"
+    },
+    "vendor": {
+      "name": "Synthetic DarkSlateGray Supply 47",
+      "address": {
+        "street": "828 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0047"
+    },
+    "customer": {
+      "name": "Example Hicks Trading 47",
+      "address": {
+        "street": "386 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0047"
+    },
+    "billing_address": {
+      "street": "386 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "457 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-001",
+        "quantity": "8",
+        "unit_price": "416.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "333.21",
+        "total": "3665.29"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-002",
+        "quantity": "13",
+        "unit_price": "90.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "118.13",
+        "total": "1299.44"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-003",
+        "quantity": "12",
+        "unit_price": "511.18",
+        "discount": {
+          "amount": "306.71",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "582.75",
+        "total": "6410.20"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-004",
+        "quantity": "1",
+        "unit_price": "194.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "19.48",
+        "total": "214.29"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-005",
+        "quantity": "1",
+        "unit_price": "520.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "52.10",
+        "total": "573.06"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-006",
+        "quantity": "15",
+        "unit_price": "29.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "44.94",
+        "total": "494.34"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-06-007",
+        "quantity": "15",
+        "unit_price": "205.71",
+        "discount": {
+          "amount": "154.28",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "293.14",
+        "total": "3224.51"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-06-008",
+        "quantity": "7",
+        "unit_price": "536.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "375.82",
+        "total": "4133.98"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-009",
+        "quantity": "8",
+        "unit_price": "168.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "134.81",
+        "total": "1482.89"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-010",
+        "quantity": "13",
+        "unit_price": "426.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "554.39",
+        "total": "6098.24"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-011",
+        "quantity": "5",
+        "unit_price": "236.44",
+        "discount": {
+          "amount": "59.11",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "112.31",
+        "total": "1235.40"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-012",
+        "quantity": "14",
+        "unit_price": "432.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "605.14",
+        "total": "6656.50"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "32261.92",
+        "amount": "3226.22"
+      }
+    ],
+    "subtotal": "32268.92",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3226.22",
+    "grand_total": "35488.14",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "subtotal",
+      "intended": "32261.92",
+      "displayed": "32268.92"
+    }
+  ],
+  "image_degradations": [
+    {
+      "name": "skew",
+      "value": 3
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "subtotal",
+      "message": null
+    }
+  ]
+}

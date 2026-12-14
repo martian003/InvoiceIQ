@@ -1,0 +1,631 @@
+{
+  "document_id": "doc-0143",
+  "document_path": "documents/doc-0143.png",
+  "annotation_path": "annotations/doc-0143.json",
+  "format": "png",
+  "category": "discounted",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0143",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 135389,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nBill to Document Supplier\nExample Mcmillan Trading 143 No. IQ-00143 Synthetic DarkKhaki Supply 143\n780 Example Road Issued 2025-05-01 853 Sample Avenue\nSample Town Due 2025-06-30 Demo City\nUnited Kingdom Order PO-2942 United Kingdom\nDEMO-C-0143 DEMO-V-0143\nShip to\n674 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nCable tray 5 323.98 IQ-02-001 0.00 1943.88\nArchive box 9 237.17 IQ-02-002 0.00 2561.44\nPacking rolls 13 466.28 IQ-02-003 303.08 6910.27\nDesk organizer 9 146.65 IQ-02-004 0.00 1583.82\nCable tray 9 47.18 IQ-02-005 0.00 509.54\nCable tray 3 275.08 IQ-02-006 0.00 990.29\nArchive box 9 266.88 IQ-02-007 120.10 2738.18\nDesk organizer 6 147.46 IQ-02-008 0.00 1061.71\nPacking rolls 11 220.00 IQ-02-009 0.00 2904.00\nDesk organizer 6 194.89 IQ-02-010 0.00 1403.21\nCable tray 13 407.69 IQ-02-011 265.00 6041.96\nSubtotal (excl. tax) 23873.59\nInvoice discount 954.94\nShipping 0.00\nGrand total 27693.36\nPayment\nNet 60 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00143",
+      "invoice_date": "2025-05-01",
+      "due_date": "2025-06-30",
+      "purchase_order": "PO-2942"
+    },
+    "vendor": {
+      "name": "Synthetic DarkKhaki Supply 143",
+      "address": {
+        "street": "853 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0143"
+    },
+    "customer": {
+      "name": "Example Mcmillan Trading 143",
+      "address": {
+        "street": "780 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0143"
+    },
+    "billing_address": {
+      "street": "780 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "674 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-001",
+        "quantity": "5",
+        "unit_price": "323.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "323.98",
+        "total": "1943.88"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-02-002",
+        "quantity": "9",
+        "unit_price": "237.17",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "426.91",
+        "total": "2561.44"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-003",
+        "quantity": "13",
+        "unit_price": "466.28",
+        "discount": {
+          "amount": "303.08",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1151.71",
+        "total": "6910.27"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-004",
+        "quantity": "9",
+        "unit_price": "146.65",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "263.97",
+        "total": "1583.82"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-005",
+        "quantity": "9",
+        "unit_price": "47.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "84.92",
+        "total": "509.54"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-006",
+        "quantity": "3",
+        "unit_price": "275.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "165.05",
+        "total": "990.29"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-02-007",
+        "quantity": "9",
+        "unit_price": "266.88",
+        "discount": {
+          "amount": "120.10",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "456.36",
+        "total": "2738.18"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-008",
+        "quantity": "6",
+        "unit_price": "147.46",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "176.95",
+        "total": "1061.71"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-009",
+        "quantity": "11",
+        "unit_price": "220.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "484.00",
+        "total": "2904.00"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-010",
+        "quantity": "6",
+        "unit_price": "194.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "233.87",
+        "total": "1403.21"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-011",
+        "quantity": "13",
+        "unit_price": "407.69",
+        "discount": {
+          "amount": "265.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1006.99",
+        "total": "6041.96"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "23873.59",
+        "amount": "4774.71"
+      }
+    ],
+    "subtotal": "23873.59",
+    "discount": {
+      "amount": "954.94",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "4774.71",
+    "grand_total": "27693.36",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00143",
+      "invoice_date": "2025-05-01",
+      "due_date": "2025-06-30",
+      "purchase_order": "PO-2942"
+    },
+    "vendor": {
+      "name": "Synthetic DarkKhaki Supply 143",
+      "address": {
+        "street": "853 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0143"
+    },
+    "customer": {
+      "name": "Example Mcmillan Trading 143",
+      "address": {
+        "street": "780 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0143"
+    },
+    "billing_address": {
+      "street": "780 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "674 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-001",
+        "quantity": "5",
+        "unit_price": "323.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1943.88"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-02-002",
+        "quantity": "9",
+        "unit_price": "237.17",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2561.44"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-003",
+        "quantity": "13",
+        "unit_price": "466.28",
+        "discount": {
+          "amount": "303.08",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "6910.27"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-004",
+        "quantity": "9",
+        "unit_price": "146.65",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1583.82"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-005",
+        "quantity": "9",
+        "unit_price": "47.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "509.54"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-006",
+        "quantity": "3",
+        "unit_price": "275.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "990.29"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-02-007",
+        "quantity": "9",
+        "unit_price": "266.88",
+        "discount": {
+          "amount": "120.10",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2738.18"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-008",
+        "quantity": "6",
+        "unit_price": "147.46",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1061.71"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-02-009",
+        "quantity": "11",
+        "unit_price": "220.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2904.00"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-02-010",
+        "quantity": "6",
+        "unit_price": "194.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1403.21"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-02-011",
+        "quantity": "13",
+        "unit_price": "407.69",
+        "discount": {
+          "amount": "265.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "6041.96"
+      }
+    ],
+    "taxes": null,
+    "subtotal": "23873.59",
+    "discount": {
+      "amount": "954.94",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": null,
+    "grand_total": "27693.36",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "taxes",
+    "total_tax",
+    "line_items.0.tax_amount",
+    "line_items.0.tax_rate",
+    "line_items.1.tax_amount",
+    "line_items.1.tax_rate",
+    "line_items.2.tax_amount",
+    "line_items.2.tax_rate",
+    "line_items.3.tax_amount",
+    "line_items.3.tax_rate",
+    "line_items.4.tax_amount",
+    "line_items.4.tax_rate",
+    "line_items.5.tax_amount",
+    "line_items.5.tax_rate",
+    "line_items.6.tax_amount",
+    "line_items.6.tax_rate",
+    "line_items.7.tax_amount",
+    "line_items.7.tax_rate",
+    "line_items.8.tax_amount",
+    "line_items.8.tax_rate",
+    "line_items.9.tax_amount",
+    "line_items.9.tax_rate",
+    "line_items.10.tax_amount",
+    "line_items.10.tax_rate"
+  ],
+  "corruptions": [],
+  "image_degradations": [
+    {
+      "name": "reduced_contrast",
+      "value": 0.55
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "taxes",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "total_tax",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.3.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.3.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.4.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.4.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.5.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.5.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.6.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.6.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.7.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.7.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.8.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.8.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.9.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.9.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.10.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.10.tax_rate",
+      "message": null
+    }
+  ]
+}

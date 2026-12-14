@@ -1,0 +1,456 @@
+{
+  "document_id": "doc-0116",
+  "document_path": "documents/doc-0116.pdf",
+  "annotation_path": "annotations/doc-0116.json",
+  "format": "digital_pdf",
+  "category": "discounted",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0116",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 4051,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Document Bill to\nSynthetic Chartreuse Supply 116 No. IQ-00116 Example Riley Trading 116\n926 Sample Avenue Issued 2025-04-27 686 Example Road\nDemo City Due 2025-06-11 Sample Town\nUnited States Order PO-2915 United States\nShip to\n281 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n5 IQ-15-001 Desk organizer 197.40 0.00 0.00 0 987.00\n2 IQ-15-002 Label cartridges 35.02 3.50 0.00 0 66.54\n10 IQ-15-003 Label cartridges 362.72 0.00 0.00 0 3627.20\n3 IQ-15-004 Packing rolls 38.22 0.00 0.00 0 114.66\n1 IQ-15-005 Archive box 282.73 0.00 0.00 0 282.73\n5 IQ-15-006 Cable tray 542.44 135.61 0.00 0 2576.59\n8 IQ-15-007 Archive box 133.35 0.00 0.00 0 1066.80\n1 IQ-15-008 Desk organizer 138.12 0.00 0.00 0 138.12\n11 IQ-15-009 Archive box 193.74 0.00 0.00 0 2131.14\n8 IQ-15-010 Archive box 555.47 222.19 0.00 0 4221.57\n5 IQ-15-011 Label cartridges 516.87 0.00 0.00 0 2584.35\nSubtotal (excl. tax) 17796.70\nInvoice discount 711.87\nShipping 0.00\nTotal tax 0.00\nGrand total 17084.83\nPayment\nNet 45 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00116",
+      "invoice_date": "2025-04-27",
+      "due_date": "2025-06-11",
+      "purchase_order": "PO-2915"
+    },
+    "vendor": {
+      "name": "Synthetic Chartreuse Supply 116",
+      "address": {
+        "street": "926 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Riley Trading 116",
+      "address": {
+        "street": "686 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "686 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "281 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-15-001",
+        "quantity": "5",
+        "unit_price": "197.40",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "987.00"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-002",
+        "quantity": "2",
+        "unit_price": "35.02",
+        "discount": {
+          "amount": "3.50",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "66.54"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-003",
+        "quantity": "10",
+        "unit_price": "362.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3627.20"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-004",
+        "quantity": "3",
+        "unit_price": "38.22",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "114.66"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-005",
+        "quantity": "1",
+        "unit_price": "282.73",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "282.73"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-006",
+        "quantity": "5",
+        "unit_price": "542.44",
+        "discount": {
+          "amount": "135.61",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2576.59"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-007",
+        "quantity": "8",
+        "unit_price": "133.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1066.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-15-008",
+        "quantity": "1",
+        "unit_price": "138.12",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "138.12"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-009",
+        "quantity": "11",
+        "unit_price": "193.74",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2131.14"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-010",
+        "quantity": "8",
+        "unit_price": "555.47",
+        "discount": {
+          "amount": "222.19",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4221.57"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-011",
+        "quantity": "5",
+        "unit_price": "516.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2584.35"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "17796.70",
+    "discount": {
+      "amount": "711.87",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "17084.83",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00116",
+      "invoice_date": "2025-04-27",
+      "due_date": "2025-06-11",
+      "purchase_order": "PO-2915"
+    },
+    "vendor": {
+      "name": "Synthetic Chartreuse Supply 116",
+      "address": {
+        "street": "926 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Riley Trading 116",
+      "address": {
+        "street": "686 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "686 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "281 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-15-001",
+        "quantity": "5",
+        "unit_price": "197.40",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "987.00"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-002",
+        "quantity": "2",
+        "unit_price": "35.02",
+        "discount": {
+          "amount": "3.50",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "66.54"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-003",
+        "quantity": "10",
+        "unit_price": "362.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3627.20"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-004",
+        "quantity": "3",
+        "unit_price": "38.22",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "114.66"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-005",
+        "quantity": "1",
+        "unit_price": "282.73",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "282.73"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-006",
+        "quantity": "5",
+        "unit_price": "542.44",
+        "discount": {
+          "amount": "135.61",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2576.59"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-007",
+        "quantity": "8",
+        "unit_price": "133.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1066.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-15-008",
+        "quantity": "1",
+        "unit_price": "138.12",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "138.12"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-009",
+        "quantity": "11",
+        "unit_price": "193.74",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2131.14"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-010",
+        "quantity": "8",
+        "unit_price": "555.47",
+        "discount": {
+          "amount": "222.19",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4221.57"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-011",
+        "quantity": "5",
+        "unit_price": "516.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2584.35"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "17796.70",
+    "discount": {
+      "amount": "711.87",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "17084.83",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

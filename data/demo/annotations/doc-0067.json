@@ -1,0 +1,446 @@
+{
+  "document_id": "doc-0067",
+  "document_path": "documents/doc-0067.pdf",
+  "annotation_path": "annotations/doc-0067.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0067",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3153,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic Wheat Supply 67 Example Sellers Trading 67 No. IQ-00067\n560 Sample Avenue 412 Example Road\nDemo City Sample Town Due 2024-05-16\nIreland Ireland Order PO-2866\nDEMO-V-0067 DEMO-C-0067\nShip to\n551 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nLabel cartridges 2 IQ-06-001 32.18 0.00 5 3.22 67.58\nArchive box 6 IQ-06-002 461.50 0.00 5 138.45 2907.45\nArchive box 9 IQ-06-003 41.98 18.89 5 17.95 376.88\nArchive box 15 IQ-06-004 311.87 0.00 5 233.90 4911.95\nDesk organizer 5 IQ-06-005 270.45 0.00 5 67.61 1419.86\nLabel cartridges 13 IQ-06-006 91.25 0.00 5 59.31 1245.56\nLabel cartridges 6 IQ-06-007 253.16 75.95 5 72.15 1515.16\nLabel cartridges 14 IQ-06-008 249.89 0.00 5 174.92 3673.38\nCable tray 2 IQ-06-009 449.93 0.00 5 44.99 944.85\nPacking rolls 3 IQ-06-010 430.80 0.00 5 64.62 1357.02\nPayment Subtotal (excl. tax) 17542.57\nNet 15 / Direct debit\nInvoice discount 701.70\nShipping 6.21\nVAT 5% on 17542.57 877.12\nTotal tax 877.12\nGrand total 17724.20\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00067",
+      "invoice_date": "2024-05-01",
+      "due_date": "2024-05-16",
+      "purchase_order": "PO-2866"
+    },
+    "vendor": {
+      "name": "Synthetic Wheat Supply 67",
+      "address": {
+        "street": "560 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0067"
+    },
+    "customer": {
+      "name": "Example Sellers Trading 67",
+      "address": {
+        "street": "412 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0067"
+    },
+    "billing_address": {
+      "street": "412 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "551 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-001",
+        "quantity": "2",
+        "unit_price": "32.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "3.22",
+        "total": "67.58"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-002",
+        "quantity": "6",
+        "unit_price": "461.50",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "138.45",
+        "total": "2907.45"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-003",
+        "quantity": "9",
+        "unit_price": "41.98",
+        "discount": {
+          "amount": "18.89",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "17.95",
+        "total": "376.88"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-004",
+        "quantity": "15",
+        "unit_price": "311.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "233.90",
+        "total": "4911.95"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-005",
+        "quantity": "5",
+        "unit_price": "270.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "67.61",
+        "total": "1419.86"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-006",
+        "quantity": "13",
+        "unit_price": "91.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "59.31",
+        "total": "1245.56"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-007",
+        "quantity": "6",
+        "unit_price": "253.16",
+        "discount": {
+          "amount": "75.95",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "72.15",
+        "total": "1515.16"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-008",
+        "quantity": "14",
+        "unit_price": "249.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "174.92",
+        "total": "3673.38"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-06-009",
+        "quantity": "2",
+        "unit_price": "449.93",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "44.99",
+        "total": "944.85"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-010",
+        "quantity": "3",
+        "unit_price": "430.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "64.62",
+        "total": "1357.02"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "17542.57",
+        "amount": "877.12"
+      }
+    ],
+    "subtotal": "17542.57",
+    "discount": {
+      "amount": "701.70",
+      "rate": null
+    },
+    "shipping": "6.21",
+    "total_tax": "877.12",
+    "grand_total": "17724.20",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00067",
+      "invoice_date": null,
+      "due_date": "2024-05-16",
+      "purchase_order": "PO-2866"
+    },
+    "vendor": {
+      "name": "Synthetic Wheat Supply 67",
+      "address": {
+        "street": "560 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0067"
+    },
+    "customer": {
+      "name": "Example Sellers Trading 67",
+      "address": {
+        "street": "412 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0067"
+    },
+    "billing_address": {
+      "street": "412 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "551 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-001",
+        "quantity": "2",
+        "unit_price": "32.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "3.22",
+        "total": "67.58"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-002",
+        "quantity": "6",
+        "unit_price": "461.50",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "138.45",
+        "total": "2907.45"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-003",
+        "quantity": "9",
+        "unit_price": "41.98",
+        "discount": {
+          "amount": "18.89",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "17.95",
+        "total": "376.88"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-004",
+        "quantity": "15",
+        "unit_price": "311.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "233.90",
+        "total": "4911.95"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-06-005",
+        "quantity": "5",
+        "unit_price": "270.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "67.61",
+        "total": "1419.86"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-006",
+        "quantity": "13",
+        "unit_price": "91.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "59.31",
+        "total": "1245.56"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-007",
+        "quantity": "6",
+        "unit_price": "253.16",
+        "discount": {
+          "amount": "75.95",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "72.15",
+        "total": "1515.16"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-06-008",
+        "quantity": "14",
+        "unit_price": "249.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "174.92",
+        "total": "3673.38"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-06-009",
+        "quantity": "2",
+        "unit_price": "449.93",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "44.99",
+        "total": "944.85"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-010",
+        "quantity": "3",
+        "unit_price": "430.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "64.62",
+        "total": "1357.02"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "17542.57",
+        "amount": "877.12"
+      }
+    ],
+    "subtotal": "17542.57",
+    "discount": {
+      "amount": "701.70",
+      "rate": null
+    },
+    "shipping": "6.21",
+    "total_tax": "877.12",
+    "grand_total": "17724.20",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.invoice_date"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.invoice_date",
+      "message": null
+    }
+  ]
+}

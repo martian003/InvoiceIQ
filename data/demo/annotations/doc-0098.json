@@ -1,0 +1,300 @@
+{
+  "document_id": "doc-0098",
+  "document_path": "documents/doc-0098.pdf",
+  "annotation_path": "annotations/doc-0098.json",
+  "format": "digital_pdf",
+  "category": "discounted",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0098",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2947,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nBill to Supplier Document\nExample Brown Trading 98 Synthetic DarkGreen Supply 98 No. IQ-00098\n618 Example Road 663 Sample Avenue Issued 2024-09-03\nSample Town Demo City Due 2024-10-18\nUnited States United States Order PO-2897\nShip to\n82 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nCable tray IQ-17-001 4 341.81 0 0.00 0.00 1367.24\nLabel cartridges IQ-17-002 9 126.13 0 0.00 0.00 1135.17\nArchive box IQ-17-003 5 425.97 0 0.00 0.00 2129.85\nDesk organizer IQ-17-004 13 522.71 0 0.00 339.76 6455.47\nArchive box IQ-17-005 8 255.39 0 0.00 0.00 2043.12\nSubtotal (excl. tax) 13130.85 Payment\nNet 45 / Direct debit\nInvoice discount 525.23\nShipping 0.00\nTotal tax 0.00\nGrand total 12605.62\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00098",
+      "invoice_date": "2024-09-03",
+      "due_date": "2024-10-18",
+      "purchase_order": "PO-2897"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGreen Supply 98",
+      "address": {
+        "street": "663 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Brown Trading 98",
+      "address": {
+        "street": "618 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "618 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "82 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-001",
+        "quantity": "4",
+        "unit_price": "341.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1367.24"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-002",
+        "quantity": "9",
+        "unit_price": "126.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1135.17"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-003",
+        "quantity": "5",
+        "unit_price": "425.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2129.85"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-004",
+        "quantity": "13",
+        "unit_price": "522.71",
+        "discount": {
+          "amount": "339.76",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6455.47"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-005",
+        "quantity": "8",
+        "unit_price": "255.39",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2043.12"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "13130.85",
+    "discount": {
+      "amount": "525.23",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "12605.62",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00098",
+      "invoice_date": "2024-09-03",
+      "due_date": "2024-10-18",
+      "purchase_order": "PO-2897"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGreen Supply 98",
+      "address": {
+        "street": "663 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Brown Trading 98",
+      "address": {
+        "street": "618 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "618 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "82 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-001",
+        "quantity": "4",
+        "unit_price": "341.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1367.24"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-002",
+        "quantity": "9",
+        "unit_price": "126.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1135.17"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-003",
+        "quantity": "5",
+        "unit_price": "425.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2129.85"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-004",
+        "quantity": "13",
+        "unit_price": "522.71",
+        "discount": {
+          "amount": "339.76",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6455.47"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-005",
+        "quantity": "8",
+        "unit_price": "255.39",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2043.12"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "13130.85",
+    "discount": {
+      "amount": "525.23",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "12605.62",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

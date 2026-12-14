@@ -1,0 +1,274 @@
+{
+  "document_id": "doc-0148",
+  "document_path": "documents/doc-0148.png",
+  "annotation_path": "annotations/doc-0148.json",
+  "format": "png",
+  "category": "product_purchase",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0148",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 86791,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Document Bill to\nSynthetic GreenYellow Supply 148 No. IQ-00148 Example Watts Trading 148\n803 Sample Avenue Issued 2025-04-01 322 Example Road\nDemo City Due 2025-05-01 Sample Town\nUnited States Order PO-2947 United States\nShip to\n508 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n12 IQ-07-001 Label cartridges 487.34 0.00 0.00 0 5848.08\n5 IQ-07-002 Packing rolls 553.07 138.27 0.00 0 2627.08\n3 IQ-07-003 Packing rolls 447.86 0.00 0.00 0 1343.58\n15 IQ-07-004 Label cartridges 317.04 0.00 0.00 0 4755.60\nSubtotal (excl. tax) 14574.34\nInvoice discount 0.00\nShipping 23.59\nTotal tax 0.00\nGrand total 14597.93\nPayment\nNet 30 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00148",
+      "invoice_date": "2025-04-01",
+      "due_date": "2025-05-01",
+      "purchase_order": "PO-2947"
+    },
+    "vendor": {
+      "name": "Synthetic GreenYellow Supply 148",
+      "address": {
+        "street": "803 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Watts Trading 148",
+      "address": {
+        "street": "322 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "322 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "508 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-07-001",
+        "quantity": "12",
+        "unit_price": "487.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5848.08"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-07-002",
+        "quantity": "5",
+        "unit_price": "553.07",
+        "discount": {
+          "amount": "138.27",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2627.08"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-07-003",
+        "quantity": "3",
+        "unit_price": "447.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1343.58"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-07-004",
+        "quantity": "15",
+        "unit_price": "317.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4755.60"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "14574.34",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "23.59",
+    "total_tax": "0.00",
+    "grand_total": "14597.93",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00148",
+      "invoice_date": "2025-04-01",
+      "due_date": "2025-05-01",
+      "purchase_order": "PO-2947"
+    },
+    "vendor": {
+      "name": "Synthetic GreenYellow Supply 148",
+      "address": {
+        "street": "803 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Watts Trading 148",
+      "address": {
+        "street": "322 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "322 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "508 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-07-001",
+        "quantity": "12",
+        "unit_price": "487.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5848.08"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-07-002",
+        "quantity": "5",
+        "unit_price": "553.07",
+        "discount": {
+          "amount": "138.27",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2627.08"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-07-003",
+        "quantity": "3",
+        "unit_price": "447.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1343.58"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-07-004",
+        "quantity": "15",
+        "unit_price": "317.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4755.60"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "14574.34",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "23.59",
+    "total_tax": "0.00",
+    "grand_total": "14597.93",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

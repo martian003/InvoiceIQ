@@ -1,0 +1,222 @@
+{
+  "document_id": "doc-0038",
+  "document_path": "documents/doc-0038.pdf",
+  "annotation_path": "annotations/doc-0038.json",
+  "format": "digital_pdf",
+  "category": "international_commercial",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0038",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2707,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nDocument Supplier Bill to\nNo. IQ-00038 Synthetic PaleGoldenRod Supply 38 Example Adams Trading 38\nIssued 2025-08-16 707 Sample Avenue 956 Example Road\nDue 2025-09-30 Demo City Sample Town\nOrder PO-2837 United States United States\nShip to\n913 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-17-001 Label cartridges 508.99 3 0 0.00 0.00 1526.97\nIQ-17-002 Cable tray 496.93 8 0 0.00 0.00 3975.44\nSubtotal (excl. tax) 5502.41 Payment\nNet 45 / Direct debit\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 5502.41\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00038",
+      "invoice_date": "2025-08-16",
+      "due_date": "2025-09-30",
+      "purchase_order": "PO-2837"
+    },
+    "vendor": {
+      "name": "Synthetic PaleGoldenRod Supply 38",
+      "address": {
+        "street": "707 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Adams Trading 38",
+      "address": {
+        "street": "956 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "956 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "913 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-001",
+        "quantity": "3",
+        "unit_price": "508.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1526.97"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-002",
+        "quantity": "8",
+        "unit_price": "496.93",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3975.44"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "5502.41",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "5502.41",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00038",
+      "invoice_date": "2025-08-16",
+      "due_date": "2025-09-30",
+      "purchase_order": "PO-2837"
+    },
+    "vendor": {
+      "name": "Synthetic PaleGoldenRod Supply 38",
+      "address": {
+        "street": "707 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Adams Trading 38",
+      "address": {
+        "street": "956 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "956 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "913 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-001",
+        "quantity": "3",
+        "unit_price": "508.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1526.97"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-002",
+        "quantity": "8",
+        "unit_price": "496.93",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3975.44"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "5502.41",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "5502.41",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

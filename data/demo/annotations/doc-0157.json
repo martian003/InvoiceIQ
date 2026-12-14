@@ -1,0 +1,264 @@
+{
+  "document_id": "doc-0157",
+  "document_path": "documents/doc-0157.pdf",
+  "annotation_path": "annotations/doc-0157.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0157",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2805,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic Pink Supply 157 Example Hoffman Trading 157 No. IQ-00157\n279 Sample Avenue 237 Example Road\nDemo City Sample Town Due 2024-03-31\nUnited Kingdom United Kingdom Order PO-2956\nDEMO-V-0157 DEMO-C-0157\nShip to\n389 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nArchive box IQ-16-001 7 419.22 146.73 5 139.39 2927.20\nDesk organizer IQ-16-002 13 62.19 0.00 5 40.42 848.89\nLabel cartridges IQ-16-003 8 395.87 0.00 5 158.35 3325.31\nSubtotal (excl. tax) 6763.24\nInvoice discount 270.53\nShipping 4.27\nVAT 5% on 6763.24 338.16\nTotal tax 338.16\nGrand total 6835.14\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00157",
+      "invoice_date": "2024-03-31",
+      "due_date": "2024-03-31",
+      "purchase_order": "PO-2956"
+    },
+    "vendor": {
+      "name": "Synthetic Pink Supply 157",
+      "address": {
+        "street": "279 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0157"
+    },
+    "customer": {
+      "name": "Example Hoffman Trading 157",
+      "address": {
+        "street": "237 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0157"
+    },
+    "billing_address": {
+      "street": "237 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "389 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-001",
+        "quantity": "7",
+        "unit_price": "419.22",
+        "discount": {
+          "amount": "146.73",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "139.39",
+        "total": "2927.20"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-002",
+        "quantity": "13",
+        "unit_price": "62.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "40.42",
+        "total": "848.89"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-16-003",
+        "quantity": "8",
+        "unit_price": "395.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "158.35",
+        "total": "3325.31"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "6763.24",
+        "amount": "338.16"
+      }
+    ],
+    "subtotal": "6763.24",
+    "discount": {
+      "amount": "270.53",
+      "rate": null
+    },
+    "shipping": "4.27",
+    "total_tax": "338.16",
+    "grand_total": "6835.14",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00157",
+      "invoice_date": null,
+      "due_date": "2024-03-31",
+      "purchase_order": "PO-2956"
+    },
+    "vendor": {
+      "name": "Synthetic Pink Supply 157",
+      "address": {
+        "street": "279 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0157"
+    },
+    "customer": {
+      "name": "Example Hoffman Trading 157",
+      "address": {
+        "street": "237 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0157"
+    },
+    "billing_address": {
+      "street": "237 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "389 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-001",
+        "quantity": "7",
+        "unit_price": "419.22",
+        "discount": {
+          "amount": "146.73",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "139.39",
+        "total": "2927.20"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-002",
+        "quantity": "13",
+        "unit_price": "62.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "40.42",
+        "total": "848.89"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-16-003",
+        "quantity": "8",
+        "unit_price": "395.87",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "158.35",
+        "total": "3325.31"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "6763.24",
+        "amount": "338.16"
+      }
+    ],
+    "subtotal": "6763.24",
+    "discount": {
+      "amount": "270.53",
+      "rate": null
+    },
+    "shipping": "4.27",
+    "total_tax": "338.16",
+    "grand_total": "6835.14",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.invoice_date"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.invoice_date",
+      "message": null
+    }
+  ]
+}

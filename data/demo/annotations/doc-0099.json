@@ -1,0 +1,1206 @@
+{
+  "document_id": "doc-0099",
+  "document_path": "documents/doc-0099.pdf",
+  "annotation_path": "annotations/doc-0099.json",
+  "format": "digital_pdf",
+  "category": "multi_page",
+  "template_id": "studio",
+  "page_count": 3,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0099",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 7628,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic MediumSlateBlue Supply 99 Example Mcbride Trading 99 No. IQ-00099\n12 Sample Avenue 55 Example Road Issued 2024-08-21\nDemo City Sample Town Due 2024-10-20\nIreland Ireland Order PO-2898\nDEMO-V-0099 DEMO-C-0099\nShip to\n889 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nDesk organizer 15 IQ-18-001 209.90 0.00 5 149.93 3148.50\nCable tray 7 IQ-18-002 566.64 0.00 5 188.88 3966.48\nCable tray 7 IQ-18-003 241.97 84.69 5 76.62 1609.10\nLabel cartridges 11 IQ-18-004 115.72 0.00 5 60.62 1272.92\nArchive box 13 IQ-18-005 50.33 0.00 5 31.16 654.29\nArchive box 10 IQ-18-006 46.75 0.00 5 22.26 467.50\nArchive box 5 IQ-18-007 143.88 35.97 5 32.54 683.43\nLabel cartridges 15 IQ-18-008 42.12 0.00 5 30.09 631.80\nCable tray 9 IQ-18-009 190.25 0.00 5 81.54 1712.25\nLabel cartridges 13 IQ-18-010 274.75 0.00 5 170.08 3571.75\nArchive box 12 IQ-18-011 266.13 159.68 5 144.47 3033.88\nCable tray 11 IQ-18-012 354.14 0.00 5 185.50 3895.54\nPacking rolls 10 IQ-18-013 102.56 0.00 5 48.84 1025.60\nArchive box 2 IQ-18-014 205.60 0.00 5 19.58 411.20\nItems continue on the next page\nInvoiceIQ / Synthetic sample 1 / 3",
+      "Invoice\nSupplier Bill to Document\nSynthetic MediumSlateBlue Supply 99 Example Mcbride Trading 99 No. IQ-00099\n12 Sample Avenue 55 Example Road Issued 2024-08-21\nDemo City Sample Town Due 2024-10-20\nIreland Ireland Order PO-2898\nDEMO-V-0099 DEMO-C-0099\nShip to\n889 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nDesk organizer 9 IQ-18-015 135.66 61.05 5 55.23 1159.89\nLabel cartridges 9 IQ-18-016 216.63 0.00 5 92.84 1949.67\nArchive box 10 IQ-18-017 418.19 0.00 5 199.14 4181.90\nLabel cartridges 5 IQ-18-018 460.38 0.00 5 109.61 2301.90\nDesk organizer 12 IQ-18-019 557.24 334.34 5 302.50 6352.54\nArchive box 1 IQ-18-020 162.72 0.00 5 7.75 162.72\nArchive box 15 IQ-18-021 287.24 0.00 5 205.17 4308.60\nCable tray 8 IQ-18-022 403.77 0.00 5 153.82 3230.16\nDesk organizer 1 IQ-18-023 205.19 10.26 5 9.28 194.93\nDesk organizer 2 IQ-18-024 10.80 0.00 5 1.03 21.60\nDesk organizer 12 IQ-18-025 9.93 0.00 5 5.67 119.16\nCable tray 8 IQ-18-026 229.71 0.00 5 87.51 1837.68\nPacking rolls 9 IQ-18-027 515.63 232.03 5 209.94 4408.64\nDesk organizer 3 IQ-18-028 246.20 0.00 5 35.17 738.60\nItems continue on the next page\nInvoiceIQ / Synthetic sample 2 / 3",
+      "Invoice\nSupplier Bill to Document\nSynthetic MediumSlateBlue Supply 99 Example Mcbride Trading 99 No. IQ-00099\n12 Sample Avenue 55 Example Road Issued 2024-08-21\nDemo City Sample Town Due 2024-10-20\nIreland Ireland Order PO-2898\nDEMO-V-0099 DEMO-C-0099\nShip to\n889 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nPacking rolls 12 IQ-18-029 514.41 0.00 5 293.95 6172.92\nArchive box 12 IQ-18-030 79.86 0.00 5 45.63 958.32\nLabel cartridges 6 IQ-18-031 531.44 159.43 5 144.25 3029.21\nArchive box 5 IQ-18-032 345.81 0.00 5 82.34 1729.05\nCable tray 5 IQ-18-033 469.32 0.00 5 111.74 2346.60\nLabel cartridges 11 IQ-18-034 53.00 0.00 5 27.76 583.00\nPacking rolls 8 IQ-18-035 337.24 134.90 5 122.05 2563.02\nCable tray 1 IQ-18-036 329.92 0.00 5 15.71 329.92\nDesk organizer 3 IQ-18-037 243.46 0.00 5 34.78 730.38\nArchive box 5 IQ-18-038 509.30 0.00 5 121.26 2546.50\nArchive box 15 IQ-18-039 378.61 283.96 5 256.91 5395.19\nPayment Subtotal (excl. tax) 79463.19\nNet 60 / Bank transfer\nInvoice discount 0.00\nShipping 0.00\nVAT 5% on 79463.19 3973.15\nTotal tax 3973.15\nGrand total 83443.34\nInvoiceIQ / Synthetic sample 3 / 3"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00099",
+      "invoice_date": "2024-08-21",
+      "due_date": "2024-10-20",
+      "purchase_order": "PO-2898"
+    },
+    "vendor": {
+      "name": "Synthetic MediumSlateBlue Supply 99",
+      "address": {
+        "street": "12 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0099"
+    },
+    "customer": {
+      "name": "Example Mcbride Trading 99",
+      "address": {
+        "street": "55 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0099"
+    },
+    "billing_address": {
+      "street": "55 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "889 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-001",
+        "quantity": "15",
+        "unit_price": "209.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "149.93",
+        "total": "3148.50"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-002",
+        "quantity": "7",
+        "unit_price": "566.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "188.88",
+        "total": "3966.48"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-003",
+        "quantity": "7",
+        "unit_price": "241.97",
+        "discount": {
+          "amount": "84.69",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "76.62",
+        "total": "1609.10"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-004",
+        "quantity": "11",
+        "unit_price": "115.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "60.62",
+        "total": "1272.92"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-005",
+        "quantity": "13",
+        "unit_price": "50.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "31.16",
+        "total": "654.29"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-006",
+        "quantity": "10",
+        "unit_price": "46.75",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "22.26",
+        "total": "467.50"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-007",
+        "quantity": "5",
+        "unit_price": "143.88",
+        "discount": {
+          "amount": "35.97",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "32.54",
+        "total": "683.43"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-008",
+        "quantity": "15",
+        "unit_price": "42.12",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "30.09",
+        "total": "631.80"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-009",
+        "quantity": "9",
+        "unit_price": "190.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "81.54",
+        "total": "1712.25"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-010",
+        "quantity": "13",
+        "unit_price": "274.75",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "170.08",
+        "total": "3571.75"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-011",
+        "quantity": "12",
+        "unit_price": "266.13",
+        "discount": {
+          "amount": "159.68",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "144.47",
+        "total": "3033.88"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-012",
+        "quantity": "11",
+        "unit_price": "354.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "185.50",
+        "total": "3895.54"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-013",
+        "quantity": "10",
+        "unit_price": "102.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "48.84",
+        "total": "1025.60"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-014",
+        "quantity": "2",
+        "unit_price": "205.60",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "19.58",
+        "total": "411.20"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-015",
+        "quantity": "9",
+        "unit_price": "135.66",
+        "discount": {
+          "amount": "61.05",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "55.23",
+        "total": "1159.89"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-016",
+        "quantity": "9",
+        "unit_price": "216.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "92.84",
+        "total": "1949.67"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-017",
+        "quantity": "10",
+        "unit_price": "418.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "199.14",
+        "total": "4181.90"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-018",
+        "quantity": "5",
+        "unit_price": "460.38",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "109.61",
+        "total": "2301.90"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-019",
+        "quantity": "12",
+        "unit_price": "557.24",
+        "discount": {
+          "amount": "334.34",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "302.50",
+        "total": "6352.54"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-020",
+        "quantity": "1",
+        "unit_price": "162.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "7.75",
+        "total": "162.72"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-021",
+        "quantity": "15",
+        "unit_price": "287.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "205.17",
+        "total": "4308.60"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-022",
+        "quantity": "8",
+        "unit_price": "403.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "153.82",
+        "total": "3230.16"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-023",
+        "quantity": "1",
+        "unit_price": "205.19",
+        "discount": {
+          "amount": "10.26",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "9.28",
+        "total": "194.93"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-024",
+        "quantity": "2",
+        "unit_price": "10.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "1.03",
+        "total": "21.60"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-025",
+        "quantity": "12",
+        "unit_price": "9.93",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "5.67",
+        "total": "119.16"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-026",
+        "quantity": "8",
+        "unit_price": "229.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "87.51",
+        "total": "1837.68"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-027",
+        "quantity": "9",
+        "unit_price": "515.63",
+        "discount": {
+          "amount": "232.03",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "209.94",
+        "total": "4408.64"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-028",
+        "quantity": "3",
+        "unit_price": "246.20",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "35.17",
+        "total": "738.60"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-029",
+        "quantity": "12",
+        "unit_price": "514.41",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "293.95",
+        "total": "6172.92"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-030",
+        "quantity": "12",
+        "unit_price": "79.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "45.63",
+        "total": "958.32"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-031",
+        "quantity": "6",
+        "unit_price": "531.44",
+        "discount": {
+          "amount": "159.43",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "144.25",
+        "total": "3029.21"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-032",
+        "quantity": "5",
+        "unit_price": "345.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "82.34",
+        "total": "1729.05"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-033",
+        "quantity": "5",
+        "unit_price": "469.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "111.74",
+        "total": "2346.60"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-034",
+        "quantity": "11",
+        "unit_price": "53.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "27.76",
+        "total": "583.00"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-035",
+        "quantity": "8",
+        "unit_price": "337.24",
+        "discount": {
+          "amount": "134.90",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "122.05",
+        "total": "2563.02"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-036",
+        "quantity": "1",
+        "unit_price": "329.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "15.71",
+        "total": "329.92"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-037",
+        "quantity": "3",
+        "unit_price": "243.46",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "34.78",
+        "total": "730.38"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-038",
+        "quantity": "5",
+        "unit_price": "509.30",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "121.26",
+        "total": "2546.50"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-039",
+        "quantity": "15",
+        "unit_price": "378.61",
+        "discount": {
+          "amount": "283.96",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "256.91",
+        "total": "5395.19"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "79463.19",
+        "amount": "3973.15"
+      }
+    ],
+    "subtotal": "79463.19",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3973.15",
+    "grand_total": "83436.34",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00099",
+      "invoice_date": "2024-08-21",
+      "due_date": "2024-10-20",
+      "purchase_order": "PO-2898"
+    },
+    "vendor": {
+      "name": "Synthetic MediumSlateBlue Supply 99",
+      "address": {
+        "street": "12 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0099"
+    },
+    "customer": {
+      "name": "Example Mcbride Trading 99",
+      "address": {
+        "street": "55 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0099"
+    },
+    "billing_address": {
+      "street": "55 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "889 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-001",
+        "quantity": "15",
+        "unit_price": "209.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "149.93",
+        "total": "3148.50"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-002",
+        "quantity": "7",
+        "unit_price": "566.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "188.88",
+        "total": "3966.48"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-003",
+        "quantity": "7",
+        "unit_price": "241.97",
+        "discount": {
+          "amount": "84.69",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "76.62",
+        "total": "1609.10"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-004",
+        "quantity": "11",
+        "unit_price": "115.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "60.62",
+        "total": "1272.92"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-005",
+        "quantity": "13",
+        "unit_price": "50.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "31.16",
+        "total": "654.29"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-006",
+        "quantity": "10",
+        "unit_price": "46.75",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "22.26",
+        "total": "467.50"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-007",
+        "quantity": "5",
+        "unit_price": "143.88",
+        "discount": {
+          "amount": "35.97",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "32.54",
+        "total": "683.43"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-008",
+        "quantity": "15",
+        "unit_price": "42.12",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "30.09",
+        "total": "631.80"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-009",
+        "quantity": "9",
+        "unit_price": "190.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "81.54",
+        "total": "1712.25"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-010",
+        "quantity": "13",
+        "unit_price": "274.75",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "170.08",
+        "total": "3571.75"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-011",
+        "quantity": "12",
+        "unit_price": "266.13",
+        "discount": {
+          "amount": "159.68",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "144.47",
+        "total": "3033.88"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-012",
+        "quantity": "11",
+        "unit_price": "354.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "185.50",
+        "total": "3895.54"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-013",
+        "quantity": "10",
+        "unit_price": "102.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "48.84",
+        "total": "1025.60"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-014",
+        "quantity": "2",
+        "unit_price": "205.60",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "19.58",
+        "total": "411.20"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-015",
+        "quantity": "9",
+        "unit_price": "135.66",
+        "discount": {
+          "amount": "61.05",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "55.23",
+        "total": "1159.89"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-016",
+        "quantity": "9",
+        "unit_price": "216.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "92.84",
+        "total": "1949.67"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-017",
+        "quantity": "10",
+        "unit_price": "418.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "199.14",
+        "total": "4181.90"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-018",
+        "quantity": "5",
+        "unit_price": "460.38",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "109.61",
+        "total": "2301.90"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-019",
+        "quantity": "12",
+        "unit_price": "557.24",
+        "discount": {
+          "amount": "334.34",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "302.50",
+        "total": "6352.54"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-020",
+        "quantity": "1",
+        "unit_price": "162.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "7.75",
+        "total": "162.72"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-021",
+        "quantity": "15",
+        "unit_price": "287.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "205.17",
+        "total": "4308.60"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-022",
+        "quantity": "8",
+        "unit_price": "403.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "153.82",
+        "total": "3230.16"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-023",
+        "quantity": "1",
+        "unit_price": "205.19",
+        "discount": {
+          "amount": "10.26",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "9.28",
+        "total": "194.93"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-024",
+        "quantity": "2",
+        "unit_price": "10.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "1.03",
+        "total": "21.60"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-025",
+        "quantity": "12",
+        "unit_price": "9.93",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "5.67",
+        "total": "119.16"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-026",
+        "quantity": "8",
+        "unit_price": "229.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "87.51",
+        "total": "1837.68"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-027",
+        "quantity": "9",
+        "unit_price": "515.63",
+        "discount": {
+          "amount": "232.03",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "209.94",
+        "total": "4408.64"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-028",
+        "quantity": "3",
+        "unit_price": "246.20",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "35.17",
+        "total": "738.60"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-029",
+        "quantity": "12",
+        "unit_price": "514.41",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "293.95",
+        "total": "6172.92"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-030",
+        "quantity": "12",
+        "unit_price": "79.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "45.63",
+        "total": "958.32"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-031",
+        "quantity": "6",
+        "unit_price": "531.44",
+        "discount": {
+          "amount": "159.43",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "144.25",
+        "total": "3029.21"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-032",
+        "quantity": "5",
+        "unit_price": "345.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "82.34",
+        "total": "1729.05"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-033",
+        "quantity": "5",
+        "unit_price": "469.32",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "111.74",
+        "total": "2346.60"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-18-034",
+        "quantity": "11",
+        "unit_price": "53.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "27.76",
+        "total": "583.00"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-18-035",
+        "quantity": "8",
+        "unit_price": "337.24",
+        "discount": {
+          "amount": "134.90",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "122.05",
+        "total": "2563.02"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-18-036",
+        "quantity": "1",
+        "unit_price": "329.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "15.71",
+        "total": "329.92"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-037",
+        "quantity": "3",
+        "unit_price": "243.46",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "34.78",
+        "total": "730.38"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-038",
+        "quantity": "5",
+        "unit_price": "509.30",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "121.26",
+        "total": "2546.50"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-18-039",
+        "quantity": "15",
+        "unit_price": "378.61",
+        "discount": {
+          "amount": "283.96",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "256.91",
+        "total": "5395.19"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "79463.19",
+        "amount": "3973.15"
+      }
+    ],
+    "subtotal": "79463.19",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3973.15",
+    "grand_total": "83443.34",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "grand_total",
+      "intended": "83436.34",
+      "displayed": "83443.34"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "grand_total",
+      "message": null
+    }
+  ]
+}

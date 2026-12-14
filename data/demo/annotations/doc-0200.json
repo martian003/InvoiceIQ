@@ -1,0 +1,340 @@
+{
+  "document_id": "doc-0200",
+  "document_path": "documents/doc-0200.pdf",
+  "annotation_path": "annotations/doc-0200.json",
+  "format": "scanned_pdf",
+  "category": "wholesale",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0005",
+    "source_id": "doc-0005",
+    "relationship": "exact"
+  },
+  "size_bytes": 73734,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nSupplier Bill to Document\nSynthetic Peru Supply 05 Example Johnson Trading 05 No. IQ-00005\n516 Sample Avenue 419 Example Road Issued 2025-12-14\nDemo City Sample Town Due 2026-01-28\nIndia India Order PO-2804\nDEMO-V-0005 DEMO-C-0005\nShip to\n259 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nDesk organizer IQ-04-001 23 538.86 619.69 18 2119.34 13893.43\nDesk organizer IQ-04-002 51 149.72 0.00 18 1374.43 9010.15\nArchive box IQ-04-003 30 18.50 0.00 18 99.90 654.90\nCable tray IQ-04-004 43 313.88 0.00 18 2429.43 15926.27\nLabel cartridges IQ-04-005 21 300.96 316.01 18 1080.75 7084.90\nDesk organizer IQ-04-006 92 379.77 0.00 18 6288.99 41227.83\nSubtotal (excl. tax) 74404.64\nInvoice discount 0.00\nShipping 0.00\nIGST 18% on 74404.64 13392.84\nTotal tax 13392.84\nGrand total 87797.48\nPayment\nNet 45 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00005",
+      "invoice_date": "2025-12-14",
+      "due_date": "2026-01-28",
+      "purchase_order": "PO-2804"
+    },
+    "vendor": {
+      "name": "Synthetic Peru Supply 05",
+      "address": {
+        "street": "516 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0005"
+    },
+    "customer": {
+      "name": "Example Johnson Trading 05",
+      "address": {
+        "street": "419 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0005"
+    },
+    "billing_address": {
+      "street": "419 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "259 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-001",
+        "quantity": "23",
+        "unit_price": "538.86",
+        "discount": {
+          "amount": "619.69",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "2119.34",
+        "total": "13893.43"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-002",
+        "quantity": "51",
+        "unit_price": "149.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1374.43",
+        "total": "9010.15"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-04-003",
+        "quantity": "30",
+        "unit_price": "18.50",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "99.90",
+        "total": "654.90"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-04-004",
+        "quantity": "43",
+        "unit_price": "313.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "2429.43",
+        "total": "15926.27"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-04-005",
+        "quantity": "21",
+        "unit_price": "300.96",
+        "discount": {
+          "amount": "316.01",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1080.75",
+        "total": "7084.90"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-006",
+        "quantity": "92",
+        "unit_price": "379.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "6288.99",
+        "total": "41227.83"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "18",
+        "taxable_base": "74404.64",
+        "amount": "13392.84"
+      }
+    ],
+    "subtotal": "74404.64",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "13392.84",
+    "grand_total": "87797.48",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00005",
+      "invoice_date": "2025-12-14",
+      "due_date": "2026-01-28",
+      "purchase_order": "PO-2804"
+    },
+    "vendor": {
+      "name": "Synthetic Peru Supply 05",
+      "address": {
+        "street": "516 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0005"
+    },
+    "customer": {
+      "name": "Example Johnson Trading 05",
+      "address": {
+        "street": "419 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0005"
+    },
+    "billing_address": {
+      "street": "419 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "259 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-001",
+        "quantity": "23",
+        "unit_price": "538.86",
+        "discount": {
+          "amount": "619.69",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "2119.34",
+        "total": "13893.43"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-002",
+        "quantity": "51",
+        "unit_price": "149.72",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1374.43",
+        "total": "9010.15"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-04-003",
+        "quantity": "30",
+        "unit_price": "18.50",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "99.90",
+        "total": "654.90"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-04-004",
+        "quantity": "43",
+        "unit_price": "313.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "2429.43",
+        "total": "15926.27"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-04-005",
+        "quantity": "21",
+        "unit_price": "300.96",
+        "discount": {
+          "amount": "316.01",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1080.75",
+        "total": "7084.90"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-04-006",
+        "quantity": "92",
+        "unit_price": "379.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "6288.99",
+        "total": "41227.83"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "18",
+        "taxable_base": "74404.64",
+        "amount": "13392.84"
+      }
+    ],
+    "subtotal": "74404.64",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "13392.84",
+    "grand_total": "87797.48",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "exact_duplicate",
+      "outcome": "warning",
+      "field": null,
+      "message": null
+    }
+  ]
+}

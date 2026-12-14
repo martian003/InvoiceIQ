@@ -1,0 +1,430 @@
+{
+  "document_id": "doc-0152",
+  "document_path": "documents/doc-0152.pdf",
+  "annotation_path": "annotations/doc-0152.json",
+  "format": "scanned_pdf",
+  "category": "discounted",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0152",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 77940,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nDocument Supplier Bill to\nNo. IQ-00152 Synthetic Peru Supply 152 Example Calderon Trading 152\nIssued 2024-06-14 32 Sample Avenue 259 Example Road\nDue 2024-07-29 Demo City Sample Town\nOrder PO-2951 United States United States\nShip to\n54 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-11-001 1 Desk organizer 331.38 0 0.00 0.00 331.38\nIQ-11-002 8 Desk organizer 111.03 0 0.00 44.41 843.83\nIQ-11-003 2 Packing rolls 339.70 0 0.00 0.00 679.40\nIQ-11-004 4 Desk organizer 100.96 0 0.00 0.00 403.84\nIQ-11-005 3 Cable tray 239.88 0 0.00 0.00 719.64\nIQ-11-006 12 Archive box 537.89 0 0.00 322.73 6131.95\nIQ-11-007 11 Label cartridges 153.45 0 0.00 0.00 1687.95\nIQ-11-008 13 Archive box 218.91 0 0.00 0.00 2845.83\nIQ-11-009 8 Label cartridges 445.01 0 0.00 0.00 3560.08\nIQ-11-010 8 Cable tray 140.58 0 0.00 56.23 1068.41\nSubtotal (excl. tax) 18272.31 Payment\nNet 45 / Bank transfer\nInvoice discount 730.89\nShipping 0.00\nTotal tax 0.00\nGrand total 17541.42\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00152",
+      "invoice_date": "2024-06-14",
+      "due_date": "2024-07-29",
+      "purchase_order": "PO-2951"
+    },
+    "vendor": {
+      "name": "Synthetic Peru Supply 152",
+      "address": {
+        "street": "32 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Calderon Trading 152",
+      "address": {
+        "street": "259 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "259 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "54 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-001",
+        "quantity": "1",
+        "unit_price": "331.38",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "331.38"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-002",
+        "quantity": "8",
+        "unit_price": "111.03",
+        "discount": {
+          "amount": "44.41",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "843.83"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-003",
+        "quantity": "2",
+        "unit_price": "339.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "679.40"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-004",
+        "quantity": "4",
+        "unit_price": "100.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "403.84"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-005",
+        "quantity": "3",
+        "unit_price": "239.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "719.64"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-006",
+        "quantity": "12",
+        "unit_price": "537.89",
+        "discount": {
+          "amount": "322.73",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6131.95"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-007",
+        "quantity": "11",
+        "unit_price": "153.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1687.95"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-008",
+        "quantity": "13",
+        "unit_price": "218.91",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2845.83"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-009",
+        "quantity": "8",
+        "unit_price": "445.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3560.08"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-010",
+        "quantity": "8",
+        "unit_price": "140.58",
+        "discount": {
+          "amount": "56.23",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1068.41"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "18272.31",
+    "discount": {
+      "amount": "730.89",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "17541.42",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00152",
+      "invoice_date": "2024-06-14",
+      "due_date": "2024-07-29",
+      "purchase_order": "PO-2951"
+    },
+    "vendor": {
+      "name": "Synthetic Peru Supply 152",
+      "address": {
+        "street": "32 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Calderon Trading 152",
+      "address": {
+        "street": "259 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "259 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "54 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-001",
+        "quantity": "1",
+        "unit_price": "331.38",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "331.38"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-002",
+        "quantity": "8",
+        "unit_price": "111.03",
+        "discount": {
+          "amount": "44.41",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "843.83"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-003",
+        "quantity": "2",
+        "unit_price": "339.70",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "679.40"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-11-004",
+        "quantity": "4",
+        "unit_price": "100.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "403.84"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-005",
+        "quantity": "3",
+        "unit_price": "239.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "719.64"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-006",
+        "quantity": "12",
+        "unit_price": "537.89",
+        "discount": {
+          "amount": "322.73",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6131.95"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-007",
+        "quantity": "11",
+        "unit_price": "153.45",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1687.95"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-008",
+        "quantity": "13",
+        "unit_price": "218.91",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2845.83"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-009",
+        "quantity": "8",
+        "unit_price": "445.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3560.08"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-010",
+        "quantity": "8",
+        "unit_price": "140.58",
+        "discount": {
+          "amount": "56.23",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1068.41"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "18272.31",
+    "discount": {
+      "amount": "730.89",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "17541.42",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

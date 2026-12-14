@@ -1,0 +1,332 @@
+{
+  "document_id": "doc-0064",
+  "document_path": "documents/doc-0064.pdf",
+  "annotation_path": "annotations/doc-0064.json",
+  "format": "digital_pdf",
+  "category": "indian_gst",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0064",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3036,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nDocument Supplier Bill to\nNo. IQ-00064 Synthetic Tan Supply 64 Example Lynch Trading 64\nIssued 2024-11-10 425 Sample Avenue 712 Example Road\nDue 2024-11-25 Demo City Sample Town\nOrder PO-2863 India India\nDEMO-V-0064 DEMO-C-0064\nShip to\n524 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-03-001 6 Cable tray 200.38 12 128.82 0.00 1202.28\nIQ-03-002 12 Archive box 377.94 12 461.63 226.76 4308.52\nIQ-03-003 5 Packing rolls 430.89 12 230.83 0.00 2154.45\nIQ-03-004 12 Archive box 157.36 12 202.32 0.00 1888.32\nIQ-03-005 11 Label cartridges 79.97 12 94.25 0.00 879.67\nSubtotal (excl. tax) 9315.39 Payment\nNet 15 / Direct debit\nInvoice discount 0.00\nShipping 38.81\nCGST 6% on 9315.39 558.94\nSGST 6% on 9315.39 558.91\nTotal tax 1117.85\nGrand total 10479.05\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00064",
+      "invoice_date": "2024-11-10",
+      "due_date": "2024-11-25",
+      "purchase_order": "PO-2863"
+    },
+    "vendor": {
+      "name": "Synthetic Tan Supply 64",
+      "address": {
+        "street": "425 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0064"
+    },
+    "customer": {
+      "name": "Example Lynch Trading 64",
+      "address": {
+        "street": "712 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0064"
+    },
+    "billing_address": {
+      "street": "712 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "524 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-001",
+        "quantity": "6",
+        "unit_price": "200.38",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "128.82",
+        "total": "1202.28"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-002",
+        "quantity": "12",
+        "unit_price": "377.94",
+        "discount": {
+          "amount": "226.76",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "461.63",
+        "total": "4308.52"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-003",
+        "quantity": "5",
+        "unit_price": "430.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "230.83",
+        "total": "2154.45"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-004",
+        "quantity": "12",
+        "unit_price": "157.36",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "202.32",
+        "total": "1888.32"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-005",
+        "quantity": "11",
+        "unit_price": "79.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "94.25",
+        "total": "879.67"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "9315.39",
+        "amount": "558.94"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "9315.39",
+        "amount": "558.91"
+      }
+    ],
+    "subtotal": "9315.39",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "38.81",
+    "total_tax": "1117.85",
+    "grand_total": "10472.05",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00064",
+      "invoice_date": "2024-11-10",
+      "due_date": "2024-11-25",
+      "purchase_order": "PO-2863"
+    },
+    "vendor": {
+      "name": "Synthetic Tan Supply 64",
+      "address": {
+        "street": "425 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0064"
+    },
+    "customer": {
+      "name": "Example Lynch Trading 64",
+      "address": {
+        "street": "712 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0064"
+    },
+    "billing_address": {
+      "street": "712 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "524 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-03-001",
+        "quantity": "6",
+        "unit_price": "200.38",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "128.82",
+        "total": "1202.28"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-002",
+        "quantity": "12",
+        "unit_price": "377.94",
+        "discount": {
+          "amount": "226.76",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "461.63",
+        "total": "4308.52"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-03-003",
+        "quantity": "5",
+        "unit_price": "430.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "230.83",
+        "total": "2154.45"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-03-004",
+        "quantity": "12",
+        "unit_price": "157.36",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "202.32",
+        "total": "1888.32"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-03-005",
+        "quantity": "11",
+        "unit_price": "79.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "94.25",
+        "total": "879.67"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "6",
+        "taxable_base": "9315.39",
+        "amount": "558.94"
+      },
+      {
+        "name": "SGST",
+        "rate": "6",
+        "taxable_base": "9315.39",
+        "amount": "558.91"
+      }
+    ],
+    "subtotal": "9315.39",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "38.81",
+    "total_tax": "1117.85",
+    "grand_total": "10479.05",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "grand_total",
+      "intended": "10472.05",
+      "displayed": "10479.05"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "grand_total",
+      "message": null
+    }
+  ]
+}

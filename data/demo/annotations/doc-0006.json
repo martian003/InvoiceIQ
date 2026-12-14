@@ -1,0 +1,456 @@
+{
+  "document_id": "doc-0006",
+  "document_path": "documents/doc-0006.pdf",
+  "annotation_path": "annotations/doc-0006.json",
+  "format": "digital_pdf",
+  "category": "retail_receipt",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0006",
+    "source_id": null,
+    "relationship": "source"
+  },
+  "size_bytes": 3381,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nDocument Supplier Bill to\nNo. IQ-00006 Synthetic DarkGoldenRod Supply 06 Example Robinson Trading 06\nIssued 2025-04-05 779 Sample Avenue 263 Example Road\nDue 2025-04-05 Demo City Sample Town\nOrder PO-2805 United States United States\nShip to\n870 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-05-001 Archive box 6.13 12 0 0.00 0.00 73.56\nIQ-05-002 Desk organizer 281.12 13 0 0.00 0.00 3654.56\nIQ-05-003 Cable tray 529.48 3 0 0.00 0.00 1588.44\nIQ-05-004 Cable tray 35.41 8 0 14.16 0.00 269.12\nIQ-05-005 Archive box 558.46 4 0 0.00 0.00 2233.84\nIQ-05-006 Label cartridges 89.88 8 0 0.00 0.00 719.04\nIQ-05-007 Cable tray 350.58 11 0 0.00 0.00 3856.38\nIQ-05-008 Label cartridges 210.44 10 0 105.22 0.00 1999.18\nIQ-05-009 Cable tray 536.62 10 0 0.00 0.00 5366.20\nIQ-05-010 Cable tray 546.82 7 0 0.00 0.00 3827.74\nIQ-05-011 Label cartridges 106.80 8 0 0.00 0.00 854.40\nSubtotal (excl. tax) 24442.46 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 24442.46\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00006",
+      "invoice_date": "2025-04-05",
+      "due_date": "2025-04-05",
+      "purchase_order": "PO-2805"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGoldenRod Supply 06",
+      "address": {
+        "street": "779 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Robinson Trading 06",
+      "address": {
+        "street": "263 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "263 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "870 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-001",
+        "quantity": "12",
+        "unit_price": "6.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "73.56"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-002",
+        "quantity": "13",
+        "unit_price": "281.12",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3654.56"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-003",
+        "quantity": "3",
+        "unit_price": "529.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1588.44"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-004",
+        "quantity": "8",
+        "unit_price": "35.41",
+        "discount": {
+          "amount": "14.16",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "269.12"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-005",
+        "quantity": "4",
+        "unit_price": "558.46",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2233.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-006",
+        "quantity": "8",
+        "unit_price": "89.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "719.04"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-007",
+        "quantity": "11",
+        "unit_price": "350.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3856.38"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-008",
+        "quantity": "10",
+        "unit_price": "210.44",
+        "discount": {
+          "amount": "105.22",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1999.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-009",
+        "quantity": "10",
+        "unit_price": "536.62",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5366.20"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-010",
+        "quantity": "7",
+        "unit_price": "546.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3827.74"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-011",
+        "quantity": "8",
+        "unit_price": "106.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "854.40"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "24442.46",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "24442.46",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00006",
+      "invoice_date": "2025-04-05",
+      "due_date": "2025-04-05",
+      "purchase_order": "PO-2805"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGoldenRod Supply 06",
+      "address": {
+        "street": "779 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Robinson Trading 06",
+      "address": {
+        "street": "263 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "263 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "870 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-001",
+        "quantity": "12",
+        "unit_price": "6.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "73.56"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-002",
+        "quantity": "13",
+        "unit_price": "281.12",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3654.56"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-003",
+        "quantity": "3",
+        "unit_price": "529.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1588.44"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-004",
+        "quantity": "8",
+        "unit_price": "35.41",
+        "discount": {
+          "amount": "14.16",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "269.12"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-05-005",
+        "quantity": "4",
+        "unit_price": "558.46",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2233.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-006",
+        "quantity": "8",
+        "unit_price": "89.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "719.04"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-007",
+        "quantity": "11",
+        "unit_price": "350.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3856.38"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-008",
+        "quantity": "10",
+        "unit_price": "210.44",
+        "discount": {
+          "amount": "105.22",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1999.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-009",
+        "quantity": "10",
+        "unit_price": "536.62",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5366.20"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-010",
+        "quantity": "7",
+        "unit_price": "546.82",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3827.74"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-011",
+        "quantity": "8",
+        "unit_price": "106.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "854.40"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "24442.46",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "24442.46",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "document_id": "doc-0012",
+  "document_path": "documents/doc-0012.pdf",
+  "annotation_path": "annotations/doc-0012.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0012",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 4019,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Document Bill to\nSynthetic DimGray Supply 12 No. IQ-00012 Example Wolfe Trading 12\n348 Sample Avenue Issued 2025-03-11 370 Example Road\nDemo City Due 2025-05-10 Sample Town\nIndia Order PO-2811 India\nDEMO-V-0012 DEMO-C-0012\nShip to\n729 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n12 IQ-11-001 Catalog updates 579.28 0.00 834.16 12 7785.52\n9 IQ-11-002 Equipment inspection 9.15 4.12 9.39 12 87.62\n2 IQ-11-003 Support hours 160.67 0.00 38.56 12 359.90\n8 IQ-11-004 Equipment inspection 366.34 0.00 351.69 12 3282.41\n12 IQ-11-005 Support hours 314.51 0.00 452.89 12 4227.01\n8 IQ-11-006 Data preparation 522.15 208.86 476.20 12 4444.54\n2 IQ-11-007 Equipment inspection 195.33 0.00 46.88 12 437.54\n7 IQ-11-008 Equipment inspection 455.86 0.00 382.92 12 3573.94\n5 IQ-11-009 Catalog updates 437.63 0.00 262.58 12 2450.73\n8 IQ-11-010 Catalog updates 365.22 146.09 333.08 12 3108.75\nSubtotal (excl. tax) 26569.61\nInvoice discount 0.00\nShipping 0.00\nGST 12% on 26569.61 3188.35\nTotal tax 3188.35\nGrand total 29764.96\nPayment\nNet 60 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00012",
+      "invoice_date": "2025-03-11",
+      "due_date": "2025-05-10",
+      "purchase_order": "PO-2811"
+    },
+    "vendor": {
+      "name": "Synthetic DimGray Supply 12",
+      "address": {
+        "street": "348 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0012"
+    },
+    "customer": {
+      "name": "Example Wolfe Trading 12",
+      "address": {
+        "street": "370 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0012"
+    },
+    "billing_address": {
+      "street": "370 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "729 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-11-001",
+        "quantity": "12",
+        "unit_price": "579.28",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "834.16",
+        "total": "7785.52"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-11-002",
+        "quantity": "9",
+        "unit_price": "9.15",
+        "discount": {
+          "amount": "4.12",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "9.39",
+        "total": "87.62"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-11-003",
+        "quantity": "2",
+        "unit_price": "160.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "38.56",
+        "total": "359.90"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-11-004",
+        "quantity": "8",
+        "unit_price": "366.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "351.69",
+        "total": "3282.41"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-11-005",
+        "quantity": "12",
+        "unit_price": "314.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "452.89",
+        "total": "4227.01"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-11-006",
+        "quantity": "8",
+        "unit_price": "522.15",
+        "discount": {
+          "amount": "208.86",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "476.20",
+        "total": "4444.54"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-11-007",
+        "quantity": "2",
+        "unit_price": "195.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "46.88",
+        "total": "437.54"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-11-008",
+        "quantity": "7",
+        "unit_price": "455.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "382.92",
+        "total": "3573.94"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-11-009",
+        "quantity": "5",
+        "unit_price": "437.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "262.58",
+        "total": "2450.73"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-11-010",
+        "quantity": "8",
+        "unit_price": "365.22",
+        "discount": {
+          "amount": "146.09",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "333.08",
+        "total": "3108.75"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "12",
+        "taxable_base": "26569.61",
+        "amount": "3188.35"
+      }
+    ],
+    "subtotal": "26569.61",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3188.35",
+    "grand_total": "29757.96",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00012",
+      "invoice_date": "2025-03-11",
+      "due_date": "2025-05-10",
+      "purchase_order": "PO-2811"
+    },
+    "vendor": {
+      "name": "Synthetic DimGray Supply 12",
+      "address": {
+        "street": "348 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0012"
+    },
+    "customer": {
+      "name": "Example Wolfe Trading 12",
+      "address": {
+        "street": "370 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0012"
+    },
+    "billing_address": {
+      "street": "370 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "729 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-11-001",
+        "quantity": "12",
+        "unit_price": "579.28",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "834.16",
+        "total": "7785.52"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-11-002",
+        "quantity": "9",
+        "unit_price": "9.15",
+        "discount": {
+          "amount": "4.12",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "9.39",
+        "total": "87.62"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-11-003",
+        "quantity": "2",
+        "unit_price": "160.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "38.56",
+        "total": "359.90"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-11-004",
+        "quantity": "8",
+        "unit_price": "366.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "351.69",
+        "total": "3282.41"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-11-005",
+        "quantity": "12",
+        "unit_price": "314.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "452.89",
+        "total": "4227.01"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-11-006",
+        "quantity": "8",
+        "unit_price": "522.15",
+        "discount": {
+          "amount": "208.86",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "476.20",
+        "total": "4444.54"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-11-007",
+        "quantity": "2",
+        "unit_price": "195.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "46.88",
+        "total": "437.54"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-11-008",
+        "quantity": "7",
+        "unit_price": "455.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "382.92",
+        "total": "3573.94"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-11-009",
+        "quantity": "5",
+        "unit_price": "437.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "262.58",
+        "total": "2450.73"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-11-010",
+        "quantity": "8",
+        "unit_price": "365.22",
+        "discount": {
+          "amount": "146.09",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "333.08",
+        "total": "3108.75"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "12",
+        "taxable_base": "26569.61",
+        "amount": "3188.35"
+      }
+    ],
+    "subtotal": "26569.61",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3188.35",
+    "grand_total": "29764.96",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "grand_total",
+      "intended": "29757.96",
+      "displayed": "29764.96"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "grand_total",
+      "message": null
+    }
+  ]
+}

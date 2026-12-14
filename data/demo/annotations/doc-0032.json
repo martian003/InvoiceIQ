@@ -1,0 +1,420 @@
+{
+  "document_id": "doc-0032",
+  "document_path": "documents/doc-0032.pdf",
+  "annotation_path": "annotations/doc-0032.json",
+  "format": "digital_pdf",
+  "category": "wholesale",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0032",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3295,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nDocument Supplier Bill to\nSynthetic FloralWhite Supply 32 Example Ferguson Trading 32\nIssued 2025-10-10 571 Sample Avenue 739 Example Road\nDue 2025-12-09 Demo City Sample Town\nOrder PO-2831 Ireland Ireland\nDEMO-V-0032 DEMO-C-0032\nShip to\n342 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-11-001 40 Archive box 405.61 10 1622.44 0.00 17846.84\nIQ-11-002 78 Label cartridges 200.17 10 1483.26 780.66 16315.86\nIQ-11-003 94 Archive box 22.91 10 215.35 0.00 2368.89\nIQ-11-004 73 Label cartridges 557.78 10 4071.79 0.00 44789.73\nIQ-11-005 66 Archive box 452.14 10 2984.12 0.00 32825.36\nIQ-11-006 74 Label cartridges 469.37 10 3299.67 1736.67 36296.38\nIQ-11-007 21 Packing rolls 55.44 10 116.42 0.00 1280.66\nIQ-11-008 89 Archive box 99.71 10 887.42 0.00 9761.61\nIQ-11-009 28 Cable tray 182.73 10 511.64 0.00 5628.08\nSubtotal (excl. tax) 151921.30 Payment\nNet 60 / Card\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 151921.30 15192.11\nTotal tax 15192.11\nGrand total 167113.41\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00032",
+      "invoice_date": "2025-10-10",
+      "due_date": "2025-12-09",
+      "purchase_order": "PO-2831"
+    },
+    "vendor": {
+      "name": "Synthetic FloralWhite Supply 32",
+      "address": {
+        "street": "571 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0032"
+    },
+    "customer": {
+      "name": "Example Ferguson Trading 32",
+      "address": {
+        "street": "739 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0032"
+    },
+    "billing_address": {
+      "street": "739 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "342 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-001",
+        "quantity": "40",
+        "unit_price": "405.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1622.44",
+        "total": "17846.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-002",
+        "quantity": "78",
+        "unit_price": "200.17",
+        "discount": {
+          "amount": "780.66",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1483.26",
+        "total": "16315.86"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-003",
+        "quantity": "94",
+        "unit_price": "22.91",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "215.35",
+        "total": "2368.89"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-004",
+        "quantity": "73",
+        "unit_price": "557.78",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "4071.79",
+        "total": "44789.73"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-005",
+        "quantity": "66",
+        "unit_price": "452.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "2984.12",
+        "total": "32825.36"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-006",
+        "quantity": "74",
+        "unit_price": "469.37",
+        "discount": {
+          "amount": "1736.67",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "3299.67",
+        "total": "36296.38"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-007",
+        "quantity": "21",
+        "unit_price": "55.44",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "116.42",
+        "total": "1280.66"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-008",
+        "quantity": "89",
+        "unit_price": "99.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "887.42",
+        "total": "9761.61"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-009",
+        "quantity": "28",
+        "unit_price": "182.73",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "511.64",
+        "total": "5628.08"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "151921.30",
+        "amount": "15192.11"
+      }
+    ],
+    "subtotal": "151921.30",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "15192.11",
+    "grand_total": "167113.41",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": null,
+      "invoice_date": "2025-10-10",
+      "due_date": "2025-12-09",
+      "purchase_order": "PO-2831"
+    },
+    "vendor": {
+      "name": "Synthetic FloralWhite Supply 32",
+      "address": {
+        "street": "571 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0032"
+    },
+    "customer": {
+      "name": "Example Ferguson Trading 32",
+      "address": {
+        "street": "739 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0032"
+    },
+    "billing_address": {
+      "street": "739 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "342 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-001",
+        "quantity": "40",
+        "unit_price": "405.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1622.44",
+        "total": "17846.84"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-002",
+        "quantity": "78",
+        "unit_price": "200.17",
+        "discount": {
+          "amount": "780.66",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1483.26",
+        "total": "16315.86"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-003",
+        "quantity": "94",
+        "unit_price": "22.91",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "215.35",
+        "total": "2368.89"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-004",
+        "quantity": "73",
+        "unit_price": "557.78",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "4071.79",
+        "total": "44789.73"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-005",
+        "quantity": "66",
+        "unit_price": "452.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "2984.12",
+        "total": "32825.36"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-11-006",
+        "quantity": "74",
+        "unit_price": "469.37",
+        "discount": {
+          "amount": "1736.67",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "3299.67",
+        "total": "36296.38"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-11-007",
+        "quantity": "21",
+        "unit_price": "55.44",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "116.42",
+        "total": "1280.66"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-11-008",
+        "quantity": "89",
+        "unit_price": "99.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "887.42",
+        "total": "9761.61"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-11-009",
+        "quantity": "28",
+        "unit_price": "182.73",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "511.64",
+        "total": "5628.08"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "151921.30",
+        "amount": "15192.11"
+      }
+    ],
+    "subtotal": "151921.30",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "15192.11",
+    "grand_total": "167113.41",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.number"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.number",
+      "message": null
+    }
+  ]
+}

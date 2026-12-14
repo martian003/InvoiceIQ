@@ -1,0 +1,248 @@
+{
+  "document_id": "doc-0115",
+  "document_path": "documents/doc-0115.pdf",
+  "annotation_path": "annotations/doc-0115.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0115",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 63836,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nSupplier Bill to Document\nSynthetic LightYellow Supply 115 Example Robinson Trading 115 No. IQ-00115\n749 Sample Avenue 957 Example Road Issued 2025-12-14\nDemo City Sample Town Due 2026-02-12\nIndia India Order PO-2914\nShip to\n757 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nDesk organizer 10 IQ-14-001 287.05 0.00 0 0.00 2870.50\nPacking rolls 1 IQ-14-002 68.86 0.00 0 0.00 68.86\nLabel cartridges 4 IQ-14-003 127.00 25.40 0 0.00 482.60\nPayment Subtotal (excl. tax) 3421.96\nNet 60 / Card\nInvoice discount 136.88\nShipping 23.12\nTotal tax 0.00\nGrand total 3308.20\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00115",
+      "invoice_date": "2025-12-14",
+      "due_date": "2026-02-12",
+      "purchase_order": "PO-2914"
+    },
+    "vendor": {
+      "name": "Synthetic LightYellow Supply 115",
+      "address": {
+        "street": "749 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Robinson Trading 115",
+      "address": {
+        "street": "957 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "957 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "757 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-001",
+        "quantity": "10",
+        "unit_price": "287.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2870.50"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-002",
+        "quantity": "1",
+        "unit_price": "68.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "68.86"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-003",
+        "quantity": "4",
+        "unit_price": "127.00",
+        "discount": {
+          "amount": "25.40",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "482.60"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "3421.96",
+    "discount": {
+      "amount": "136.88",
+      "rate": null
+    },
+    "shipping": "23.12",
+    "total_tax": "0.00",
+    "grand_total": "3308.20",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00115",
+      "invoice_date": "2025-12-14",
+      "due_date": "2026-02-12",
+      "purchase_order": "PO-2914"
+    },
+    "vendor": {
+      "name": "Synthetic LightYellow Supply 115",
+      "address": {
+        "street": "749 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Robinson Trading 115",
+      "address": {
+        "street": "957 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "957 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "757 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-001",
+        "quantity": "10",
+        "unit_price": "287.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2870.50"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-002",
+        "quantity": "1",
+        "unit_price": "68.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "68.86"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-003",
+        "quantity": "4",
+        "unit_price": "127.00",
+        "discount": {
+          "amount": "25.40",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "482.60"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "3421.96",
+    "discount": {
+      "amount": "136.88",
+      "rate": null
+    },
+    "shipping": "23.12",
+    "total_tax": "0.00",
+    "grand_total": "3308.20",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

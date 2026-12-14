@@ -1,0 +1,378 @@
+{
+  "document_id": "doc-0137",
+  "document_path": "documents/doc-0137.pdf",
+  "annotation_path": "annotations/doc-0137.json",
+  "format": "scanned_pdf",
+  "category": "international_commercial",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0137",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 83376,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nSupplier Bill to Document\nSynthetic CornflowerBlue Supply 137 Example Suarez Trading 137 No. IQ-00137\n290 Sample Avenue 417 Example Road Issued 2025-09-15\nDemo City Sample Town Due 2025-09-30\nUnited States United States Order PO-2936\nShip to\n996 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-16-001 Archive box 1 350.07 17.50 0 0.00 332.57\nIQ-16-002 Cable tray 9 286.14 0.00 0 0.00 2575.26\nIQ-16-003 Desk organizer 8 335.64 0.00 0 0.00 2685.12\nIQ-16-004 Desk organizer 12 381.66 0.00 0 0.00 4579.92\nIQ-16-005 Desk organizer 12 536.77 322.06 0 0.00 6119.18\nIQ-16-006 Cable tray 2 256.39 0.00 0 0.00 512.78\nIQ-16-007 Cable tray 10 213.42 0.00 0 0.00 2134.20\nIQ-16-008 Label cartridges 15 254.59 0.00 0 0.00 3818.85\nSubtotal (excl. tax) 22757.88\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 22757.88\nPayment\nNet 15 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00137",
+      "invoice_date": "2025-09-15",
+      "due_date": "2025-09-30",
+      "purchase_order": "PO-2936"
+    },
+    "vendor": {
+      "name": "Synthetic CornflowerBlue Supply 137",
+      "address": {
+        "street": "290 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Suarez Trading 137",
+      "address": {
+        "street": "417 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "417 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "996 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-001",
+        "quantity": "1",
+        "unit_price": "350.07",
+        "discount": {
+          "amount": "17.50",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "332.57"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-002",
+        "quantity": "9",
+        "unit_price": "286.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2575.26"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-003",
+        "quantity": "8",
+        "unit_price": "335.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2685.12"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-004",
+        "quantity": "12",
+        "unit_price": "381.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4579.92"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-005",
+        "quantity": "12",
+        "unit_price": "536.77",
+        "discount": {
+          "amount": "322.06",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6119.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-006",
+        "quantity": "2",
+        "unit_price": "256.39",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "512.78"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-007",
+        "quantity": "10",
+        "unit_price": "213.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2134.20"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-16-008",
+        "quantity": "15",
+        "unit_price": "254.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3818.85"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "22757.88",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "22757.88",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00137",
+      "invoice_date": "2025-09-15",
+      "due_date": "2025-09-30",
+      "purchase_order": "PO-2936"
+    },
+    "vendor": {
+      "name": "Synthetic CornflowerBlue Supply 137",
+      "address": {
+        "street": "290 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Suarez Trading 137",
+      "address": {
+        "street": "417 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "417 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "996 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-16-001",
+        "quantity": "1",
+        "unit_price": "350.07",
+        "discount": {
+          "amount": "17.50",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "332.57"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-002",
+        "quantity": "9",
+        "unit_price": "286.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2575.26"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-003",
+        "quantity": "8",
+        "unit_price": "335.64",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2685.12"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-004",
+        "quantity": "12",
+        "unit_price": "381.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4579.92"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-16-005",
+        "quantity": "12",
+        "unit_price": "536.77",
+        "discount": {
+          "amount": "322.06",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6119.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-006",
+        "quantity": "2",
+        "unit_price": "256.39",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "512.78"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-16-007",
+        "quantity": "10",
+        "unit_price": "213.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2134.20"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-16-008",
+        "quantity": "15",
+        "unit_price": "254.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3818.85"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "22757.88",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "22757.88",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

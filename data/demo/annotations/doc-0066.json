@@ -1,0 +1,404 @@
+{
+  "document_id": "doc-0066",
+  "document_path": "documents/doc-0066.pdf",
+  "annotation_path": "annotations/doc-0066.json",
+  "format": "scanned_pdf",
+  "category": "service",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0066",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 80604,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nBill to Supplier Document\nExample Ryan Trading 66 Synthetic DodgerBlue Supply 66 No. IQ-00066\n846 Example Road 270 Sample Avenue Issued 2024-01-23\nSample Town Demo City Due 2024-03-08\nUnited States United States Order PO-2865\nShip to\n13 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nCatalog updates IQ-05-001 3 110.33 0 0.00 0.00 330.99\nSupport hours IQ-05-002 14 343.51 0 0.00 0.00 4809.14\nEquipment inspection IQ-05-003 2 448.33 0 0.00 0.00 896.66\nSupport hours IQ-05-004 12 384.67 0 0.00 230.80 4385.24\nSupport hours IQ-05-005 2 336.97 0 0.00 0.00 673.94\nSupport hours IQ-05-006 13 38.96 0 0.00 0.00 506.48\nSupport hours IQ-05-007 3 338.86 0 0.00 0.00 1016.58\nData preparation IQ-05-008 8 372.06 0 0.00 148.82 2827.66\nCatalog updates IQ-05-009 9 305.52 0 0.00 0.00 2749.68\nSubtotal (excl. tax) 18196.37 Payment\nNet 45 / Direct debit\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 18196.37\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00066",
+      "invoice_date": "2024-01-23",
+      "due_date": "2024-03-08",
+      "purchase_order": "PO-2865"
+    },
+    "vendor": {
+      "name": "Synthetic DodgerBlue Supply 66",
+      "address": {
+        "street": "270 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Ryan Trading 66",
+      "address": {
+        "street": "846 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "846 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "13 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-05-001",
+        "quantity": "3",
+        "unit_price": "110.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "330.99"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-002",
+        "quantity": "14",
+        "unit_price": "343.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4809.14"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-05-003",
+        "quantity": "2",
+        "unit_price": "448.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "896.66"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-004",
+        "quantity": "12",
+        "unit_price": "384.67",
+        "discount": {
+          "amount": "230.80",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4385.24"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-005",
+        "quantity": "2",
+        "unit_price": "336.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "673.94"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-006",
+        "quantity": "13",
+        "unit_price": "38.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "506.48"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-007",
+        "quantity": "3",
+        "unit_price": "338.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1016.58"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-05-008",
+        "quantity": "8",
+        "unit_price": "372.06",
+        "discount": {
+          "amount": "148.82",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2827.66"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-05-009",
+        "quantity": "9",
+        "unit_price": "305.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2749.68"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "18196.37",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "18196.37",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00066",
+      "invoice_date": "2024-01-23",
+      "due_date": "2024-03-08",
+      "purchase_order": "PO-2865"
+    },
+    "vendor": {
+      "name": "Synthetic DodgerBlue Supply 66",
+      "address": {
+        "street": "270 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Ryan Trading 66",
+      "address": {
+        "street": "846 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "846 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "13 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-05-001",
+        "quantity": "3",
+        "unit_price": "110.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "330.99"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-002",
+        "quantity": "14",
+        "unit_price": "343.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4809.14"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-05-003",
+        "quantity": "2",
+        "unit_price": "448.33",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "896.66"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-004",
+        "quantity": "12",
+        "unit_price": "384.67",
+        "discount": {
+          "amount": "230.80",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4385.24"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-005",
+        "quantity": "2",
+        "unit_price": "336.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "673.94"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-006",
+        "quantity": "13",
+        "unit_price": "38.96",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "506.48"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-05-007",
+        "quantity": "3",
+        "unit_price": "338.86",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1016.58"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-05-008",
+        "quantity": "8",
+        "unit_price": "372.06",
+        "discount": {
+          "amount": "148.82",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2827.66"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-05-009",
+        "quantity": "9",
+        "unit_price": "305.52",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2749.68"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "18196.37",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "18196.37",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

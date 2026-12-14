@@ -1,0 +1,288 @@
+{
+  "document_id": "doc-0107",
+  "document_path": "documents/doc-0107.jpg",
+  "annotation_path": "annotations/doc-0107.json",
+  "format": "jpeg",
+  "category": "discounted",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0107",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 74695,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic DarkGoldenRod Supply 107 Example House Trading 107 No. IQ-00107\n212 Sample Avenue 934 Example Road Issued 2024-01-23\nDemo City Sample Town Due 2024-01-23\nUnited Kingdom United Kingdom Order PO-2906\nDEMO-V-0107 DEMO-C-0107\nShip to\n671 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nPacking rolls 14 IQ-06-001 265.02 0.00 5 185.51 3895.79\nArchive box 11 IQ-06-002 415.57 0.00 5 228.56 4799.83\nPacking rolls 10 IQ-06-003 386.61 193.31 5 183.64 3856.43\nArchive box 15 IQ-06-004 535.14 0.00 5 401.36 8428.46\nPayment Subtotal (excl. tax) 19981.44\nDue on receipt / Card\nInvoice discount 799.26\nShipping 0.00\nVAT 5% on 19981.44 999.07\nTotal tax 999.07\nGrand total 20181.25\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00107",
+      "invoice_date": "2024-01-23",
+      "due_date": "2024-01-23",
+      "purchase_order": "PO-2906"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGoldenRod Supply 107",
+      "address": {
+        "street": "212 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0107"
+    },
+    "customer": {
+      "name": "Example House Trading 107",
+      "address": {
+        "street": "934 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0107"
+    },
+    "billing_address": {
+      "street": "934 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "671 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-001",
+        "quantity": "14",
+        "unit_price": "265.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "185.51",
+        "total": "3895.79"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-002",
+        "quantity": "11",
+        "unit_price": "415.57",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "228.56",
+        "total": "4799.83"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-003",
+        "quantity": "10",
+        "unit_price": "386.61",
+        "discount": {
+          "amount": "193.31",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "183.64",
+        "total": "3856.43"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-004",
+        "quantity": "15",
+        "unit_price": "535.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "401.36",
+        "total": "8428.46"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "19981.44",
+        "amount": "999.07"
+      }
+    ],
+    "subtotal": "19981.44",
+    "discount": {
+      "amount": "799.26",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "999.07",
+    "grand_total": "20181.25",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00107",
+      "invoice_date": "2024-01-23",
+      "due_date": "2024-01-23",
+      "purchase_order": "PO-2906"
+    },
+    "vendor": {
+      "name": "Synthetic DarkGoldenRod Supply 107",
+      "address": {
+        "street": "212 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0107"
+    },
+    "customer": {
+      "name": "Example House Trading 107",
+      "address": {
+        "street": "934 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0107"
+    },
+    "billing_address": {
+      "street": "934 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "671 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-001",
+        "quantity": "14",
+        "unit_price": "265.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "185.51",
+        "total": "3895.79"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-002",
+        "quantity": "11",
+        "unit_price": "415.57",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "228.56",
+        "total": "4799.83"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-06-003",
+        "quantity": "10",
+        "unit_price": "386.61",
+        "discount": {
+          "amount": "193.31",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "183.64",
+        "total": "3856.43"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-06-004",
+        "quantity": "15",
+        "unit_price": "535.14",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "401.36",
+        "total": "8428.46"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "19981.44",
+        "amount": "999.07"
+      }
+    ],
+    "subtotal": "19981.44",
+    "discount": {
+      "amount": "799.26",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "999.07",
+    "grand_total": "20181.25",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

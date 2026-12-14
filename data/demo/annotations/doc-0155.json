@@ -1,0 +1,300 @@
+{
+  "document_id": "doc-0155",
+  "document_path": "documents/doc-0155.png",
+  "annotation_path": "annotations/doc-0155.json",
+  "format": "png",
+  "category": "international_commercial",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0155",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 107075,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nSupplier Bill to Document\nSynthetic LightGray Supply 155 Example Martin Trading 155 No. IQ-00155\n389 Sample Avenue 582 Example Road Issued 2025-05-09\nDemo City Sample Town Due 2025-05-24\nUnited States United States Order PO-2954\nShip to\n578 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nCable tray 5 IQ-14-001 562.81 0.00 0 0.00 2814.05\nPacking rolls 7 IQ-14-002 372.56 0.00 0 0.00 2607.92\nLabel cartridges 10 IQ-14-003 183.09 91.55 0 0.00 1739.35\nLabel cartridges 13 IQ-14-004 135.99 0.00 0 0.00 1767.87\nCable tray 9 IQ-14-005 516.16 0.00 0 0.00 4645.44\nPayment Subtotal (excl. tax) 13574.63\nNet 15 / Card\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 13574.63\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00155",
+      "invoice_date": "2025-05-09",
+      "due_date": "2025-05-24",
+      "purchase_order": "PO-2954"
+    },
+    "vendor": {
+      "name": "Synthetic LightGray Supply 155",
+      "address": {
+        "street": "389 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Martin Trading 155",
+      "address": {
+        "street": "582 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "582 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "578 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-001",
+        "quantity": "5",
+        "unit_price": "562.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2814.05"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-002",
+        "quantity": "7",
+        "unit_price": "372.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2607.92"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-003",
+        "quantity": "10",
+        "unit_price": "183.09",
+        "discount": {
+          "amount": "91.55",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1739.35"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-004",
+        "quantity": "13",
+        "unit_price": "135.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1767.87"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-005",
+        "quantity": "9",
+        "unit_price": "516.16",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4645.44"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "13574.63",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "13574.63",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00155",
+      "invoice_date": "2025-05-09",
+      "due_date": "2025-05-24",
+      "purchase_order": "PO-2954"
+    },
+    "vendor": {
+      "name": "Synthetic LightGray Supply 155",
+      "address": {
+        "street": "389 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Martin Trading 155",
+      "address": {
+        "street": "582 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "582 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "578 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-001",
+        "quantity": "5",
+        "unit_price": "562.81",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2814.05"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-002",
+        "quantity": "7",
+        "unit_price": "372.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2607.92"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-003",
+        "quantity": "10",
+        "unit_price": "183.09",
+        "discount": {
+          "amount": "91.55",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1739.35"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-004",
+        "quantity": "13",
+        "unit_price": "135.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1767.87"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-005",
+        "quantity": "9",
+        "unit_price": "516.16",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4645.44"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "13574.63",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "13574.63",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

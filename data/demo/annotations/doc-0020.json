@@ -1,0 +1,222 @@
+{
+  "document_id": "doc-0020",
+  "document_path": "documents/doc-0020.pdf",
+  "annotation_path": "annotations/doc-0020.json",
+  "format": "scanned_pdf",
+  "category": "international_commercial",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0020",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 61298,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Commercial Invoice\nSupplier Document Bill to\nSynthetic OldLace Supply 20 No. IQ-00020 Example Miller Trading 20\n531 Sample Avenue Issued 2025-05-25 732 Example Road\nDemo City Due 2025-06-24 Sample Town\nUnited States Order PO-2819 United States\nShip to\n289 Test Lane, Sample Town, United States\nUSD  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n4 IQ-19-001 Archive box 553.92 0.00 0.00 0 2215.68\n8 IQ-19-002 Desk organizer 79.48 31.79 0.00 0 604.05\nSubtotal (excl. tax) 2819.73\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 2819.73\nPayment\nNet 30 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00020",
+      "invoice_date": "2025-05-25",
+      "due_date": "2025-06-24",
+      "purchase_order": "PO-2819"
+    },
+    "vendor": {
+      "name": "Synthetic OldLace Supply 20",
+      "address": {
+        "street": "531 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Miller Trading 20",
+      "address": {
+        "street": "732 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "732 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "289 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-19-001",
+        "quantity": "4",
+        "unit_price": "553.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2215.68"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-19-002",
+        "quantity": "8",
+        "unit_price": "79.48",
+        "discount": {
+          "amount": "31.79",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "604.05"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "2819.73",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "2819.73",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00020",
+      "invoice_date": "2025-05-25",
+      "due_date": "2025-06-24",
+      "purchase_order": "PO-2819"
+    },
+    "vendor": {
+      "name": "Synthetic OldLace Supply 20",
+      "address": {
+        "street": "531 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Miller Trading 20",
+      "address": {
+        "street": "732 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "732 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "289 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-19-001",
+        "quantity": "4",
+        "unit_price": "553.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2215.68"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-19-002",
+        "quantity": "8",
+        "unit_price": "79.48",
+        "discount": {
+          "amount": "31.79",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "604.05"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "2819.73",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "2819.73",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "document_id": "doc-0120",
+  "document_path": "documents/doc-0120.pdf",
+  "annotation_path": "annotations/doc-0120.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0120",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3351,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nDocument Supplier Bill to\nNo. IQ-00120 Synthetic Wheat Supply 120 Example Moore Trading 120\nIssued 2025-10-29 535 Sample Avenue 30 Example Road\nDue 2025-12-13 Demo City Sample Town\nOrder PO-2919 United States United States\nShip to\n895 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-19-001 4 Catalog updates 182.05 0 0.00 0.00 728.20\nIQ-19-002 14 Support hours 306.73 0 0.00 214.71 4079.51\nIQ-19-003 11 Data preparation 83.68 0 0.00 0.00 920.48\nIQ-19-004 4 Support hours 246.59 0 0.00 0.00 986.36\nIQ-19-005 10 Equipment inspection 294.85 0 0.00 0.00 2948.50\nIQ-19-006 14 Catalog updates 313.52 0 0.00 219.46 4169.82\nIQ-19-007 6 Catalog updates 109.66 0 0.00 0.00 657.96\nIQ-19-008 12 Data preparation 547.01 0 0.00 0.00 6564.12\nIQ-19-009 5 Support hours 20.48 0 0.00 0.00 102.40\nIQ-19-010 1 Equipment inspection 109.26 0 0.00 5.46 103.80\nIQ-19-011 14 Equipment inspection 147.56 0 0.00 0.00 2065.84\nIQ-19-012 11 Catalog updates 137.98 0 0.00 0.00 1517.78\nSubtotal (excl. tax) 24844.77 Payment\nNet 45 / Direct debit\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 24844.77\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00120",
+      "invoice_date": "2025-10-29",
+      "due_date": "2025-12-13",
+      "purchase_order": "PO-2919"
+    },
+    "vendor": {
+      "name": "Synthetic Wheat Supply 120",
+      "address": {
+        "street": "535 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Moore Trading 120",
+      "address": {
+        "street": "30 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "30 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "895 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-19-001",
+        "quantity": "4",
+        "unit_price": "182.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "728.20"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-19-002",
+        "quantity": "14",
+        "unit_price": "306.73",
+        "discount": {
+          "amount": "214.71",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4079.51"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-19-003",
+        "quantity": "11",
+        "unit_price": "83.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "920.48"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-19-004",
+        "quantity": "4",
+        "unit_price": "246.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "986.36"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-19-005",
+        "quantity": "10",
+        "unit_price": "294.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2948.50"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-19-006",
+        "quantity": "14",
+        "unit_price": "313.52",
+        "discount": {
+          "amount": "219.46",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4169.82"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-19-007",
+        "quantity": "6",
+        "unit_price": "109.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "657.96"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-19-008",
+        "quantity": "12",
+        "unit_price": "547.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6564.12"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-19-009",
+        "quantity": "5",
+        "unit_price": "20.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "102.40"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-19-010",
+        "quantity": "1",
+        "unit_price": "109.26",
+        "discount": {
+          "amount": "5.46",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "103.80"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-19-011",
+        "quantity": "14",
+        "unit_price": "147.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2065.84"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-19-012",
+        "quantity": "11",
+        "unit_price": "137.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1517.78"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "24844.77",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "24844.77",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00120",
+      "invoice_date": "2025-10-29",
+      "due_date": "2025-12-13",
+      "purchase_order": "PO-2919"
+    },
+    "vendor": {
+      "name": "Synthetic Wheat Supply 120",
+      "address": {
+        "street": "535 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Moore Trading 120",
+      "address": {
+        "street": "30 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "30 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "895 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-19-001",
+        "quantity": "4",
+        "unit_price": "182.05",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "728.20"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-19-002",
+        "quantity": "14",
+        "unit_price": "306.73",
+        "discount": {
+          "amount": "214.71",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4079.51"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-19-003",
+        "quantity": "11",
+        "unit_price": "83.68",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "920.48"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-19-004",
+        "quantity": "4",
+        "unit_price": "246.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "986.36"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-19-005",
+        "quantity": "10",
+        "unit_price": "294.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2948.50"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-19-006",
+        "quantity": "14",
+        "unit_price": "313.52",
+        "discount": {
+          "amount": "219.46",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4169.82"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-19-007",
+        "quantity": "6",
+        "unit_price": "109.66",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "657.96"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-19-008",
+        "quantity": "12",
+        "unit_price": "547.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "6564.12"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-19-009",
+        "quantity": "5",
+        "unit_price": "20.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "102.40"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-19-010",
+        "quantity": "1",
+        "unit_price": "109.26",
+        "discount": {
+          "amount": "5.46",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "103.80"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-19-011",
+        "quantity": "14",
+        "unit_price": "147.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2065.84"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-19-012",
+        "quantity": "11",
+        "unit_price": "137.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1517.78"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "24844.77",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "24844.77",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

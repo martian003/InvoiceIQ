@@ -1,0 +1,314 @@
+{
+  "document_id": "doc-0156",
+  "document_path": "documents/doc-0156.pdf",
+  "annotation_path": "annotations/doc-0156.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0156",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3335,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Document Bill to\nSynthetic Red Supply 156 No. IQ-00156 Example Arnold Trading 156\n638 Sample Avenue Issued 2024-12-12 723 Example Road\nDemo City Due 2025-02-10 Sample Town\nIreland Order PO-2955 Ireland\nDEMO-V-0156 DEMO-C-0156\nShip to\n710 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n10 IQ-15-001 Support hours 228.17 0.00 228.17 10 2509.87\n12 IQ-15-002 Data preparation 92.98 55.79 106.00 10 1165.97\n12 IQ-15-003 Support hours 153.08 0.00 183.70 10 2020.66\n13 IQ-15-004 Equipment inspection 460.80 0.00 599.04 10 6589.44\n2 IQ-15-005 Support hours 143.04 0.00 28.61 10 314.69\nSubtotal (excl. tax) 11455.11\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 11455.11 1145.52\nTotal tax 1145.52\nGrand total 12600.63\nPayment\nNet 60 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00156",
+      "invoice_date": "2024-12-12",
+      "due_date": "2025-02-10",
+      "purchase_order": "PO-2955"
+    },
+    "vendor": {
+      "name": "Synthetic Red Supply 156",
+      "address": {
+        "street": "638 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0156"
+    },
+    "customer": {
+      "name": "Example Arnold Trading 156",
+      "address": {
+        "street": "723 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0156"
+    },
+    "billing_address": {
+      "street": "723 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "710 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Support hours",
+        "sku": "IQ-15-001",
+        "quantity": "10",
+        "unit_price": "228.17",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "228.17",
+        "total": "2509.87"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-15-002",
+        "quantity": "12",
+        "unit_price": "92.98",
+        "discount": {
+          "amount": "55.79",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "106.00",
+        "total": "1165.97"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-15-003",
+        "quantity": "12",
+        "unit_price": "153.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "183.70",
+        "total": "2020.66"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-15-004",
+        "quantity": "13",
+        "unit_price": "460.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "599.04",
+        "total": "6589.44"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-15-005",
+        "quantity": "2",
+        "unit_price": "143.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "28.61",
+        "total": "314.69"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "11455.11",
+        "amount": "1145.52"
+      }
+    ],
+    "subtotal": "11455.11",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1145.52",
+    "grand_total": "12600.63",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00156",
+      "invoice_date": "2024-12-12",
+      "due_date": "2025-02-10",
+      "purchase_order": "PO-2955"
+    },
+    "vendor": {
+      "name": "Synthetic Red Supply 156",
+      "address": {
+        "street": "638 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0156"
+    },
+    "customer": {
+      "name": "Example Arnold Trading 156",
+      "address": {
+        "street": "723 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0156"
+    },
+    "billing_address": {
+      "street": "723 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "710 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Support hours",
+        "sku": "IQ-15-001",
+        "quantity": "10",
+        "unit_price": "228.17",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "228.17",
+        "total": "2509.87"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-15-002",
+        "quantity": "12",
+        "unit_price": "92.98",
+        "discount": {
+          "amount": "55.79",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "106.00",
+        "total": "1165.97"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-15-003",
+        "quantity": "12",
+        "unit_price": "153.08",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "183.70",
+        "total": "2020.66"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-15-004",
+        "quantity": "13",
+        "unit_price": "460.80",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "599.04",
+        "total": "6589.44"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-15-005",
+        "quantity": "2",
+        "unit_price": "143.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "28.61",
+        "total": "314.69"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "11455.11",
+        "amount": "1145.52"
+      }
+    ],
+    "subtotal": "11455.11",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1145.52",
+    "grand_total": "12600.63",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "document_id": "doc-0076",
+  "document_path": "documents/doc-0076.pdf",
+  "annotation_path": "annotations/doc-0076.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0076",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3661,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Document Bill to\nSynthetic FireBrick Supply 76 No. IQ-00076 Example Baker Trading 76\n723 Sample Avenue Issued 2025-08-01 241 Example Road\nDemo City Due 2025-08-16 Sample Town\nIndia Order PO-2875 India\nDEMO-V-0076 DEMO-C-0076\nShip to\n317 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n13 IQ-15-001 Archive box 119.98 0.00 280.75 18 1840.49\n15 IQ-15-002 Cable tray 65.62 49.22 168.31 18 1103.39\n3 IQ-15-003 Desk organizer 160.42 0.00 86.63 18 567.89\n10 IQ-15-004 Packing rolls 347.51 0.00 625.52 18 4100.62\n14 IQ-15-005 Packing rolls 234.78 0.00 591.65 18 3878.57\n13 IQ-15-006 Archive box 262.61 170.70 583.78 18 3827.01\n6 IQ-15-007 Label cartridges 268.59 0.00 290.08 18 1901.62\nSubtotal (excl. tax) 14592.87\nInvoice discount 0.00\nShipping 29.01\nCGST 9% on 14592.87 1313.38\nSGST 9% on 14592.87 1313.34\nTotal tax 2626.72\nGrand total 17248.60\nPayment\nNet 15 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00076",
+      "invoice_date": "2025-08-01",
+      "due_date": "2025-08-16",
+      "purchase_order": "PO-2875"
+    },
+    "vendor": {
+      "name": "Synthetic FireBrick Supply 76",
+      "address": {
+        "street": "723 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0076"
+    },
+    "customer": {
+      "name": "Example Baker Trading 76",
+      "address": {
+        "street": "241 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0076"
+    },
+    "billing_address": {
+      "street": "241 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "317 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-001",
+        "quantity": "13",
+        "unit_price": "119.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "280.75",
+        "total": "1840.49"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-002",
+        "quantity": "15",
+        "unit_price": "65.62",
+        "discount": {
+          "amount": "49.22",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "168.31",
+        "total": "1103.39"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-15-003",
+        "quantity": "3",
+        "unit_price": "160.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "86.63",
+        "total": "567.89"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-004",
+        "quantity": "10",
+        "unit_price": "347.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "625.52",
+        "total": "4100.62"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-005",
+        "quantity": "14",
+        "unit_price": "234.78",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "591.65",
+        "total": "3878.57"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-006",
+        "quantity": "13",
+        "unit_price": "262.61",
+        "discount": {
+          "amount": "170.70",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "583.78",
+        "total": "3827.01"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-007",
+        "quantity": "6",
+        "unit_price": "268.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "290.08",
+        "total": "1901.62"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "14592.87",
+        "amount": "1313.38"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "14592.87",
+        "amount": "1313.34"
+      }
+    ],
+    "subtotal": "14592.87",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "29.01",
+    "total_tax": "2626.72",
+    "grand_total": "17248.60",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00076",
+      "invoice_date": "2025-08-01",
+      "due_date": "2025-08-16",
+      "purchase_order": "PO-2875"
+    },
+    "vendor": {
+      "name": "Synthetic FireBrick Supply 76",
+      "address": {
+        "street": "723 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0076"
+    },
+    "customer": {
+      "name": "Example Baker Trading 76",
+      "address": {
+        "street": "241 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0076"
+    },
+    "billing_address": {
+      "street": "241 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "317 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-001",
+        "quantity": "13",
+        "unit_price": "119.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "280.75",
+        "total": "1840.49"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-002",
+        "quantity": "15",
+        "unit_price": "65.62",
+        "discount": {
+          "amount": "49.22",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "168.31",
+        "total": "1103.39"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-15-003",
+        "quantity": "3",
+        "unit_price": "160.42",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "86.63",
+        "total": "567.89"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-004",
+        "quantity": "10",
+        "unit_price": "347.51",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "625.52",
+        "total": "4100.62"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-005",
+        "quantity": "14",
+        "unit_price": "234.78",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "591.65",
+        "total": "3878.57"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-15-006",
+        "quantity": "13",
+        "unit_price": "262.61",
+        "discount": {
+          "amount": "170.70",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "583.78",
+        "total": "3827.01"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-15-007",
+        "quantity": "6",
+        "unit_price": "268.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "290.08",
+        "total": "1901.62"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "14592.87",
+        "amount": "1313.38"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "14592.87",
+        "amount": "1313.34"
+      }
+    ],
+    "subtotal": "14592.87",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "29.01",
+    "total_tax": "2626.72",
+    "grand_total": "17248.60",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

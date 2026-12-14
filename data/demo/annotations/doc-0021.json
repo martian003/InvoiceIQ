@@ -1,0 +1,392 @@
+{
+  "document_id": "doc-0021",
+  "document_path": "documents/doc-0021.pdf",
+  "annotation_path": "annotations/doc-0021.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0021",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3175,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Bill to Document\nSynthetic LightYellow Supply 21 Example Calderon Trading 21 No. IQ-00021\n363 Sample Avenue 350 Example Road Issued 2025-07-05\nDemo City Sample Town Due 2025-08-19\nIreland Ireland Order PO-2820\nDEMO-V-0021 DEMO-C-0021\nShip to\n575 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nEquipment inspection IQ-00-001 4 301.85 60.37 10 114.70 1261.73\nEquipment inspection IQ-00-002 7 127.41 0.00 10 89.19 981.06\nCatalog updates IQ-00-003 14 48.25 0.00 10 67.55 743.05\nSupport hours IQ-00-004 13 520.23 0.00 10 676.30 7439.29\nCatalog updates IQ-00-005 6 518.73 155.62 10 295.68 3252.44\nCatalog updates IQ-00-006 14 4.18 0.00 10 5.85 64.37\nSupport hours IQ-00-007 12 198.16 0.00 10 237.79 2615.71\nSupport hours IQ-00-008 14 99.88 0.00 10 139.83 1538.15\nSubtotal (excl. tax) 16268.91\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 16268.91 1626.89\nTotal tax 1626.89\nGrand total 17895.80\nPayment\nNet 45 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00021",
+      "invoice_date": "2025-07-05",
+      "due_date": "2025-08-19",
+      "purchase_order": "PO-2820"
+    },
+    "vendor": {
+      "name": "Synthetic LightYellow Supply 21",
+      "address": {
+        "street": "363 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0021"
+    },
+    "customer": {
+      "name": "Example Calderon Trading 21",
+      "address": {
+        "street": "350 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0021"
+    },
+    "billing_address": {
+      "street": "350 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "575 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-00-001",
+        "quantity": "4",
+        "unit_price": "301.85",
+        "discount": {
+          "amount": "60.37",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "114.70",
+        "total": "1261.73"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-00-002",
+        "quantity": "7",
+        "unit_price": "127.41",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "89.19",
+        "total": "981.06"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-00-003",
+        "quantity": "14",
+        "unit_price": "48.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "67.55",
+        "total": "743.05"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-00-004",
+        "quantity": "13",
+        "unit_price": "520.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "676.30",
+        "total": "7439.29"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-00-005",
+        "quantity": "6",
+        "unit_price": "518.73",
+        "discount": {
+          "amount": "155.62",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "295.68",
+        "total": "3252.44"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-00-006",
+        "quantity": "14",
+        "unit_price": "4.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "5.85",
+        "total": "64.37"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-00-007",
+        "quantity": "12",
+        "unit_price": "198.16",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "237.79",
+        "total": "2615.71"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-00-008",
+        "quantity": "14",
+        "unit_price": "99.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "139.83",
+        "total": "1538.15"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "16268.91",
+        "amount": "1626.89"
+      }
+    ],
+    "subtotal": "16268.91",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1626.89",
+    "grand_total": "17895.80",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00021",
+      "invoice_date": "2025-07-05",
+      "due_date": "2025-08-19",
+      "purchase_order": "PO-2820"
+    },
+    "vendor": {
+      "name": "Synthetic LightYellow Supply 21",
+      "address": {
+        "street": "363 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0021"
+    },
+    "customer": {
+      "name": "Example Calderon Trading 21",
+      "address": {
+        "street": "350 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0021"
+    },
+    "billing_address": {
+      "street": "350 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "575 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-00-001",
+        "quantity": "4",
+        "unit_price": "301.85",
+        "discount": {
+          "amount": "60.37",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "114.70",
+        "total": "1261.73"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-00-002",
+        "quantity": "7",
+        "unit_price": "127.41",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "89.19",
+        "total": "981.06"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-00-003",
+        "quantity": "14",
+        "unit_price": "48.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "67.55",
+        "total": "743.05"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-00-004",
+        "quantity": "13",
+        "unit_price": "520.23",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "676.30",
+        "total": "7439.29"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-00-005",
+        "quantity": "6",
+        "unit_price": "518.73",
+        "discount": {
+          "amount": "155.62",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "295.68",
+        "total": "3252.44"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-00-006",
+        "quantity": "14",
+        "unit_price": "4.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "5.85",
+        "total": "64.37"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-00-007",
+        "quantity": "12",
+        "unit_price": "198.16",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "237.79",
+        "total": "2615.71"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-00-008",
+        "quantity": "14",
+        "unit_price": "99.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "139.83",
+        "total": "1538.15"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "16268.91",
+        "amount": "1626.89"
+      }
+    ],
+    "subtotal": "16268.91",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1626.89",
+    "grand_total": "17895.80",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

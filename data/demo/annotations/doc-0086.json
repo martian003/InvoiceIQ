@@ -1,0 +1,288 @@
+{
+  "document_id": "doc-0086",
+  "document_path": "documents/doc-0086.pdf",
+  "annotation_path": "annotations/doc-0086.json",
+  "format": "digital_pdf",
+  "category": "wholesale",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0086",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2998,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nDocument Supplier Bill to\nNo. IQ-00086 Synthetic AntiqueWhite Supply 86 Example Jones Trading 86\nIssued 2025-03-15 14 Sample Avenue 731 Example Road\nDue 2025-04-29 Demo City Sample Town\nOrder PO-2885 United Kingdom United Kingdom\nDEMO-V-0086 DEMO-C-0086\nShip to\n229 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-05-001 Desk organizer 415.21 63 10 0.00 2615.82 28774.05\nIQ-05-002 Label cartridges 422.24 35 10 0.00 1477.84 16256.24\nIQ-05-003 Cable tray 21.63 62 10 0.00 134.11 1475.17\nIQ-05-004 Cable tray 297.13 37 10 549.69 1044.41 11488.53\nSubtotal (excl. tax) 52721.81 Payment\nNet 45 / Bank transfer\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 52721.81 5272.18\nTotal tax 5272.18\nGrand total 57993.99\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00086",
+      "invoice_date": "2025-03-15",
+      "due_date": "2025-04-29",
+      "purchase_order": "PO-2885"
+    },
+    "vendor": {
+      "name": "Synthetic AntiqueWhite Supply 86",
+      "address": {
+        "street": "14 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0086"
+    },
+    "customer": {
+      "name": "Example Jones Trading 86",
+      "address": {
+        "street": "731 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0086"
+    },
+    "billing_address": {
+      "street": "731 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "229 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-001",
+        "quantity": "63",
+        "unit_price": "415.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "2615.82",
+        "total": "28774.05"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-002",
+        "quantity": "35",
+        "unit_price": "422.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1477.84",
+        "total": "16256.24"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-003",
+        "quantity": "62",
+        "unit_price": "21.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "134.11",
+        "total": "1475.17"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-004",
+        "quantity": "37",
+        "unit_price": "297.13",
+        "discount": {
+          "amount": "549.69",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1044.41",
+        "total": "11488.53"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "52721.81",
+        "amount": "5272.18"
+      }
+    ],
+    "subtotal": "52721.81",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "5272.18",
+    "grand_total": "57993.99",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00086",
+      "invoice_date": "2025-03-15",
+      "due_date": "2025-04-29",
+      "purchase_order": "PO-2885"
+    },
+    "vendor": {
+      "name": "Synthetic AntiqueWhite Supply 86",
+      "address": {
+        "street": "14 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0086"
+    },
+    "customer": {
+      "name": "Example Jones Trading 86",
+      "address": {
+        "street": "731 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0086"
+    },
+    "billing_address": {
+      "street": "731 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "229 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-05-001",
+        "quantity": "63",
+        "unit_price": "415.21",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "2615.82",
+        "total": "28774.05"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-05-002",
+        "quantity": "35",
+        "unit_price": "422.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1477.84",
+        "total": "16256.24"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-003",
+        "quantity": "62",
+        "unit_price": "21.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "134.11",
+        "total": "1475.17"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-05-004",
+        "quantity": "37",
+        "unit_price": "297.13",
+        "discount": {
+          "amount": "549.69",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1044.41",
+        "total": "11488.53"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "52721.81",
+        "amount": "5272.18"
+      }
+    ],
+    "subtotal": "52721.81",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "5272.18",
+    "grand_total": "57993.99",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

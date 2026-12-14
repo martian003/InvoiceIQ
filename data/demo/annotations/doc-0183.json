@@ -1,0 +1,290 @@
+{
+  "document_id": "doc-0183",
+  "document_path": "documents/doc-0183.pdf",
+  "annotation_path": "annotations/doc-0183.json",
+  "format": "digital_pdf",
+  "category": "service",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0183",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3054,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nBill to Document Supplier\nExample Rivera Trading 183 Synthetic WhiteSmoke Supply 183\n497 Example Road Issued 2024-05-15 94 Sample Avenue\nSample Town Due 2024-06-14 Demo City\nIndia Order PO-2982 India\nDEMO-C-0183 DEMO-V-0183\nShip to\n595 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nSupport hours 3 35.60 IQ-02-001 0.00 16.29 18 106.80\nData preparation 8 495.88 IQ-02-002 0.00 605.14 18 3967.04\nCatalog updates 4 285.57 IQ-02-003 57.11 165.53 18 1085.17\nEquipment inspection 13 260.92 IQ-02-004 0.00 517.42 18 3391.96\nSubtotal (excl. tax) 7246.59\nInvoice discount 0.00\nShipping 0.00\nGST 18% on 7246.59 1304.38\nTotal tax 1304.38\nGrand total 8550.97\nPayment\nNet 30 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00183",
+      "invoice_date": "2024-05-15",
+      "due_date": "2024-06-14",
+      "purchase_order": "PO-2982"
+    },
+    "vendor": {
+      "name": "Synthetic WhiteSmoke Supply 183",
+      "address": {
+        "street": "94 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0183"
+    },
+    "customer": {
+      "name": "Example Rivera Trading 183",
+      "address": {
+        "street": "497 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0183"
+    },
+    "billing_address": {
+      "street": "497 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "595 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Support hours",
+        "sku": "IQ-02-001",
+        "quantity": "3",
+        "unit_price": "35.60",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "16.29",
+        "total": "106.80"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-02-002",
+        "quantity": "8",
+        "unit_price": "495.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "605.14",
+        "total": "3967.04"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-02-003",
+        "quantity": "4",
+        "unit_price": "285.57",
+        "discount": {
+          "amount": "57.11",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "165.53",
+        "total": "1085.17"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-02-004",
+        "quantity": "13",
+        "unit_price": "260.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "517.42",
+        "total": "3391.96"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "18",
+        "taxable_base": "7246.59",
+        "amount": "1304.38"
+      }
+    ],
+    "subtotal": "7246.59",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1304.38",
+    "grand_total": "8550.97",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": null,
+      "invoice_date": "2024-05-15",
+      "due_date": "2024-06-14",
+      "purchase_order": "PO-2982"
+    },
+    "vendor": {
+      "name": "Synthetic WhiteSmoke Supply 183",
+      "address": {
+        "street": "94 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0183"
+    },
+    "customer": {
+      "name": "Example Rivera Trading 183",
+      "address": {
+        "street": "497 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0183"
+    },
+    "billing_address": {
+      "street": "497 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "595 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Support hours",
+        "sku": "IQ-02-001",
+        "quantity": "3",
+        "unit_price": "35.60",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "16.29",
+        "total": "106.80"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-02-002",
+        "quantity": "8",
+        "unit_price": "495.88",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "605.14",
+        "total": "3967.04"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-02-003",
+        "quantity": "4",
+        "unit_price": "285.57",
+        "discount": {
+          "amount": "57.11",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "165.53",
+        "total": "1085.17"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-02-004",
+        "quantity": "13",
+        "unit_price": "260.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "517.42",
+        "total": "3391.96"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "18",
+        "taxable_base": "7246.59",
+        "amount": "1304.38"
+      }
+    ],
+    "subtotal": "7246.59",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1304.38",
+    "grand_total": "8550.97",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.number"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.number",
+      "message": null
+    }
+  ]
+}

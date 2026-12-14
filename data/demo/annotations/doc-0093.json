@@ -1,0 +1,311 @@
+{
+  "document_id": "doc-0093",
+  "document_path": "documents/doc-0093.pdf",
+  "annotation_path": "annotations/doc-0093.json",
+  "format": "scanned_pdf",
+  "category": "service",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0093",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 60852,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Bill to Document\nSynthetic Sienna Supply 93 Example Aguirre Trading 93 No. IQ-00093\n390 Sample Avenue 690 Example Road Issued 2024-09-13\nDemo City Sample Town Due 2024-09-13\nUnited Kingdom United Kingdom Order PO-2892\nDEMO-V-0093 DEMO-C-0093\nShip to\n935 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nCatalog updates IQ-12-001 15 428.48 321.36 7327.01\nCatalog updates IQ-12-002 3 575.56 0.00 2072.02\nCatalog updates IQ-12-003 2 431.49 0.00 1035.58\nSubtotal (excl. tax) 8695.50\nInvoice discount 0.00\nShipping 0.00\nGrand total 10434.61\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00093",
+      "invoice_date": "2024-09-13",
+      "due_date": "2024-09-13",
+      "purchase_order": "PO-2892"
+    },
+    "vendor": {
+      "name": "Synthetic Sienna Supply 93",
+      "address": {
+        "street": "390 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0093"
+    },
+    "customer": {
+      "name": "Example Aguirre Trading 93",
+      "address": {
+        "street": "690 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0093"
+    },
+    "billing_address": {
+      "street": "690 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "935 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-12-001",
+        "quantity": "15",
+        "unit_price": "428.48",
+        "discount": {
+          "amount": "321.36",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "1221.17",
+        "total": "7327.01"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-12-002",
+        "quantity": "3",
+        "unit_price": "575.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "345.34",
+        "total": "2072.02"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-12-003",
+        "quantity": "2",
+        "unit_price": "431.49",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "20",
+        "tax_amount": "172.60",
+        "total": "1035.58"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "20",
+        "taxable_base": "8695.50",
+        "amount": "1739.11"
+      }
+    ],
+    "subtotal": "8695.50",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1739.11",
+    "grand_total": "10434.61",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00093",
+      "invoice_date": "2024-09-13",
+      "due_date": "2024-09-13",
+      "purchase_order": "PO-2892"
+    },
+    "vendor": {
+      "name": "Synthetic Sienna Supply 93",
+      "address": {
+        "street": "390 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0093"
+    },
+    "customer": {
+      "name": "Example Aguirre Trading 93",
+      "address": {
+        "street": "690 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0093"
+    },
+    "billing_address": {
+      "street": "690 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "935 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-12-001",
+        "quantity": "15",
+        "unit_price": "428.48",
+        "discount": {
+          "amount": "321.36",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "7327.01"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-12-002",
+        "quantity": "3",
+        "unit_price": "575.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2072.02"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-12-003",
+        "quantity": "2",
+        "unit_price": "431.49",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "1035.58"
+      }
+    ],
+    "taxes": null,
+    "subtotal": "8695.50",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": null,
+    "grand_total": "10434.61",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "taxes",
+    "total_tax",
+    "line_items.0.tax_amount",
+    "line_items.0.tax_rate",
+    "line_items.1.tax_amount",
+    "line_items.1.tax_rate",
+    "line_items.2.tax_amount",
+    "line_items.2.tax_rate"
+  ],
+  "corruptions": [],
+  "image_degradations": [
+    {
+      "name": "rotation",
+      "value": 90
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "taxes",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "total_tax",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_rate",
+      "message": null
+    }
+  ]
+}

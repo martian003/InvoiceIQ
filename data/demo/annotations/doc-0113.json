@@ -1,0 +1,398 @@
+{
+  "document_id": "doc-0113",
+  "document_path": "documents/doc-0113.pdf",
+  "annotation_path": "annotations/doc-0113.json",
+  "format": "digital_pdf",
+  "category": "wholesale",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0113",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3123,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nSupplier Bill to Document\nSynthetic SaddleBrown Supply 113 Example Mitchell Trading 113 No. IQ-00113\n184 Sample Avenue 919 Example Road Issued 2024-03-16\nDemo City Sample Town Due 2024-04-15\nIreland Ireland Order PO-2912\nDEMO-V-0113 DEMO-C-0113\nShip to\n394 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-12-001 Label cartridges 65 111.51 362.41 10 625.98 6885.74\nIQ-12-002 Packing rolls 75 250.69 0.00 10 1709.25 18801.75\nIQ-12-003 Archive box 81 248.48 0.00 10 1829.72 20126.88\nIQ-12-004 Cable tray 73 519.40 0.00 10 3446.93 37916.20\nIQ-12-005 Desk organizer 95 499.42 2372.25 10 4097.51 45072.65\nIQ-12-006 Archive box 32 298.25 0.00 10 867.64 9544.00\nIQ-12-007 Archive box 16 195.77 0.00 10 284.76 3132.32\nIQ-12-008 Archive box 52 173.63 0.00 10 820.80 9028.76\nSubtotal (excl. tax) 136825.71\nInvoice discount 0.00\nShipping 0.00\nVAT 10% on 136825.71 13682.59\nTotal tax 13682.59\nGrand total 150515.30\nPayment\nNet 30 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00113",
+      "invoice_date": "2024-03-16",
+      "due_date": "2024-04-15",
+      "purchase_order": "PO-2912"
+    },
+    "vendor": {
+      "name": "Synthetic SaddleBrown Supply 113",
+      "address": {
+        "street": "184 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0113"
+    },
+    "customer": {
+      "name": "Example Mitchell Trading 113",
+      "address": {
+        "street": "919 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0113"
+    },
+    "billing_address": {
+      "street": "919 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "394 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-12-001",
+        "quantity": "65",
+        "unit_price": "111.51",
+        "discount": {
+          "amount": "362.41",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "625.98",
+        "total": "6885.74"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-12-002",
+        "quantity": "75",
+        "unit_price": "250.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1709.25",
+        "total": "18801.75"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-12-003",
+        "quantity": "81",
+        "unit_price": "248.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1829.72",
+        "total": "20126.88"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-12-004",
+        "quantity": "73",
+        "unit_price": "519.40",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "3446.93",
+        "total": "37916.20"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-12-005",
+        "quantity": "95",
+        "unit_price": "499.42",
+        "discount": {
+          "amount": "2372.25",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "4097.51",
+        "total": "45072.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-12-006",
+        "quantity": "32",
+        "unit_price": "298.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "867.64",
+        "total": "9544.00"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-12-007",
+        "quantity": "16",
+        "unit_price": "195.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "284.76",
+        "total": "3132.32"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-12-008",
+        "quantity": "52",
+        "unit_price": "173.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "820.80",
+        "total": "9028.76"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "136825.71",
+        "amount": "13682.59"
+      }
+    ],
+    "subtotal": "136825.71",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "13682.59",
+    "grand_total": "150508.30",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00113",
+      "invoice_date": "2024-03-16",
+      "due_date": "2024-04-15",
+      "purchase_order": "PO-2912"
+    },
+    "vendor": {
+      "name": "Synthetic SaddleBrown Supply 113",
+      "address": {
+        "street": "184 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0113"
+    },
+    "customer": {
+      "name": "Example Mitchell Trading 113",
+      "address": {
+        "street": "919 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0113"
+    },
+    "billing_address": {
+      "street": "919 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "394 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-12-001",
+        "quantity": "65",
+        "unit_price": "111.51",
+        "discount": {
+          "amount": "362.41",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "625.98",
+        "total": "6885.74"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-12-002",
+        "quantity": "75",
+        "unit_price": "250.69",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1709.25",
+        "total": "18801.75"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-12-003",
+        "quantity": "81",
+        "unit_price": "248.48",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "1829.72",
+        "total": "20126.88"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-12-004",
+        "quantity": "73",
+        "unit_price": "519.40",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "3446.93",
+        "total": "37916.20"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-12-005",
+        "quantity": "95",
+        "unit_price": "499.42",
+        "discount": {
+          "amount": "2372.25",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "4097.51",
+        "total": "45072.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-12-006",
+        "quantity": "32",
+        "unit_price": "298.25",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "867.64",
+        "total": "9544.00"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-12-007",
+        "quantity": "16",
+        "unit_price": "195.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "284.76",
+        "total": "3132.32"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-12-008",
+        "quantity": "52",
+        "unit_price": "173.63",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "820.80",
+        "total": "9028.76"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "136825.71",
+        "amount": "13682.59"
+      }
+    ],
+    "subtotal": "136825.71",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "13682.59",
+    "grand_total": "150515.30",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "grand_total",
+      "intended": "150508.30",
+      "displayed": "150515.30"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "grand_total",
+      "message": null
+    }
+  ]
+}

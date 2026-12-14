@@ -1,0 +1,482 @@
+{
+  "document_id": "doc-0118",
+  "document_path": "documents/doc-0118.jpg",
+  "annotation_path": "annotations/doc-0118.json",
+  "format": "jpeg",
+  "category": "indian_gst",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0118",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 100164,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nDocument Supplier Bill to\nNo. IQ-00118 Synthetic Maroon Supply 118 Example Brown Trading 118\nIssued 2024-10-02 629 Sample Avenue 671 Example Road\nDue 2024-11-16 Demo City Sample Town\nOrder PO-2917 India India\nDEMO-V-0118 DEMO-C-0118\nShip to\n101 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-17-001 Archive box 265.77 12 18 0.00 574.06 3763.30\nIQ-17-002 Packing rolls 578.53 7 18 0.00 728.95 4778.66\nIQ-17-003 Archive box 158.19 12 18 0.00 341.69 2239.97\nIQ-17-004 Packing rolls 313.93 12 18 188.36 644.18 4222.98\nIQ-17-005 Archive box 246.58 15 18 0.00 665.77 4364.47\nIQ-17-006 Packing rolls 538.18 6 18 0.00 581.23 3810.31\nIQ-17-007 Label cartridges 186.22 5 18 0.00 167.60 1098.70\nIQ-17-008 Archive box 458.75 14 18 321.13 1098.25 7199.62\nIQ-17-009 Desk organizer 151.89 14 18 0.00 382.76 2509.22\nIQ-17-010 Label cartridges 489.90 5 18 0.00 440.91 2890.41\nIQ-17-011 Packing rolls 543.71 13 18 0.00 1272.28 8340.51\nSubtotal (excl. tax) 38320.47 Payment\nNet 45 / Card\nInvoice discount 0.00\nShipping 8.69\nCGST 9% on 38320.47 3448.87\nSGST 9% on 38320.47 3448.81\nTotal tax 6897.68\nGrand total 45226.84\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00118",
+      "invoice_date": "2024-10-02",
+      "due_date": "2024-11-16",
+      "purchase_order": "PO-2917"
+    },
+    "vendor": {
+      "name": "Synthetic Maroon Supply 118",
+      "address": {
+        "street": "629 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0118"
+    },
+    "customer": {
+      "name": "Example Brown Trading 118",
+      "address": {
+        "street": "671 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0118"
+    },
+    "billing_address": {
+      "street": "671 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "101 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-001",
+        "quantity": "12",
+        "unit_price": "265.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "574.06",
+        "total": "3763.30"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-002",
+        "quantity": "7",
+        "unit_price": "578.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "728.95",
+        "total": "4778.66"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-003",
+        "quantity": "12",
+        "unit_price": "158.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "341.69",
+        "total": "2239.97"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-004",
+        "quantity": "12",
+        "unit_price": "313.93",
+        "discount": {
+          "amount": "188.36",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "644.18",
+        "total": "4222.98"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-005",
+        "quantity": "15",
+        "unit_price": "246.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "665.77",
+        "total": "4364.47"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-006",
+        "quantity": "6",
+        "unit_price": "538.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "581.23",
+        "total": "3810.31"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-007",
+        "quantity": "5",
+        "unit_price": "186.22",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "167.60",
+        "total": "1098.70"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-008",
+        "quantity": "14",
+        "unit_price": "458.75",
+        "discount": {
+          "amount": "321.13",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1098.25",
+        "total": "7199.62"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-009",
+        "quantity": "14",
+        "unit_price": "151.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "382.76",
+        "total": "2509.22"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-010",
+        "quantity": "5",
+        "unit_price": "489.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "440.91",
+        "total": "2890.41"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-011",
+        "quantity": "13",
+        "unit_price": "543.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1272.28",
+        "total": "8340.51"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "38320.47",
+        "amount": "3448.87"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "38320.47",
+        "amount": "3448.81"
+      }
+    ],
+    "subtotal": "38320.47",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "8.69",
+    "total_tax": "6897.68",
+    "grand_total": "45226.84",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00118",
+      "invoice_date": "2024-10-02",
+      "due_date": "2024-11-16",
+      "purchase_order": "PO-2917"
+    },
+    "vendor": {
+      "name": "Synthetic Maroon Supply 118",
+      "address": {
+        "street": "629 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0118"
+    },
+    "customer": {
+      "name": "Example Brown Trading 118",
+      "address": {
+        "street": "671 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0118"
+    },
+    "billing_address": {
+      "street": "671 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "101 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-001",
+        "quantity": "12",
+        "unit_price": "265.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "574.06",
+        "total": "3763.30"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-002",
+        "quantity": "7",
+        "unit_price": "578.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "728.95",
+        "total": "4778.66"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-003",
+        "quantity": "12",
+        "unit_price": "158.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "341.69",
+        "total": "2239.97"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-004",
+        "quantity": "12",
+        "unit_price": "313.93",
+        "discount": {
+          "amount": "188.36",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "644.18",
+        "total": "4222.98"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-005",
+        "quantity": "15",
+        "unit_price": "246.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "665.77",
+        "total": "4364.47"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-006",
+        "quantity": "6",
+        "unit_price": "538.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "581.23",
+        "total": "3810.31"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-007",
+        "quantity": "5",
+        "unit_price": "186.22",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "167.60",
+        "total": "1098.70"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-008",
+        "quantity": "14",
+        "unit_price": "458.75",
+        "discount": {
+          "amount": "321.13",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1098.25",
+        "total": "7199.62"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-009",
+        "quantity": "14",
+        "unit_price": "151.89",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "382.76",
+        "total": "2509.22"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-010",
+        "quantity": "5",
+        "unit_price": "489.90",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "440.91",
+        "total": "2890.41"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-011",
+        "quantity": "13",
+        "unit_price": "543.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "1272.28",
+        "total": "8340.51"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "38320.47",
+        "amount": "3448.87"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "38320.47",
+        "amount": "3448.81"
+      }
+    ],
+    "subtotal": "38320.47",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "8.69",
+    "total_tax": "6897.68",
+    "grand_total": "45226.84",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

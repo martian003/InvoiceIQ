@@ -1,0 +1,306 @@
+{
+  "document_id": "doc-0176",
+  "document_path": "documents/doc-0176.pdf",
+  "annotation_path": "annotations/doc-0176.json",
+  "format": "digital_pdf",
+  "category": "wholesale",
+  "template_id": "folio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0176",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2915,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nDocument Bill to\nNo. IQ-00176 Example Gonzalez Trading 176\nIssued 2025-01-23 29 Example Road\nDue 2025-02-07 Sample Town\nOrder PO-2975 India\nDEMO-C-0176\nShip to\n644 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nCode Units Goods / services Unit Tax % Tax Reduction Extended\nIQ-15-001 88 Cable tray 566.47 12 5341.00 0.00 49849.36\nIQ-15-002 32 Cable tray 47.63 12 155.14 76.21 1447.95\nIQ-15-003 31 Packing rolls 297.00 12 986.46 0.00 9207.00\nIQ-15-004 45 Packing rolls 357.44 12 1723.37 0.00 16084.80\nIQ-15-005 70 Cable tray 2.97 12 22.27 0.00 207.90\nSubtotal (excl. tax) 68568.77 Payment\nNet 15 / Card\nInvoice discount 0.00\nShipping 0.00\nIGST 12% on 68568.77 8228.24\nTotal tax 8228.24\nGrand total 76797.01\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00176",
+      "invoice_date": "2025-01-23",
+      "due_date": "2025-02-07",
+      "purchase_order": "PO-2975"
+    },
+    "vendor": {
+      "name": "Synthetic Indigo Supply 176",
+      "address": {
+        "street": "914 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0176"
+    },
+    "customer": {
+      "name": "Example Gonzalez Trading 176",
+      "address": {
+        "street": "29 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0176"
+    },
+    "billing_address": {
+      "street": "29 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "644 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-001",
+        "quantity": "88",
+        "unit_price": "566.47",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "5341.00",
+        "total": "49849.36"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-002",
+        "quantity": "32",
+        "unit_price": "47.63",
+        "discount": {
+          "amount": "76.21",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "155.14",
+        "total": "1447.95"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-003",
+        "quantity": "31",
+        "unit_price": "297.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "986.46",
+        "total": "9207.00"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-004",
+        "quantity": "45",
+        "unit_price": "357.44",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "1723.37",
+        "total": "16084.80"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-005",
+        "quantity": "70",
+        "unit_price": "2.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "22.27",
+        "total": "207.90"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "12",
+        "taxable_base": "68568.77",
+        "amount": "8228.24"
+      }
+    ],
+    "subtotal": "68568.77",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "8228.24",
+    "grand_total": "76797.01",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00176",
+      "invoice_date": "2025-01-23",
+      "due_date": "2025-02-07",
+      "purchase_order": "PO-2975"
+    },
+    "vendor": null,
+    "customer": {
+      "name": "Example Gonzalez Trading 176",
+      "address": {
+        "street": "29 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0176"
+    },
+    "billing_address": {
+      "street": "29 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "644 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-001",
+        "quantity": "88",
+        "unit_price": "566.47",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "5341.00",
+        "total": "49849.36"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-002",
+        "quantity": "32",
+        "unit_price": "47.63",
+        "discount": {
+          "amount": "76.21",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "155.14",
+        "total": "1447.95"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-003",
+        "quantity": "31",
+        "unit_price": "297.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "986.46",
+        "total": "9207.00"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-15-004",
+        "quantity": "45",
+        "unit_price": "357.44",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "1723.37",
+        "total": "16084.80"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-15-005",
+        "quantity": "70",
+        "unit_price": "2.97",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "22.27",
+        "total": "207.90"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "IGST",
+        "rate": "12",
+        "taxable_base": "68568.77",
+        "amount": "8228.24"
+      }
+    ],
+    "subtotal": "68568.77",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "8228.24",
+    "grand_total": "76797.01",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 15",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "vendor"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "vendor",
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "document_id": "doc-0078",
+  "document_path": "documents/doc-0078.pdf",
+  "annotation_path": "annotations/doc-0078.json",
+  "format": "digital_pdf",
+  "category": "retail_receipt",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0078",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2956,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nDocument Supplier Bill to\nNo. IQ-00078 Synthetic Yellow Supply 78 Example Campos Trading 78\nIssued 2025-11-24 349 Sample Avenue 403 Example Road\nDue 2025-11-24 Demo City Sample Town\nOrder PO-2877 Ireland Ireland\nDEMO-V-0078 DEMO-C-0078\nShip to\n783 Test Lane, Sample Town, Ireland\nEUR  /  Tax-inclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-17-001 Label cartridges 96.99 10 5 0.00 46.19 969.90\nIQ-17-002 Packing rolls 52.92 15 5 0.00 37.80 793.80\nIQ-17-003 Desk organizer 372.09 3 5 0.00 53.16 1116.27\nIQ-17-004 Label cartridges 549.49 10 5 274.75 248.58 5220.15\nSubtotal (excl. tax) 7721.39 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nVAT 5% on 7714.39 385.73\nTotal tax 385.73\nGrand total 8100.12\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00078",
+      "invoice_date": "2025-11-24",
+      "due_date": "2025-11-24",
+      "purchase_order": "PO-2877"
+    },
+    "vendor": {
+      "name": "Synthetic Yellow Supply 78",
+      "address": {
+        "street": "349 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0078"
+    },
+    "customer": {
+      "name": "Example Campos Trading 78",
+      "address": {
+        "street": "403 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0078"
+    },
+    "billing_address": {
+      "street": "403 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "783 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-001",
+        "quantity": "10",
+        "unit_price": "96.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "46.19",
+        "total": "969.90"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-002",
+        "quantity": "15",
+        "unit_price": "52.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "37.80",
+        "total": "793.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-003",
+        "quantity": "3",
+        "unit_price": "372.09",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "53.16",
+        "total": "1116.27"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-004",
+        "quantity": "10",
+        "unit_price": "549.49",
+        "discount": {
+          "amount": "274.75",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "248.58",
+        "total": "5220.15"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "7714.39",
+        "amount": "385.73"
+      }
+    ],
+    "subtotal": "7714.39",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "385.73",
+    "grand_total": "8100.12",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00078",
+      "invoice_date": "2025-11-24",
+      "due_date": "2025-11-24",
+      "purchase_order": "PO-2877"
+    },
+    "vendor": {
+      "name": "Synthetic Yellow Supply 78",
+      "address": {
+        "street": "349 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0078"
+    },
+    "customer": {
+      "name": "Example Campos Trading 78",
+      "address": {
+        "street": "403 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0078"
+    },
+    "billing_address": {
+      "street": "403 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "783 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-001",
+        "quantity": "10",
+        "unit_price": "96.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "46.19",
+        "total": "969.90"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-17-002",
+        "quantity": "15",
+        "unit_price": "52.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "37.80",
+        "total": "793.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-003",
+        "quantity": "3",
+        "unit_price": "372.09",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "53.16",
+        "total": "1116.27"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-17-004",
+        "quantity": "10",
+        "unit_price": "549.49",
+        "discount": {
+          "amount": "274.75",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "248.58",
+        "total": "5220.15"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "7714.39",
+        "amount": "385.73"
+      }
+    ],
+    "subtotal": "7721.39",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "385.73",
+    "grand_total": "8100.12",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "subtotal",
+      "intended": "7714.39",
+      "displayed": "7721.39"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "subtotal",
+      "message": null
+    }
+  ]
+}

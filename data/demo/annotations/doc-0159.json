@@ -1,0 +1,196 @@
+{
+  "document_id": "doc-0159",
+  "document_path": "documents/doc-0159.pdf",
+  "annotation_path": "annotations/doc-0159.json",
+  "format": "digital_pdf",
+  "category": "retail_receipt",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0159",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2538,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nBill to Document Supplier\nExample Gardner Trading 159 No. IQ-00159 Synthetic DeepPink Supply 159\n20 Example Road Issued 2025-10-17 459 Sample Avenue\nSample Town Due 2025-10-17 Demo City\nUnited States Order PO-2958 United States\nShip to\n216 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nDesk organizer 13 540.04 IQ-18-001 0.00 0.00 0 7020.52\nSubtotal (excl. tax) 7020.52\nInvoice discount 0.00\nShipping 0.00\nTotal tax 0.00\nGrand total 7020.52\nPayment\nDue on receipt / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00159",
+      "invoice_date": "2025-10-17",
+      "due_date": "2025-10-17",
+      "purchase_order": "PO-2958"
+    },
+    "vendor": {
+      "name": "Synthetic DeepPink Supply 159",
+      "address": {
+        "street": "459 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Gardner Trading 159",
+      "address": {
+        "street": "20 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "20 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "216 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-001",
+        "quantity": "13",
+        "unit_price": "540.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "7020.52"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "7020.52",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "7020.52",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00159",
+      "invoice_date": "2025-10-17",
+      "due_date": "2025-10-17",
+      "purchase_order": "PO-2958"
+    },
+    "vendor": {
+      "name": "Synthetic DeepPink Supply 159",
+      "address": {
+        "street": "459 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Gardner Trading 159",
+      "address": {
+        "street": "20 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "20 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "216 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-18-001",
+        "quantity": "13",
+        "unit_price": "540.04",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "7020.52"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "7020.52",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "0.00",
+    "grand_total": "7020.52",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

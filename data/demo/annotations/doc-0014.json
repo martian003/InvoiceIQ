@@ -1,0 +1,320 @@
+{
+  "document_id": "doc-0014",
+  "document_path": "documents/doc-0014.pdf",
+  "annotation_path": "annotations/doc-0014.json",
+  "format": "digital_pdf",
+  "category": "wholesale",
+  "template_id": "statement",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0014",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3057,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Wholesale Invoice\nDocument Supplier Bill to\nNo. IQ-00014 Synthetic IndianRed Supply 14 Example Bernard Trading 14\nIssued 2024-04-15 597 Sample Avenue 301 Example Road\nDue 2024-04-15 Demo City Sample Town\nOrder PO-2813 Ireland Ireland\nDEMO-V-0014 DEMO-C-0014\nShip to\n490 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nRef Article Rate Count Levy % Adj. Levy Line total\nIQ-13-001 Desk organizer 239.00 41 5 0.00 489.95 10288.95\nIQ-13-002 Cable tray 11.77 50 5 0.00 29.43 617.93\nIQ-13-003 Archive box 182.27 28 5 0.00 255.18 5358.74\nIQ-13-004 Packing rolls 365.14 18 5 328.63 312.19 6556.08\nIQ-13-005 Label cartridges 420.53 28 5 0.00 588.74 12363.58\nSubtotal (excl. tax) 33509.79 Payment\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nVAT 5% on 33509.79 1675.49\nTotal tax 1675.49\nGrand total 35192.28\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00014",
+      "invoice_date": "2024-04-15",
+      "due_date": "2024-04-15",
+      "purchase_order": "PO-2813"
+    },
+    "vendor": {
+      "name": "Synthetic IndianRed Supply 14",
+      "address": {
+        "street": "597 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0014"
+    },
+    "customer": {
+      "name": "Example Bernard Trading 14",
+      "address": {
+        "street": "301 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0014"
+    },
+    "billing_address": {
+      "street": "301 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "490 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-13-001",
+        "quantity": "41",
+        "unit_price": "239.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "489.95",
+        "total": "10288.95"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-002",
+        "quantity": "50",
+        "unit_price": "11.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "29.43",
+        "total": "617.93"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-003",
+        "quantity": "28",
+        "unit_price": "182.27",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "255.18",
+        "total": "5358.74"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-004",
+        "quantity": "18",
+        "unit_price": "365.14",
+        "discount": {
+          "amount": "328.63",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "312.19",
+        "total": "6556.08"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-005",
+        "quantity": "28",
+        "unit_price": "420.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "588.74",
+        "total": "12363.58"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "33509.79",
+        "amount": "1675.49"
+      }
+    ],
+    "subtotal": "33509.79",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1675.49",
+    "grand_total": "35185.28",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00014",
+      "invoice_date": "2024-04-15",
+      "due_date": "2024-04-15",
+      "purchase_order": "PO-2813"
+    },
+    "vendor": {
+      "name": "Synthetic IndianRed Supply 14",
+      "address": {
+        "street": "597 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0014"
+    },
+    "customer": {
+      "name": "Example Bernard Trading 14",
+      "address": {
+        "street": "301 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0014"
+    },
+    "billing_address": {
+      "street": "301 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "490 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-13-001",
+        "quantity": "41",
+        "unit_price": "239.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "489.95",
+        "total": "10288.95"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-13-002",
+        "quantity": "50",
+        "unit_price": "11.77",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "29.43",
+        "total": "617.93"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-13-003",
+        "quantity": "28",
+        "unit_price": "182.27",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "255.18",
+        "total": "5358.74"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-13-004",
+        "quantity": "18",
+        "unit_price": "365.14",
+        "discount": {
+          "amount": "328.63",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "312.19",
+        "total": "6556.08"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-13-005",
+        "quantity": "28",
+        "unit_price": "420.53",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "588.74",
+        "total": "12363.58"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "5",
+        "taxable_base": "33509.79",
+        "amount": "1675.49"
+      }
+    ],
+    "subtotal": "33509.79",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "1675.49",
+    "grand_total": "35192.28",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [
+    {
+      "field": "grand_total",
+      "intended": "35185.28",
+      "displayed": "35192.28"
+    }
+  ],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "total_mismatch",
+      "outcome": "error",
+      "field": "grand_total",
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "document_id": "doc-0035",
+  "document_path": "documents/doc-0035.pdf",
+  "annotation_path": "annotations/doc-0035.json",
+  "format": "digital_pdf",
+  "category": "discounted",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0035",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 3086,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic Indigo Supply 35 Example Cohen Trading 35 No. IQ-00035\n81 Sample Avenue 155 Example Road Issued 2025-08-02\nDemo City Sample Town Due 2025-09-16\nIreland Ireland Order PO-2834\nDEMO-V-0035 DEMO-C-0035\nShip to\n768 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nPacking rolls 6 IQ-14-001 77.79 0.00 10 46.67 513.41\nLabel cartridges 10 IQ-14-002 150.71 0.00 10 150.71 1657.81\nCable tray 14 IQ-14-003 370.13 259.09 10 492.27 5415.00\nCable tray 10 IQ-14-004 444.85 0.00 10 444.85 4893.35\nPacking rolls 1 IQ-14-005 401.61 0.00 10 40.16 441.77\nPacking rolls 1 IQ-14-006 120.73 0.00 10 12.07 132.80\nPacking rolls 12 IQ-14-007 502.15 301.29 10 572.45 6296.96\nPacking rolls 15 IQ-14-008 225.20 0.00 10 337.80 3715.80\nDesk organizer 1 IQ-14-009 121.38 0.00 10 12.14 133.52\nPayment Subtotal (excl. tax) 21091.30\nNet 45 / Direct debit\nInvoice discount 843.65\nShipping 0.00\nVAT 10% on 21091.30 2109.12\nTotal tax 2109.12\nGrand total 22356.77\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00035",
+      "invoice_date": "2025-08-02",
+      "due_date": "2025-09-16",
+      "purchase_order": "PO-2834"
+    },
+    "vendor": {
+      "name": "Synthetic Indigo Supply 35",
+      "address": {
+        "street": "81 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0035"
+    },
+    "customer": {
+      "name": "Example Cohen Trading 35",
+      "address": {
+        "street": "155 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0035"
+    },
+    "billing_address": {
+      "street": "155 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "768 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-001",
+        "quantity": "6",
+        "unit_price": "77.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "46.67",
+        "total": "513.41"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-002",
+        "quantity": "10",
+        "unit_price": "150.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "150.71",
+        "total": "1657.81"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-003",
+        "quantity": "14",
+        "unit_price": "370.13",
+        "discount": {
+          "amount": "259.09",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "492.27",
+        "total": "5415.00"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-004",
+        "quantity": "10",
+        "unit_price": "444.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "444.85",
+        "total": "4893.35"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-005",
+        "quantity": "1",
+        "unit_price": "401.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "40.16",
+        "total": "441.77"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-006",
+        "quantity": "1",
+        "unit_price": "120.73",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "12.07",
+        "total": "132.80"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-007",
+        "quantity": "12",
+        "unit_price": "502.15",
+        "discount": {
+          "amount": "301.29",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "572.45",
+        "total": "6296.96"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-008",
+        "quantity": "15",
+        "unit_price": "225.20",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "337.80",
+        "total": "3715.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-009",
+        "quantity": "1",
+        "unit_price": "121.38",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "12.14",
+        "total": "133.52"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "21091.30",
+        "amount": "2109.12"
+      }
+    ],
+    "subtotal": "21091.30",
+    "discount": {
+      "amount": "843.65",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2109.12",
+    "grand_total": "22356.77",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00035",
+      "invoice_date": "2025-08-02",
+      "due_date": "2025-09-16",
+      "purchase_order": "PO-2834"
+    },
+    "vendor": {
+      "name": "Synthetic Indigo Supply 35",
+      "address": {
+        "street": "81 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0035"
+    },
+    "customer": {
+      "name": "Example Cohen Trading 35",
+      "address": {
+        "street": "155 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0035"
+    },
+    "billing_address": {
+      "street": "155 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "768 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-001",
+        "quantity": "6",
+        "unit_price": "77.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "46.67",
+        "total": "513.41"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-002",
+        "quantity": "10",
+        "unit_price": "150.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "150.71",
+        "total": "1657.81"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-003",
+        "quantity": "14",
+        "unit_price": "370.13",
+        "discount": {
+          "amount": "259.09",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "492.27",
+        "total": "5415.00"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-004",
+        "quantity": "10",
+        "unit_price": "444.85",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "444.85",
+        "total": "4893.35"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-005",
+        "quantity": "1",
+        "unit_price": "401.61",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "40.16",
+        "total": "441.77"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-006",
+        "quantity": "1",
+        "unit_price": "120.73",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "12.07",
+        "total": "132.80"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-007",
+        "quantity": "12",
+        "unit_price": "502.15",
+        "discount": {
+          "amount": "301.29",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "572.45",
+        "total": "6296.96"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-008",
+        "quantity": "15",
+        "unit_price": "225.20",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "337.80",
+        "total": "3715.80"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-009",
+        "quantity": "1",
+        "unit_price": "121.38",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "12.14",
+        "total": "133.52"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "21091.30",
+        "amount": "2109.12"
+      }
+    ],
+    "subtotal": "21091.30",
+    "discount": {
+      "amount": "843.65",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "2109.12",
+    "grand_total": "22356.77",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

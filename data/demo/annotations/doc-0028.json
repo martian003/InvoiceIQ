@@ -1,0 +1,248 @@
+{
+  "document_id": "doc-0028",
+  "document_path": "documents/doc-0028.pdf",
+  "annotation_path": "annotations/doc-0028.json",
+  "format": "scanned_pdf",
+  "category": "indian_gst",
+  "template_id": "wholesale",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0028",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 64766,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "GST Tax Invoice\nSupplier Document Bill to\nSynthetic Moccasin Supply 28 No. IQ-00028 Example Martin Trading 28\n232 Sample Avenue Issued 2025-12-07 464 Example Road\nDemo City Due 2026-01-06 Sample Town\nIndia Order PO-2827 India\nDEMO-V-0028 DEMO-C-0028\nShip to\n465 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nUnits Stock code Stock item Cost Rebate Tax % Extended\n14 IQ-07-001 Cable tray 323.19 0.00 814.44 18 5339.10\n7 IQ-07-002 Archive box 185.83 65.04 222.44 18 1458.21\nSubtotal (excl. tax) 5760.43\nInvoice discount 0.00\nShipping 39.93\nCGST 9% on 5760.43 518.44\nSGST 9% on 5760.43 518.44\nTotal tax 1036.88\nGrand total 6837.24\nPayment\nNet 30 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00028",
+      "invoice_date": "2025-12-07",
+      "due_date": "2026-01-06",
+      "purchase_order": "PO-2827"
+    },
+    "vendor": {
+      "name": "Synthetic Moccasin Supply 28",
+      "address": {
+        "street": "232 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0028"
+    },
+    "customer": {
+      "name": "Example Martin Trading 28",
+      "address": {
+        "street": "464 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0028"
+    },
+    "billing_address": {
+      "street": "464 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "465 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-07-001",
+        "quantity": "14",
+        "unit_price": "323.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "814.44",
+        "total": "5339.10"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-07-002",
+        "quantity": "7",
+        "unit_price": "185.83",
+        "discount": {
+          "amount": "65.04",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "222.44",
+        "total": "1458.21"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "5760.43",
+        "amount": "518.44"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "5760.43",
+        "amount": "518.44"
+      }
+    ],
+    "subtotal": "5760.43",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "39.93",
+    "total_tax": "1036.88",
+    "grand_total": "6837.24",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00028",
+      "invoice_date": "2025-12-07",
+      "due_date": "2026-01-06",
+      "purchase_order": "PO-2827"
+    },
+    "vendor": {
+      "name": "Synthetic Moccasin Supply 28",
+      "address": {
+        "street": "232 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0028"
+    },
+    "customer": {
+      "name": "Example Martin Trading 28",
+      "address": {
+        "street": "464 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0028"
+    },
+    "billing_address": {
+      "street": "464 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "465 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-07-001",
+        "quantity": "14",
+        "unit_price": "323.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "814.44",
+        "total": "5339.10"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-07-002",
+        "quantity": "7",
+        "unit_price": "185.83",
+        "discount": {
+          "amount": "65.04",
+          "rate": null
+        },
+        "tax_rate": "18",
+        "tax_amount": "222.44",
+        "total": "1458.21"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "CGST",
+        "rate": "9",
+        "taxable_base": "5760.43",
+        "amount": "518.44"
+      },
+      {
+        "name": "SGST",
+        "rate": "9",
+        "taxable_base": "5760.43",
+        "amount": "518.44"
+      }
+    ],
+    "subtotal": "5760.43",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "39.93",
+    "total_tax": "1036.88",
+    "grand_total": "6837.24",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

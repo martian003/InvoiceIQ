@@ -1,0 +1,389 @@
+{
+  "document_id": "doc-0051",
+  "document_path": "documents/doc-0051.pdf",
+  "annotation_path": "annotations/doc-0051.json",
+  "format": "scanned_pdf",
+  "category": "retail_receipt",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "evaluation",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0051",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 102012,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Retail Receipt\nBill to Document\nExample Carlson Trading 51 No. IQ-00051\n539 Example Road Issued 2025-04-05\nSample Town Due 2025-04-05\nIndia Order PO-2850\nDEMO-C-0051\nShip to\n362 Test Lane, Sample Town, India\nINR  /  Tax-inclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nCable tray 1 IQ-10-001 239.01 0.00 5 11.38 239.01\nLabel cartridges 10 IQ-10-002 244.26 0.00 5 116.31 2442.60\nDesk organizer 13 IQ-10-003 364.02 236.61 5 214.08 4495.65\nArchive box 10 IQ-10-004 59.00 0.00 5 28.10 590.00\nLabel cartridges 5 IQ-10-005 263.43 0.00 5 62.72 1317.15\nLabel cartridges 9 IQ-10-006 271.71 0.00 5 116.45 2445.39\nArchive box 14 IQ-10-007 379.26 265.48 5 240.20 5044.16\nArchive box 3 IQ-10-008 210.26 0.00 5 30.04 630.78\nPayment Subtotal (excl. tax) 16385.46\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nGST 5% on 16385.46 819.28\nTotal tax 819.28\nGrand total 17204.74\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00051",
+      "invoice_date": "2025-04-05",
+      "due_date": "2025-04-05",
+      "purchase_order": "PO-2850"
+    },
+    "vendor": {
+      "name": "Synthetic Peru Supply 51",
+      "address": {
+        "street": "706 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0051"
+    },
+    "customer": {
+      "name": "Example Carlson Trading 51",
+      "address": {
+        "street": "539 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0051"
+    },
+    "billing_address": {
+      "street": "539 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "362 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-001",
+        "quantity": "1",
+        "unit_price": "239.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "11.38",
+        "total": "239.01"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-002",
+        "quantity": "10",
+        "unit_price": "244.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "116.31",
+        "total": "2442.60"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-10-003",
+        "quantity": "13",
+        "unit_price": "364.02",
+        "discount": {
+          "amount": "236.61",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "214.08",
+        "total": "4495.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-004",
+        "quantity": "10",
+        "unit_price": "59.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "28.10",
+        "total": "590.00"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-005",
+        "quantity": "5",
+        "unit_price": "263.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "62.72",
+        "total": "1317.15"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-006",
+        "quantity": "9",
+        "unit_price": "271.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "116.45",
+        "total": "2445.39"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-007",
+        "quantity": "14",
+        "unit_price": "379.26",
+        "discount": {
+          "amount": "265.48",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "240.20",
+        "total": "5044.16"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-008",
+        "quantity": "3",
+        "unit_price": "210.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "30.04",
+        "total": "630.78"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "5",
+        "taxable_base": "16385.46",
+        "amount": "819.28"
+      }
+    ],
+    "subtotal": "16385.46",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "819.28",
+    "grand_total": "17204.74",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00051",
+      "invoice_date": "2025-04-05",
+      "due_date": "2025-04-05",
+      "purchase_order": "PO-2850"
+    },
+    "vendor": null,
+    "customer": {
+      "name": "Example Carlson Trading 51",
+      "address": {
+        "street": "539 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0051"
+    },
+    "billing_address": {
+      "street": "539 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "362 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-10-001",
+        "quantity": "1",
+        "unit_price": "239.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "11.38",
+        "total": "239.01"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-002",
+        "quantity": "10",
+        "unit_price": "244.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "116.31",
+        "total": "2442.60"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-10-003",
+        "quantity": "13",
+        "unit_price": "364.02",
+        "discount": {
+          "amount": "236.61",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "214.08",
+        "total": "4495.65"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-004",
+        "quantity": "10",
+        "unit_price": "59.00",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "28.10",
+        "total": "590.00"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-005",
+        "quantity": "5",
+        "unit_price": "263.43",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "62.72",
+        "total": "1317.15"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-10-006",
+        "quantity": "9",
+        "unit_price": "271.71",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "116.45",
+        "total": "2445.39"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-007",
+        "quantity": "14",
+        "unit_price": "379.26",
+        "discount": {
+          "amount": "265.48",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "240.20",
+        "total": "5044.16"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-10-008",
+        "quantity": "3",
+        "unit_price": "210.26",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "5",
+        "tax_amount": "30.04",
+        "total": "630.78"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "5",
+        "taxable_base": "16385.46",
+        "amount": "819.28"
+      }
+    ],
+    "subtotal": "16385.46",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "819.28",
+    "grand_total": "17204.74",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "vendor"
+  ],
+  "corruptions": [],
+  "image_degradations": [
+    {
+      "name": "background_noise",
+      "value": 0.005
+    }
+  ],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "vendor",
+      "message": null
+    }
+  ]
+}

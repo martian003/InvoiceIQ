@@ -1,0 +1,300 @@
+{
+  "document_id": "doc-0169",
+  "document_path": "documents/doc-0169.pdf",
+  "annotation_path": "annotations/doc-0169.json",
+  "format": "scanned_pdf",
+  "category": "tax_exempt",
+  "template_id": "ledger",
+  "page_count": 1,
+  "currency": "USD",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0169",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 73812,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nSupplier Bill to Document\nSynthetic Fuchsia Supply 169 Example Keith Trading 169 No. IQ-00169\n503 Sample Avenue 562 Example Road Issued 2024-11-13\nDemo City Sample Town Due 2024-12-13\nUnited States United States Order PO-2968\nShip to\n242 Test Lane, Sample Town, United States\nUSD  /  Tax-inclusive unit prices\nSKU Description Qty Unit Disc. Tax % Tax Total\nIQ-08-001 Desk organizer 9 294.03 132.31 0 0.00 2513.96\nIQ-08-002 Desk organizer 12 355.92 0.00 0 0.00 4271.04\nIQ-08-003 Label cartridges 10 394.13 0.00 0 0.00 3941.30\nIQ-08-004 Cable tray 11 493.30 0.00 0 0.00 5426.30\nIQ-08-005 Cable tray 7 345.55 120.94 0 0.00 2297.91\nSubtotal (excl. tax) 18450.51\nInvoice discount 738.02\nShipping 33.96\nTotal tax 0.00\nGrand total 17746.45\nPayment\nNet 30 / Bank transfer\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00169",
+      "invoice_date": "2024-11-13",
+      "due_date": "2024-12-13",
+      "purchase_order": "PO-2968"
+    },
+    "vendor": {
+      "name": "Synthetic Fuchsia Supply 169",
+      "address": {
+        "street": "503 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Keith Trading 169",
+      "address": {
+        "street": "562 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "562 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "242 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-001",
+        "quantity": "9",
+        "unit_price": "294.03",
+        "discount": {
+          "amount": "132.31",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2513.96"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-002",
+        "quantity": "12",
+        "unit_price": "355.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4271.04"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-003",
+        "quantity": "10",
+        "unit_price": "394.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3941.30"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-004",
+        "quantity": "11",
+        "unit_price": "493.30",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5426.30"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-005",
+        "quantity": "7",
+        "unit_price": "345.55",
+        "discount": {
+          "amount": "120.94",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2297.91"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "18450.51",
+    "discount": {
+      "amount": "738.02",
+      "rate": null
+    },
+    "shipping": "33.96",
+    "total_tax": "0.00",
+    "grand_total": "17746.45",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00169",
+      "invoice_date": "2024-11-13",
+      "due_date": "2024-12-13",
+      "purchase_order": "PO-2968"
+    },
+    "vendor": {
+      "name": "Synthetic Fuchsia Supply 169",
+      "address": {
+        "street": "503 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Keith Trading 169",
+      "address": {
+        "street": "562 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United States"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "562 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "shipping_address": {
+      "street": "242 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United States"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-001",
+        "quantity": "9",
+        "unit_price": "294.03",
+        "discount": {
+          "amount": "132.31",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2513.96"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-08-002",
+        "quantity": "12",
+        "unit_price": "355.92",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "4271.04"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-08-003",
+        "quantity": "10",
+        "unit_price": "394.13",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "3941.30"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-004",
+        "quantity": "11",
+        "unit_price": "493.30",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "5426.30"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-08-005",
+        "quantity": "7",
+        "unit_price": "345.55",
+        "discount": {
+          "amount": "120.94",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "2297.91"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "18450.51",
+    "discount": {
+      "amount": "738.02",
+      "rate": null
+    },
+    "shipping": "33.96",
+    "total_tax": "0.00",
+    "grand_total": "17746.45",
+    "currency": {
+      "code": "USD",
+      "minor_units": 2
+    },
+    "tax_inclusive": true,
+    "payment": {
+      "terms": "Net 30",
+      "method": "Bank transfer"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

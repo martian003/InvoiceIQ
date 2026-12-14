@@ -1,0 +1,470 @@
+{
+  "document_id": "doc-0147",
+  "document_path": "documents/doc-0147.pdf",
+  "annotation_path": "annotations/doc-0147.json",
+  "format": "scanned_pdf",
+  "category": "service",
+  "template_id": "studio",
+  "page_count": 1,
+  "currency": "INR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0147",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 96001,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Service Invoice\nSupplier Bill to Document\nSynthetic HoneyDew Supply 147 Example Robbins Trading 147 No. IQ-00147\n330 Sample Avenue 262 Example Road Issued 2024-06-21\nDemo City Sample Town Due 2024-06-21\nIndia India Order PO-2946\nDEMO-V-0147 DEMO-C-0147\nShip to\n814 Test Lane, Sample Town, India\nINR  /  Tax-exclusive unit prices\nWork performed Units Ref Fee Credit % Tax Due\nData preparation 2 IQ-06-001 166.79 0.00 12 40.03 373.61\nSupport hours 4 IQ-06-002 478.02 0.00 12 229.45 2141.53\nEquipment inspection 6 IQ-06-003 236.55 70.97 12 161.80 1510.13\nEquipment inspection 11 IQ-06-004 432.07 0.00 12 570.33 5323.10\nData preparation 2 IQ-06-005 189.36 0.00 12 45.45 424.17\nCatalog updates 15 IQ-06-006 129.31 0.00 12 232.76 2172.41\nCatalog updates 8 IQ-06-007 297.83 119.13 12 271.62 2535.13\nCatalog updates 10 IQ-06-008 434.65 0.00 12 521.58 4868.08\nEquipment inspection 12 IQ-06-009 385.34 0.00 12 554.89 5178.97\nCatalog updates 10 IQ-06-010 373.99 0.00 12 448.79 4188.69\nSupport hours 13 IQ-06-011 209.81 136.38 12 310.94 2902.09\nPayment Subtotal (excl. tax) 28230.27\nDue on receipt / Card\nInvoice discount 0.00\nShipping 0.00\nGST 12% on 28230.27 3387.64\nTotal tax 3387.64\nGrand total 31617.91\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00147",
+      "invoice_date": "2024-06-21",
+      "due_date": "2024-06-21",
+      "purchase_order": "PO-2946"
+    },
+    "vendor": {
+      "name": "Synthetic HoneyDew Supply 147",
+      "address": {
+        "street": "330 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0147"
+    },
+    "customer": {
+      "name": "Example Robbins Trading 147",
+      "address": {
+        "street": "262 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0147"
+    },
+    "billing_address": {
+      "street": "262 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "814 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Data preparation",
+        "sku": "IQ-06-001",
+        "quantity": "2",
+        "unit_price": "166.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "40.03",
+        "total": "373.61"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-06-002",
+        "quantity": "4",
+        "unit_price": "478.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "229.45",
+        "total": "2141.53"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-06-003",
+        "quantity": "6",
+        "unit_price": "236.55",
+        "discount": {
+          "amount": "70.97",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "161.80",
+        "total": "1510.13"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-06-004",
+        "quantity": "11",
+        "unit_price": "432.07",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "570.33",
+        "total": "5323.10"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-06-005",
+        "quantity": "2",
+        "unit_price": "189.36",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "45.45",
+        "total": "424.17"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-06-006",
+        "quantity": "15",
+        "unit_price": "129.31",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "232.76",
+        "total": "2172.41"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-06-007",
+        "quantity": "8",
+        "unit_price": "297.83",
+        "discount": {
+          "amount": "119.13",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "271.62",
+        "total": "2535.13"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-06-008",
+        "quantity": "10",
+        "unit_price": "434.65",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "521.58",
+        "total": "4868.08"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-06-009",
+        "quantity": "12",
+        "unit_price": "385.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "554.89",
+        "total": "5178.97"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-06-010",
+        "quantity": "10",
+        "unit_price": "373.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "448.79",
+        "total": "4188.69"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-06-011",
+        "quantity": "13",
+        "unit_price": "209.81",
+        "discount": {
+          "amount": "136.38",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "310.94",
+        "total": "2902.09"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "12",
+        "taxable_base": "28230.27",
+        "amount": "3387.64"
+      }
+    ],
+    "subtotal": "28230.27",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3387.64",
+    "grand_total": "31617.91",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00147",
+      "invoice_date": "2024-06-21",
+      "due_date": "2024-06-21",
+      "purchase_order": "PO-2946"
+    },
+    "vendor": {
+      "name": "Synthetic HoneyDew Supply 147",
+      "address": {
+        "street": "330 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-V-0147"
+    },
+    "customer": {
+      "name": "Example Robbins Trading 147",
+      "address": {
+        "street": "262 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "India"
+      },
+      "tax_id": "DEMO-C-0147"
+    },
+    "billing_address": {
+      "street": "262 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "shipping_address": {
+      "street": "814 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "India"
+    },
+    "line_items": [
+      {
+        "description": "Data preparation",
+        "sku": "IQ-06-001",
+        "quantity": "2",
+        "unit_price": "166.79",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "40.03",
+        "total": "373.61"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-06-002",
+        "quantity": "4",
+        "unit_price": "478.02",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "229.45",
+        "total": "2141.53"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-06-003",
+        "quantity": "6",
+        "unit_price": "236.55",
+        "discount": {
+          "amount": "70.97",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "161.80",
+        "total": "1510.13"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-06-004",
+        "quantity": "11",
+        "unit_price": "432.07",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "570.33",
+        "total": "5323.10"
+      },
+      {
+        "description": "Data preparation",
+        "sku": "IQ-06-005",
+        "quantity": "2",
+        "unit_price": "189.36",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "45.45",
+        "total": "424.17"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-06-006",
+        "quantity": "15",
+        "unit_price": "129.31",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "232.76",
+        "total": "2172.41"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-06-007",
+        "quantity": "8",
+        "unit_price": "297.83",
+        "discount": {
+          "amount": "119.13",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "271.62",
+        "total": "2535.13"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-06-008",
+        "quantity": "10",
+        "unit_price": "434.65",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "521.58",
+        "total": "4868.08"
+      },
+      {
+        "description": "Equipment inspection",
+        "sku": "IQ-06-009",
+        "quantity": "12",
+        "unit_price": "385.34",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "554.89",
+        "total": "5178.97"
+      },
+      {
+        "description": "Catalog updates",
+        "sku": "IQ-06-010",
+        "quantity": "10",
+        "unit_price": "373.99",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "448.79",
+        "total": "4188.69"
+      },
+      {
+        "description": "Support hours",
+        "sku": "IQ-06-011",
+        "quantity": "13",
+        "unit_price": "209.81",
+        "discount": {
+          "amount": "136.38",
+          "rate": null
+        },
+        "tax_rate": "12",
+        "tax_amount": "310.94",
+        "total": "2902.09"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "GST",
+        "rate": "12",
+        "taxable_base": "28230.27",
+        "amount": "3387.64"
+      }
+    ],
+    "subtotal": "28230.27",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "3387.64",
+    "grand_total": "31617.91",
+    "currency": {
+      "code": "INR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Due on receipt",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}

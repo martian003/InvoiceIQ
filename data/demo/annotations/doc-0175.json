@@ -1,0 +1,472 @@
+{
+  "document_id": "doc-0175",
+  "document_path": "documents/doc-0175.pdf",
+  "annotation_path": "annotations/doc-0175.json",
+  "format": "digital_pdf",
+  "category": "product_purchase",
+  "template_id": "outline",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "evaluation",
+  "unseen_template": true,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0175",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 4013,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nBill to Document Supplier\nExample Garrison Trading 175 No. IQ-00175 Synthetic Blue Supply 175\n566 Example Road 201 Sample Avenue\nSample Town Due 2024-09-11 Demo City\nUnited Kingdom Order PO-2974 United Kingdom\nDEMO-C-0175 DEMO-V-0175\nShip to\n366 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nDetail Qty Unit SKU Deduct Tax % Line value\nPacking rolls 1 41.67 IQ-14-001 0.00 4.17 10 45.84\nCable tray 11 103.37 IQ-14-002 0.00 113.71 10 1250.78\nDesk organizer 13 72.88 IQ-14-003 47.37 90.01 10 990.08\nPacking rolls 8 154.98 IQ-14-004 0.00 123.98 10 1363.82\nPacking rolls 9 519.29 IQ-14-005 0.00 467.36 10 5140.97\nDesk organizer 13 290.01 IQ-14-006 0.00 377.01 10 4147.14\nLabel cartridges 1 454.20 IQ-14-007 22.71 43.15 10 474.64\nDesk organizer 6 477.24 IQ-14-008 0.00 286.34 10 3149.78\nLabel cartridges 5 28.37 IQ-14-009 0.00 14.19 10 156.04\nCable tray 12 289.22 IQ-14-010 0.00 347.06 10 3817.70\nLabel cartridges 5 358.18 IQ-14-011 89.55 170.14 10 1871.49\nSubtotal (excl. tax) 20371.16\nInvoice discount 814.85\nShipping 14.25\nVAT 10% on 20371.16 2037.12\nTotal tax 2037.12\nGrand total 21607.68\nPayment\nNet 60 / Direct debit\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00175",
+      "invoice_date": "2024-07-13",
+      "due_date": "2024-09-11",
+      "purchase_order": "PO-2974"
+    },
+    "vendor": {
+      "name": "Synthetic Blue Supply 175",
+      "address": {
+        "street": "201 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0175"
+    },
+    "customer": {
+      "name": "Example Garrison Trading 175",
+      "address": {
+        "street": "566 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0175"
+    },
+    "billing_address": {
+      "street": "566 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "366 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-001",
+        "quantity": "1",
+        "unit_price": "41.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "4.17",
+        "total": "45.84"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-002",
+        "quantity": "11",
+        "unit_price": "103.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "113.71",
+        "total": "1250.78"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-003",
+        "quantity": "13",
+        "unit_price": "72.88",
+        "discount": {
+          "amount": "47.37",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "90.01",
+        "total": "990.08"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-004",
+        "quantity": "8",
+        "unit_price": "154.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "123.98",
+        "total": "1363.82"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-005",
+        "quantity": "9",
+        "unit_price": "519.29",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "467.36",
+        "total": "5140.97"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-006",
+        "quantity": "13",
+        "unit_price": "290.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "377.01",
+        "total": "4147.14"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-007",
+        "quantity": "1",
+        "unit_price": "454.20",
+        "discount": {
+          "amount": "22.71",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "43.15",
+        "total": "474.64"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-008",
+        "quantity": "6",
+        "unit_price": "477.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "286.34",
+        "total": "3149.78"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-009",
+        "quantity": "5",
+        "unit_price": "28.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "14.19",
+        "total": "156.04"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-010",
+        "quantity": "12",
+        "unit_price": "289.22",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "347.06",
+        "total": "3817.70"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-011",
+        "quantity": "5",
+        "unit_price": "358.18",
+        "discount": {
+          "amount": "89.55",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "170.14",
+        "total": "1871.49"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "20371.16",
+        "amount": "2037.12"
+      }
+    ],
+    "subtotal": "20371.16",
+    "discount": {
+      "amount": "814.85",
+      "rate": null
+    },
+    "shipping": "14.25",
+    "total_tax": "2037.12",
+    "grand_total": "21607.68",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00175",
+      "invoice_date": null,
+      "due_date": "2024-09-11",
+      "purchase_order": "PO-2974"
+    },
+    "vendor": {
+      "name": "Synthetic Blue Supply 175",
+      "address": {
+        "street": "201 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-V-0175"
+    },
+    "customer": {
+      "name": "Example Garrison Trading 175",
+      "address": {
+        "street": "566 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": "DEMO-C-0175"
+    },
+    "billing_address": {
+      "street": "566 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "366 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-001",
+        "quantity": "1",
+        "unit_price": "41.67",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "4.17",
+        "total": "45.84"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-002",
+        "quantity": "11",
+        "unit_price": "103.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "113.71",
+        "total": "1250.78"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-003",
+        "quantity": "13",
+        "unit_price": "72.88",
+        "discount": {
+          "amount": "47.37",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "90.01",
+        "total": "990.08"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-004",
+        "quantity": "8",
+        "unit_price": "154.98",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "123.98",
+        "total": "1363.82"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-14-005",
+        "quantity": "9",
+        "unit_price": "519.29",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "467.36",
+        "total": "5140.97"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-006",
+        "quantity": "13",
+        "unit_price": "290.01",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "377.01",
+        "total": "4147.14"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-007",
+        "quantity": "1",
+        "unit_price": "454.20",
+        "discount": {
+          "amount": "22.71",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "43.15",
+        "total": "474.64"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-14-008",
+        "quantity": "6",
+        "unit_price": "477.24",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "286.34",
+        "total": "3149.78"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-009",
+        "quantity": "5",
+        "unit_price": "28.37",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "14.19",
+        "total": "156.04"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-14-010",
+        "quantity": "12",
+        "unit_price": "289.22",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "347.06",
+        "total": "3817.70"
+      },
+      {
+        "description": "Label cartridges",
+        "sku": "IQ-14-011",
+        "quantity": "5",
+        "unit_price": "358.18",
+        "discount": {
+          "amount": "89.55",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "170.14",
+        "total": "1871.49"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "20371.16",
+        "amount": "2037.12"
+      }
+    ],
+    "subtotal": "20371.16",
+    "discount": {
+      "amount": "814.85",
+      "rate": null
+    },
+    "shipping": "14.25",
+    "total_tax": "2037.12",
+    "grand_total": "21607.68",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "metadata.invoice_date"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "metadata.invoice_date",
+      "message": null
+    }
+  ]
+}

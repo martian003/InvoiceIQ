@@ -1,0 +1,306 @@
+{
+  "document_id": "doc-0053",
+  "document_path": "documents/doc-0053.pdf",
+  "annotation_path": "annotations/doc-0053.json",
+  "format": "digital_pdf",
+  "category": "discounted",
+  "template_id": "counter",
+  "page_count": 1,
+  "currency": "EUR",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": true,
+  "duplicate": {
+    "family_id": "doc-0053",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 2681,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Invoice\nSupplier Bill to Document\nSynthetic SeaGreen Supply 53 Example Rice Trading 53 No. IQ-00053\n291 Sample Avenue 138 Example Road Issued 2024-07-20\nDemo City Sample Town Due 2024-09-18\nIreland Ireland Order PO-2852\nDEMO-V-0053 DEMO-C-0053\nShip to\n650 Test Lane, Sample Town, Ireland\nEUR  /  Tax-exclusive unit prices\nPurchase PLU Qty Each Off % Tax Amount\nDesk organizer IQ-12-001 3 213.95 32.09 670.74\nPacking rolls IQ-12-002 6 342.56 0.00 2260.90\nPacking rolls IQ-12-003 14 54.18 0.00 834.37\nSubtotal (excl. tax) 3423.64\nInvoice discount 136.95\nShipping 0.00\nGrand total 3629.06\nPayment\nNet 60 / Card\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00053",
+      "invoice_date": "2024-07-20",
+      "due_date": "2024-09-18",
+      "purchase_order": "PO-2852"
+    },
+    "vendor": {
+      "name": "Synthetic SeaGreen Supply 53",
+      "address": {
+        "street": "291 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0053"
+    },
+    "customer": {
+      "name": "Example Rice Trading 53",
+      "address": {
+        "street": "138 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0053"
+    },
+    "billing_address": {
+      "street": "138 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "650 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-12-001",
+        "quantity": "3",
+        "unit_price": "213.95",
+        "discount": {
+          "amount": "32.09",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "60.98",
+        "total": "670.74"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-12-002",
+        "quantity": "6",
+        "unit_price": "342.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "205.54",
+        "total": "2260.90"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-12-003",
+        "quantity": "14",
+        "unit_price": "54.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "10",
+        "tax_amount": "75.85",
+        "total": "834.37"
+      }
+    ],
+    "taxes": [
+      {
+        "name": "VAT",
+        "rate": "10",
+        "taxable_base": "3423.64",
+        "amount": "342.37"
+      }
+    ],
+    "subtotal": "3423.64",
+    "discount": {
+      "amount": "136.95",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": "342.37",
+    "grand_total": "3629.06",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00053",
+      "invoice_date": "2024-07-20",
+      "due_date": "2024-09-18",
+      "purchase_order": "PO-2852"
+    },
+    "vendor": {
+      "name": "Synthetic SeaGreen Supply 53",
+      "address": {
+        "street": "291 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-V-0053"
+    },
+    "customer": {
+      "name": "Example Rice Trading 53",
+      "address": {
+        "street": "138 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "Ireland"
+      },
+      "tax_id": "DEMO-C-0053"
+    },
+    "billing_address": {
+      "street": "138 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "shipping_address": {
+      "street": "650 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "Ireland"
+    },
+    "line_items": [
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-12-001",
+        "quantity": "3",
+        "unit_price": "213.95",
+        "discount": {
+          "amount": "32.09",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "670.74"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-12-002",
+        "quantity": "6",
+        "unit_price": "342.56",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "2260.90"
+      },
+      {
+        "description": "Packing rolls",
+        "sku": "IQ-12-003",
+        "quantity": "14",
+        "unit_price": "54.18",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": null,
+        "tax_amount": null,
+        "total": "834.37"
+      }
+    ],
+    "taxes": null,
+    "subtotal": "3423.64",
+    "discount": {
+      "amount": "136.95",
+      "rate": null
+    },
+    "shipping": "0.00",
+    "total_tax": null,
+    "grand_total": "3629.06",
+    "currency": {
+      "code": "EUR",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 60",
+      "method": "Card"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [
+    "taxes",
+    "total_tax",
+    "line_items.0.tax_amount",
+    "line_items.0.tax_rate",
+    "line_items.1.tax_amount",
+    "line_items.1.tax_rate",
+    "line_items.2.tax_amount",
+    "line_items.2.tax_rate"
+  ],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "taxes",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "total_tax",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.0.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.1.tax_rate",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_amount",
+      "message": null
+    },
+    {
+      "code": "missing_field",
+      "outcome": "error",
+      "field": "line_items.2.tax_rate",
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "document_id": "doc-0178",
+  "document_path": "documents/doc-0178.jpg",
+  "annotation_path": "annotations/doc-0178.json",
+  "format": "jpeg",
+  "category": "tax_exempt",
+  "template_id": "dispatch",
+  "page_count": 1,
+  "currency": "GBP",
+  "split": "development",
+  "unseen_template": false,
+  "challenging": false,
+  "duplicate": {
+    "family_id": "doc-0178",
+    "source_id": null,
+    "relationship": null
+  },
+  "size_bytes": 76754,
+  "schema_version": 2,
+  "reference_text": {
+    "source": "renderer_inputs",
+    "reading_order": "top_to_bottom_left_to_right",
+    "pages": [
+      "Tax-Exempt Invoice\nBill to Supplier Document\nExample Walker Trading 178 Synthetic Khaki Supply 178 No. IQ-00178\n511 Example Road 683 Sample Avenue Issued 2025-10-19\nSample Town Demo City Due 2025-12-03\nUnited Kingdom United Kingdom Order PO-2977\nShip to\n548 Test Lane, Sample Town, United Kingdom\nGBP  /  Tax-exclusive unit prices\nItem Code Units Price Rate Tax Less Amount\nCable tray IQ-17-001 2 65.58 0 0.00 0.00 131.16\nArchive box IQ-17-002 11 46.19 0 0.00 0.00 508.09\nDesk organizer IQ-17-003 14 87.54 0 0.00 0.00 1225.56\nDesk organizer IQ-17-004 14 22.99 0 0.00 16.09 305.77\nDesk organizer IQ-17-005 2 320.59 0 0.00 0.00 641.18\nCable tray IQ-17-006 2 23.35 0 0.00 0.00 46.70\nSubtotal (excl. tax) 2858.46 Payment\nNet 45 / Direct debit\nInvoice discount 0.00\nShipping 26.55\nTotal tax 0.00\nGrand total 2885.01\nInvoiceIQ / Synthetic sample 1 / 1"
+    ]
+  },
+  "intended": {
+    "metadata": {
+      "number": "IQ-00178",
+      "invoice_date": "2025-10-19",
+      "due_date": "2025-12-03",
+      "purchase_order": "PO-2977"
+    },
+    "vendor": {
+      "name": "Synthetic Khaki Supply 178",
+      "address": {
+        "street": "683 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Walker Trading 178",
+      "address": {
+        "street": "511 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "511 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "548 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-001",
+        "quantity": "2",
+        "unit_price": "65.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "131.16"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-002",
+        "quantity": "11",
+        "unit_price": "46.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "508.09"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-003",
+        "quantity": "14",
+        "unit_price": "87.54",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1225.56"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-004",
+        "quantity": "14",
+        "unit_price": "22.99",
+        "discount": {
+          "amount": "16.09",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "305.77"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-005",
+        "quantity": "2",
+        "unit_price": "320.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "641.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-006",
+        "quantity": "2",
+        "unit_price": "23.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "46.70"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "2858.46",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "26.55",
+    "total_tax": "0.00",
+    "grand_total": "2885.01",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "displayed": {
+    "metadata": {
+      "number": "IQ-00178",
+      "invoice_date": "2025-10-19",
+      "due_date": "2025-12-03",
+      "purchase_order": "PO-2977"
+    },
+    "vendor": {
+      "name": "Synthetic Khaki Supply 178",
+      "address": {
+        "street": "683 Sample Avenue",
+        "city": "Demo City",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Example Walker Trading 178",
+      "address": {
+        "street": "511 Example Road",
+        "city": "Sample Town",
+        "region": null,
+        "postal_code": null,
+        "country": "United Kingdom"
+      },
+      "tax_id": null
+    },
+    "billing_address": {
+      "street": "511 Example Road",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "shipping_address": {
+      "street": "548 Test Lane",
+      "city": "Sample Town",
+      "region": null,
+      "postal_code": null,
+      "country": "United Kingdom"
+    },
+    "line_items": [
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-001",
+        "quantity": "2",
+        "unit_price": "65.58",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "131.16"
+      },
+      {
+        "description": "Archive box",
+        "sku": "IQ-17-002",
+        "quantity": "11",
+        "unit_price": "46.19",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "508.09"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-003",
+        "quantity": "14",
+        "unit_price": "87.54",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "1225.56"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-004",
+        "quantity": "14",
+        "unit_price": "22.99",
+        "discount": {
+          "amount": "16.09",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "305.77"
+      },
+      {
+        "description": "Desk organizer",
+        "sku": "IQ-17-005",
+        "quantity": "2",
+        "unit_price": "320.59",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "641.18"
+      },
+      {
+        "description": "Cable tray",
+        "sku": "IQ-17-006",
+        "quantity": "2",
+        "unit_price": "23.35",
+        "discount": {
+          "amount": "0.00",
+          "rate": null
+        },
+        "tax_rate": "0",
+        "tax_amount": "0.00",
+        "total": "46.70"
+      }
+    ],
+    "taxes": [],
+    "subtotal": "2858.46",
+    "discount": {
+      "amount": "0.00",
+      "rate": null
+    },
+    "shipping": "26.55",
+    "total_tax": "0.00",
+    "grand_total": "2885.01",
+    "currency": {
+      "code": "GBP",
+      "minor_units": 2
+    },
+    "tax_inclusive": false,
+    "payment": {
+      "terms": "Net 45",
+      "method": "Direct debit"
+    },
+    "extracted_fields": {},
+    "validation": []
+  },
+  "missing_fields": [],
+  "corruptions": [],
+  "image_degradations": [],
+  "expected_validation": [
+    {
+      "code": "invoice_checks",
+      "outcome": "pass",
+      "field": null,
+      "message": null
+    }
+  ]
+}
